@@ -5,4 +5,4 @@ Welcome to AUSTRAL Electronics online documentations.
 
 
 
-[https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/adding-or-editing-wiki-pages Edit Wiki Tutorial]
+[https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/adding-or-editing-wiki-pages How to edit Wiki pages]
