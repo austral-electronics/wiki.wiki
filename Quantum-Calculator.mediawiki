@@ -1,4 +1,5 @@
-The ultimate IOT Marine gateway and calculator
+== The universal IOT Marine gateway and calculator
+
 * [[Introduction]]
 * [[Quantum Lite Specifications]]
 * [[Quantum Lite Installation]]
