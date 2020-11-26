@@ -3,7 +3,7 @@ https://projetsdiy.fr/tutoriel-influxdb-installation-configuration-macos/
 
 https://projetsdiy.fr/tutoriel-node-red-enregistrer-mesures-dht22-mysensors-influxdb/
 
-https://bentek.fr/influxdb-grafana-raspberry-pi/
+<!--https://bentek.fr/influxdb-grafana-raspberry-pi/-->
 
 === Configure InfluxDB ===
 Vérify if influxDB is running (in a console) :
