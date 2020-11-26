@@ -85,7 +85,6 @@ System
 * [https://flows.nodered.org/node/node-red-contrib-linux-memory Memory Usage] npm install node-red-contrib-linux-memory
 * [https://flows.nodered.org/node/node-red-contrib-process-env Process-env] npm install node-red-contrib-process-env
 * [https://flows.nodered.org/node/node-red-contrib-ip IP Address] npm install node-red-contrib-ip
-* [https://flows.nodered.org/node/node-red-contrib-rpi-shutdown RPI shutdown] npm install node-red-contrib-rpi-shutdown
 
 Hardware
 * [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] npm install node-red-contrib-generic-ble
@@ -161,4 +160,5 @@ Git
 * [https://flows.nodered.org/node/node-red-contrib-ds18b20-sensor ds18b20]
 * [https://flows.nodered.org/node/node-red-node-pi-gpio GPIO] npm install node-red-node-pi-gpio
 * [https://flows.nodered.org/node/node-red-node-pi-sense-hat PI sense Hat] npm install node-red-node-pi-sense-ha
+* [https://flows.nodered.org/node/node-red-contrib-rpi-shutdown RPI shutdown] npm install node-red-contrib-rpi-shutdow
 -->
