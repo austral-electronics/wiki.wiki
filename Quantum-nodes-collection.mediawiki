@@ -75,11 +75,7 @@ Cloud
 * [https://flows.nodered.org/node/node-red-contrib-azure-data-lake-storage Azure Data Lake Storage] npm install node-red-contrib-azure-data-lake-storage
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch7 Elastisearch] npm install node-red-contrib-elasticsearch7
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch-jupalcf All in one Elastisearch] npm install node-red-contrib-elasticsearch-jupalcf
- 
-
-
-
-
+* [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] npm install node-red-contrib-google-cloud
 
 System
 * [https://flows.nodered.org/node/node-red-contrib-advance-logger Advance Logger] npm install node-red-contrib-advance-logger
