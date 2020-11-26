@@ -1,0 +1,3 @@
+^ Back to [[Quantum Calculator]]
+
+* [https://github.com/austral-electronics/wiki/blob/main/QuantumLiteInstalGuide01.pdf Installation Guide]
