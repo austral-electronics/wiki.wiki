@@ -1,11 +1,6 @@
-[[Quantum Lite Specifications]]
-
-[[Quantum Lite Installation]]
-
-[[Node-Red]]
-
-[[Signal K]]
-
-[[InfluxDB]]
-
-[[Grafana]]
+* [[Quantum Lite Specifications]]
+* [[Quantum Lite Installation]]
+* [[Node-Red]]
+* [[Signal K]]
+* [[InfluxDB]]
+* [[Grafana]]
