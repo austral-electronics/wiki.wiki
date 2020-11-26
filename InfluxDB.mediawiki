@@ -38,6 +38,8 @@ To go further :
 
 === Store data in a InfluxDB database using Node-Red ===
 
+https://flows.nodered.org/node/node-red-contrib-influxdb
+
 store your boatspeed flow in msg.payload
 
 Add a 'InfluxDB Out' node and configure it :
@@ -56,8 +58,12 @@ Add a 'InfluxDB Out' node and configure it :
  ---
  msg.payload
 
+== Import or export CSV file ==
 
-https://flows.nodered.org/node/node-red-contrib-influxdb
+https://stackoverflow.com/questions/50770966/influxdb-data-table-be-downloaded-as-csv-file
+http://googlielmo.blogspot.com/2017/10/exporting-influxdb-data-to-cvs-file.html
+https://getkotori.org/docs/handbook/influxdb.html
+
 
 === Web Admin (Deprecated) ===
 https://docs.influxdata.com/chronograf/v1.7/administration/transition-web-admin-interface/#web-admin-interface
