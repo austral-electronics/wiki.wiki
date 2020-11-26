@@ -1,8 +1,10 @@
-https://bentek.fr/influxdb-grafana-raspberry-pi/
-
-* [https://www.youtube.com/watch?v=JdV4x925au0 Node-Red, InfluxDB, and Grafana Tutorial on a Raspberry Pi - Video]
 * [https://www.youtube.com/channel/UCPmKamRcnyPwUtNFb5rwzBg/videos Grafana video tutorials]
 * [https://corlysis.com/docs/tutorials/get-csv-data/#download-raw-data-from-influxdb-in-csv-format Export in CSV]
 
 
 https://grafana.com/grafana/plugins/fatcloud-windrose-panel
+
+<!--
+https://bentek.fr/influxdb-grafana-raspberry-pi/
+* [https://www.youtube.com/watch?v=JdV4x925au0 Node-Red, InfluxDB, and Grafana Tutorial on a Raspberry Pi - Video]
+-->
