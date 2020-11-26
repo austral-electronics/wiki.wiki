@@ -1,5 +1,5 @@
 The universal IOT Marine gateway and calculator
-
+![](https://github.com/austral-electronics/wiki/quantum_env.png)
 * [[Description]]
 * [[Quantum Lite Specifications]]
 * [[Quantum Lite Installation]]
