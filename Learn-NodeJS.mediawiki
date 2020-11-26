@@ -1,7 +1,6 @@
+^ Back to [[Node-Red]]
+
 * [https://www.youtube.com/playlist?list=PLjwdMgw5TTLV7VsXd9NOeq39soYXORezN Apprendre NodeJS '''6 videos''']
-
 * [https://www.youtube.com/playlist?list=PL4IgyW_AvXtRrWE6AdSxRcF9qqfA5oJmP Advanced Node.js Tutorial '''6 videos''']
-
 * [https://www.youtube.com/watch?v=w1IzRF6AkuI Server Scaling in Node.js '''Cluster''']
-
 * [https://www.youtube.com/watch?v=rwhdnRvxkgU lodash]
