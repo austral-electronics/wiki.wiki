@@ -7,6 +7,8 @@
 ! scope="col"| Options
 |-
 ! scope="row"| CPU Core
+|
+|
 |-
 ! scope="row"| Pain
 | 0.3 kg
