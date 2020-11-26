@@ -1,0 +1,25 @@
+== Links ==
+
+https://developer.mozilla.org/fr/docs/Web/JavaScript
+
+https://www.w3schools.com/
+
+== Videos ==
+
+* [https://www.youtube.com/watch?v=PIU_2SBSZgw&list=PLjwdMgw5TTLVzD9Jq_WBd1crqDwXRn4cw Apprendre le JavaScript '''27 videos''']
+
+https://www.youtube.com/watch?v=23AOrSN-wmI  Constructor Function
+
+* [https://www.youtube.com/watch?v=e-_mDyqm2oU Value Types and Reference Types in JavaScript]
+
+* [https://www.youtube.com/watch?v=HnXmI2UVZlU This Is the Only Way to Truly Learn JavaScript '''Debug VC''']
+
+https://www.youtube.com/watch?v=vDJpGenyHaA OOP
+
+* [https://www.youtube.com/watch?v=zhmlUhFhFE8 Qu'est-ce que "entries" ? .entries() / .fromEntries() / etc…]
+* [https://www.youtube.com/watch?v=YtRsSof3iyg Qu’est-ce que l’objet “Map” ?]
+
+* [https://www.youtube.com/watch?v=h34Dbdl9twc L'utilisation de JSON.parse() - Optimise ton JS ! #1]
+
+* [https://www.youtube.com/watch?v=hpY72mhpLLk Comment gérer les variables d'environnement ? cross-env & dotenv]
+* [https://www.youtube.com/watch?v=RYeARECJmfc JavaScript Question: How do I Hide JavaScript Code?]
