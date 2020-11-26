@@ -64,9 +64,9 @@ Data
 * [https://flows.nodered.org/node/node-red-node-tail Tail a file] npm install node-red-node-tail
 
 Database
-* [https://flows.nodered.org/node/node-red-contrib-influxdb Influxdb] npm install node-red-contrib-influxdb
-* [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript Warpscript Warp 10] npm install @senx/node-red-contrib-warpscript
+* [https://flows.nodered.org/node/node-red-contrib-influxdb '''Influxdb'''] npm install node-red-contrib-influxdb
 * [https://flows.nodered.org/node/node-red-contrib-redis Redis] npm install node-red-contrib-redis
+* [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript Warpscript Warp 10] npm install @senx/node-red-contrib-warpscript
 
 Cloud
 * [https://flows.nodered.org/node/node-red-contrib-aws AWS collection] npm install node-red-contrib-aws
