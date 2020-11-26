@@ -1,3 +1,5 @@
+^ Back to [[Node-Red]]
+
 * [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic Icons]
 * [https://joaoapps.com/join/node-red/ tasker]
 * [https://www.youtube.com/watch?v=fsk9ZIeo23k node-red CAN network data visualisation with mqtt]
