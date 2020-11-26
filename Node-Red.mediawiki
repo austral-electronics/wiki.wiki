@@ -1,4 +1,4 @@
-<<- Back to [[Quantum Calculator]]
+ <- Back to [[Quantum Calculator]]
 
 Tutorial
 * [https://nodered.org/docs/ Official Documentation]
