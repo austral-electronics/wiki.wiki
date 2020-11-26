@@ -141,7 +141,7 @@ Forecast
 * [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
 
 Sensors
-https://flows.nodered.org/node/node-red-contrib-ds18b20-sensor
+* [https://flows.nodered.org/node/node-red-contrib-ds18b20-sensor ds18b20]
 
 Git
 
