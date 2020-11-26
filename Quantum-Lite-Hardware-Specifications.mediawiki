@@ -2,9 +2,11 @@
 
 {| class="wikitable"
 |-
-! scope="col"| Élément
-! scope="col"| Quantité
+! scope="col"| Item
+! scope="col"| Base
 ! scope="col"| Options
+|-
+CPU Core
 |-
 ! scope="row"| Pain
 | 0.3 kg
