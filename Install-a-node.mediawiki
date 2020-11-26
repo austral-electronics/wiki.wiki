@@ -1,0 +1,17 @@
+https://github.com/node-red/node-red-nodes
+
+ node-red-stop
+
+From an npm package : 
+ cd ~/.node-red
+ sudo npm install node-red-node-{filename}
+
+From Git or Development :
+ cd ~/.node-red/node_modules
+
+ node-red-start sudo
+
+== Uninstall a node ==
+
+ node-red-stop
+ npm uninstall node-red{filename}
