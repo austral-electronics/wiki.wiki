@@ -1,0 +1,150 @@
+Install a node
+ cd ~/.node-red
+ npm install node-red-<nodename>
+
+Messages/Flows management
+* [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows : loops and object oriented programming] npm install node-red-contrib-actionflows
+* [https://flows.nodered.org/node/node-red-node-daemon Deamon Exec] npm install node-red-node-daemon
+* [https://flows.nodered.org/node/node-red-contrib-configurable-interval Configurable interval] npm install node-red-contrib-configurable-interval
+* [https://flows.nodered.org/node/node-red-contrib-device-stats Device Stats] npm install node-red-contrib-device-stats
+* [https://flows.nodered.org/node/node-red-contrib-edge-trigger Edge Trigger] npm install node-red-contrib-edge-trigger
+* [https://flows.nodered.org/node/node-red-contrib-interval Interval] npm install node-red-contrib-interval
+* [https://flows.nodered.org/node/node-red-contrib-nostalgic Message Age] npm install node-red-contrib-nostalgic
+* [https://flows.nodered.org/node/node-red-contrib-combine Message Combine] npm install node-red-contrib-combine
+* [https://flows.nodered.org/node/node-red-contrib-message-counter Counter] npm install node-red-contrib-message-counter
+* [https://flows.nodered.org/node/node-red-contrib-interval-length Message Interval] npm install node-red-contrib-interval-length
+* [https://flows.nodered.org/node/node-red-contrib-join-wait Message Join wait] npm install node-red-contrib-join-wait
+* [https://flows.nodered.org/node/node-red-contrib-msg-queue Message Queue] npm install node-red-contrib-msg-queue
+* [https://flows.nodered.org/node/node-red-contrib-msg-speed Message Speed ] npm install node-red-contrib-msg-speed
+* [https://flows.nodered.org/node/node-red-contrib-splitter Message Splitter] npm install node-red-contrib-splitter
+* [https://flows.nodered.org/node/node-red-contrib-input-split Message Input Split] npm install node-red-contrib-input-split
+* [https://flows.nodered.org/node/node-red-contrib-stoptimer2 Message Stop Timer 2] npm install node-red-contrib-stoptimer2
+* [https://flows.nodered.org/node/node-red-contrib-persist Persist Data] npm install node-red-contrib-persist
+* [https://flows.nodered.org/node/node-red-contrib-wait-paths Wait paths] npm install node-red-contrib-wait-paths
+* [https://flows.nodered.org/node/node-red-contrib-timeout Timeout] npm install node-red-contrib-timeout
+* [https://flows.nodered.org/node/node-red-contrib-unit-converter Unit Converter] npm install node-red-contrib-unit-converter
+
+Package management
+* [https://flows.nodered.org/node/node-red-contrib-admin Admin nodes tab] npm install node-red-contrib-admin
+* [https://flows.nodered.org/node/node-red-contrib-npm Exopse npm] npm install node-red-contrib-npm
+
+Functions
+* [https://flows.nodered.org/node/node-red-contrib-func-exec Func exec] npm install node-red-contrib-func-exec
+* [https://flows.nodered.org/node/node-red-contrib-unsafe-function Unsafe Faster JS function] npm install node-red-contrib-unsafe-function 
+* [https://flows.nodered.org/node/node-red-contrib-file-function-ext File Function Ext] npm install node-red-contrib-file-function-ext
+
+Math
+* [https://flows.nodered.org/node/node-red-contrib-aggregator Aggregator] npm install node-red-contrib-aggregator
+* [https://flows.nodered.org/node/node-red-contrib-average Average] npm install node-red-contrib-average
+* [https://flows.nodered.org/node/node-red-contrib-calc Calc : Basic math] npm install node-red-contrib-calc
+* [https://flows.nodered.org/node/node-red-contrib-interpolate Interpolate 1D] npm install node-red-contrib-interpolate
+* [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
+* [https://flows.nodered.org/node/node-red-contrib-statistics Statistics] npm install node-red-contrib-statistics
+* [https://github.com/node-red/node-red-nodes/tree/master/function/random Random] npm i node-red-node-random
+* [https://github.com/node-red/node-red-nodes/tree/master/function/rbe report-by-exception (RBE) and deadband] npm install node-red-node-rbe
+* [https://github.com/node-red/node-red-nodes/tree/master/function/smooth Smooth : Min,Max,Mean,LP/HP Filter] npm install node-red-node-smooth
+
+AI 
+* [https://flows.nodered.org/node/node-red-contrib-brain-js Brain JS] npm install node-red-contrib-brain-js
+* [https://flows.nodered.org/node/node-red-contrib-machine-learning-v2 Machine Learning V2] npm install node-red-contrib-machine-learning-v2
+* [https://flows.nodered.org/node/node-red-contrib-tf-model Tensor Flow JS] npm install node-red-contrib-tf-model
+* [https://flows.nodered.org/node/node-red-contrib-tfjs-coco-ssd Tensor Flow JS Object Detection] npm install node-red-contrib-tfjs-coco-ssd
+
+Data
+* [https://flows.nodered.org/node/node-red-contrib-csvtojson CSV to JSON] npm install node-red-contrib-csvtojson
+* [https://flows.nodered.org/node/node-red-contrib-cheerio Cheerio Xml/html to JS] npm install node-red-contrib-cheerio
+* [https://flows.nodered.org/node/node-red-node-dropbox Dropbox] npm install node-red-node-dropbox
+* [https://flows.nodered.org/node/node-red-contrib-excel excel]
+* [https://flows.nodered.org/node/node-red-contrib-file-upload File Upload] npm install node-red-contrib-file-upload
+* [https://flows.nodered.org/node/node-red-contrib-influxdb influxdb database] npm install node-red-contrib-influxdb
+* [https://flows.nodered.org/node/node-red-contrib-json JSON] npm install node-red-contrib-json
+* [https://flows.nodered.org/node/node-red-contrib-json-db JSON DB] npm install node-red-contrib-json-db
+* [https://flows.nodered.org/node/node-red-contrib-spreadsheet-in Speadsheet In] npm install node-red-contrib-spreadsheet-in
+* [https://flows.nodered.org/node/node-red-node-tail Tail a file] npm install node-red-node-tail
+* [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript warpscript warp 10 database] npm install @senx/node-red-contrib-warpscript
+
+System
+* [https://flows.nodered.org/node/node-red-contrib-advance-logger Advance Logger] npm install node-red-contrib-advance-logger
+* [https://flows.nodered.org/node/node-red-contrib-cpu CPU usage] npm install node-red-contrib-cpu
+* [https://flows.nodered.org/node/node-red-contrib-exit Exit] npm install node-red-contrib-exit
+* [https://flows.nodered.org/node/node-red-contrib-epi-bluetooth EPI Bluetooth] npm install node-red-contrib-epi-bluetooth
+* [https://flows.nodered.org/node/node-red-contrib-filebrowser File Browser] npm install node-red-contrib-filebrowser
+* [https://flows.nodered.org/node/node-red-contrib-isonline Is Online] npm install node-red-contrib-isonline
+* [https://flows.nodered.org/node/node-red-contrib-os OS] npm install node-red-contrib-os
+* [https://flows.nodered.org/node/node-red-contrib-linux-memory Memory Usage] npm install node-red-contrib-linux-memory
+* [https://flows.nodered.org/node/node-red-contrib-process-env Process-env] npm install node-red-contrib-process-env
+* [https://flows.nodered.org/node/node-red-contrib-ip IP Address] npm install node-red-contrib-ip
+* [https://flows.nodered.org/node/node-red-contrib-rpi-shutdown RPI shutdown] npm install node-red-contrib-rpi-shutdown
+
+Hardware
+* [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] npm install node-red-contrib-generic-ble
+* [https://flows.nodered.org/node/node-red-node-pi-gpio GPIO] npm install node-red-node-pi-gpio
+* [https://flows.nodered.org/node/node-red-node-pi-sense-hat PI sense Hat] npm install node-red-node-pi-sense-hat
+* [https://flows.nodered.org/node/node-red-node-serialport Serial Port] npm install node-red-node-serialport
+* [https://flows.nodered.org/node/node-red-contrib-socketcan Socketcan] npm install node-red-contrib-socketcan
+
+Buttons and Power management
+* [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] npm install node-red-contrib-enocean
+* [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] npm install node-red-contrib-flic-buttons
+* [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota]
+* [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] npm install node-red-contrib-usb-hid-relay
+* [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] npm install node-red-contrib-netatmo
+* [https://flows.nodered.org/node/node-red-contrib-smartmeter Smartmeter Energy] npm install node-red-contrib-smartmeter
+
+Protocols
+* [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] npm install node-red-contrib-ais
+* [https://flows.nodered.org/node/node-red-contrib-binary Binary] npm install node-red-contrib-binary
+* [https://flows.nodered.org/node/node-red-node-email Email] npm install node-red-node-email
+* [https://flows.nodered.org/node/node-red-contrib-sendgrid Email using Sendgrid] npm install node-red-contrib-sendgrid
+* [https://flows.nodered.org/node/node-red-contrib-ftp FTP] npm install node-red-contrib-ftp
+* [https://flows.nodered.org/node/node-red-contrib-advanced-ftp Advanced FTP] npm install node-red-contrib-advanced-ftp
+* [https://flows.nodered.org/node/node-red-contrib-ftp-sftp FTP SFTP] npm install node-red-contrib-ftp-sftp
+* [https://flows.nodered.org/node/node-red-contrib-better-sftp SFTP] npm install node-red-contrib-better-sftp 
+* [https://flows.nodered.org/node/node-red-node-ping Ping] npm install node-red-node-ping
+* [https://flows.nodered.org/node/node-red-contrib-protobuf Protobuf] npm install node-red-contrib-protobuf --production
+* [https://flows.nodered.org/node/@signalk/node-red-embedded SignalK] npm install @signalk/node-red-embedded
+* [https://flows.nodered.org/node/node-red-node-twilio Send SMS using Twilio] npm install node-red-node-twilio
+
+Audio
+* [https://flows.nodered.org/node/node-red-contrib-audio Play Audio file]
+* [https://flows.nodered.org/node/node-red-contrib-play-audio Play Audio] npm install node-red-contrib-play-audio
+* [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] npm install node-red-node-ui-microphone
+
+User Interface
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] npm install node-red-contrib-dashboard-bar-chart-data
+* [https://flows.nodered.org/node/node-red-contrib-chartjs Chartjs] npm install node-red-contrib-chartjs
+* [https://flows.nodered.org/node/node-red-dashboard >>Dashboard<<] npm install node-red-dashboard
+* [https://flows.nodered.org/node/node-red-contrib-mdashboard Dashboard Multiple Users] npm install node-red-contrib-mdashboard
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-sum-bars Dashboard Sum bars]
+* [https://flows.nodered.org/node/node-red-contrib-freeboard Freeboard Dashboard] npm install node-red-contrib-freeboard
+* [https://flows.nodered.org/node/node-red-contrib-graphs Graphs] npm install node-red-contrib-dashboard-sum-bars
+* [https://flows.nodered.org/node/node-red-contrib-ui_j ui j] npm install node-red-contrib-ui_j
+* [https://flows.nodered.org/node/node-red-contrib-pushover Pushover] npm install node-red-contrib-pushover
+* [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap]
+* [https://flows.nodered.org/node/node-red-contrib-ui-artless-gauge UI artless gauge] npm install node-red-contrib-ui-artless-gauge
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-average-bars UI Average bars] npm install node-red-contrib-dashboard-average-bars
+* [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] npm install node-red-contrib-ui-contextmenu
+* [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] npm install node-red-node-ui-etable
+* [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] npm install node-red-contrib-ui-led
+* [https://flows.nodered.org/node/node-red-contrib-ui-led-fork UI LED fork] npm install node-red-contrib-ui-led-fork
+* [https://flows.nodered.org/node/node-red-contrib-ui-level UI Level] npm install node-red-contrib-ui-level
+* [https://flows.nodered.org/node/node-red-node-ui-lineargauge UI Linear Gauge] npm install node-red-node-ui-lineargauge
+* [https://flows.nodered.org/node/node-red-node-ui-list UI list] npm install node-red-node-ui-list
+* [https://flows.nodered.org/node/node-red-contrib-ui-statechart UI State Chart] npm install node-red-contrib-ui-statechart
+* [https://flows.nodered.org/node/node-red-contrib-ui-state-trail UI State Trail] npm install node-red-contrib-ui-state-trail
+* [https://flows.nodered.org/node/node-red-node-ui-table UI table]
+* [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] npm install node-red-contrib-ui-value-trail
+* [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] npm install node-red-contrib-component-dashboard
+
+Forecast
+* [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
+* [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
+
+Sensors
+https://flows.nodered.org/node/node-red-contrib-ds18b20-sensor
+
+Git
+
+* [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] npm install node-red-contrib-git-nodes
+
+ npm install node-red-contrib-web-worldmap
