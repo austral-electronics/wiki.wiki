@@ -66,7 +66,8 @@ Data
 Database
 * [https://flows.nodered.org/node/node-red-contrib-influxdb influxdb database] npm install node-red-contrib-influxdb
 * [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript warpscript warp 10 database] npm install @senx/node-red-contrib-warpscript
-* [https://flows.nodered.org/node/node-red-contrib-redis Redis]
+* [https://flows.nodered.org/node/node-red-contrib-redis Redis] npm install node-red-contrib-redis
+
 
 Cloud
 
