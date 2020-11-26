@@ -1,0 +1,64 @@
+== InfluxDB ==
+https://projetsdiy.fr/tutoriel-influxdb-installation-configuration-macos/
+
+https://projetsdiy.fr/tutoriel-node-red-enregistrer-mesures-dht22-mysensors-influxdb/
+
+https://bentek.fr/influxdb-grafana-raspberry-pi/
+
+=== Configure InfluxDB ===
+Vérify if influxDB is running (in a console) :
+ curl -sl -I localhost:8086/ping
+
+show :
+ HTTP/1.1 204 No Content
+ Content-Type: application/json
+ Request-Id: 6362bbf7-2e43-11eb-8009-000000000000
+ X-Influxdb-Build: OSS
+ X-Influxdb-Version: 1.6.4
+ X-Request-Id: 6362bbf7-2e43-11eb-8009-000000000000
+ Date: Tue, 24 Nov 2020 10:54:13 GMT
+
+Open influxDB (in a console)
+ influx
+
+Create a new Database and show all databases :
+ > CREATE DATABASE boatspeed
+ > SHOW DATABASES
+
+Create a new retention Policy and show it :
+ > CREATE RETENTION POLICY "a_year" ON boatspeed DURATION 365d REPLICATION 1 DEFAULT
+ > SHOW RETENTION POLICIES ON boatspeed
+
+Quit influx :
+ > quit
+
+To go further :
+*[https://docs.influxdata.com/influxdb/v1.8/query_language/manage-database/ Official InfluxDB documentation]
+https://songrgg.github.io/operation/influxdb-command-cheatsheet/
+
+
+=== Store data in a InfluxDB database using Node-Red ===
+
+store your boatspeed flow in msg.payload
+
+Add a 'InfluxDB Out' node and configure it :
+
+ Host : 127.0.0.1
+ Port : 8086
+ Database : boatspeed
+
+
+
+ influx
+
+ >SHOW SERIES ON boatspeed
+
+ key
+ ---
+ msg.payload
+
+
+https://flows.nodered.org/node/node-red-contrib-influxdb
+
+=== Web Admin ===
+https://docs.influxdata.com/chronograf/v1.7/administration/transition-web-admin-interface/#web-admin-interface
