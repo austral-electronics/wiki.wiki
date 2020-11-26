@@ -1,8 +1,10 @@
+^ Back to [[Quantum Calculator]]
+
 {| class="wikitable"
 |-
 ! scope="col"| Élément
 ! scope="col"| Quantité
-! scope="col"| Prix
+! scope="col"| Options
 |-
 ! scope="row"| Pain
 | 0.3 kg
