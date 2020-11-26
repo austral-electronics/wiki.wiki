@@ -88,6 +88,7 @@ Hardware
 * [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] npm install node-red-contrib-generic-ble
 * [https://flows.nodered.org/node/node-red-node-serialport Serial Port] npm install node-red-node-serialport
 * [https://flows.nodered.org/node/node-red-contrib-socketcan Socketcan] npm install node-red-contrib-socketcan
+* [https://flows.nodered.org/node/node-red-contrib-i2c I2C] npm install node-red-contrib-i2c
 
 Buttons and Power management
 * [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] npm install node-red-contrib-enocean
