@@ -1,4 +1,4 @@
-Welcome to [AUSTRAL Electronics http://austral-eng.com/] online documentations.
+Welcome to AUSTRAL Electronics online documentations.
 
 * [[Quantum Calculator]]
 * [[Esprit Motion Controller]]
