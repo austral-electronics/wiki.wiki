@@ -9,7 +9,7 @@ Flows
 
 [[Learn JavaScript]]
 
-[[NodeJS]]
+[[Learn NodeJS]]
 
 Nodes
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
