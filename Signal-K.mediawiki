@@ -1,0 +1,22 @@
+
+https://signalk.org
+
+Web Page : http://192.168.100.96:3000/admin/#/dashboard
+
+Default Login password : admin & quantum
+
+== Node-Red nodes ==
+https://github.com/SignalK/node-red-embedded
+
+https://flows.nodered.org/node/@signalk/node-red-embedded
+
+https://pysselilivet.blogspot.com/2018/07/signalk-measuring-temperature.html
+
+https://github.com/SignalK/signalk-node-red
+
+== Victron Venus ==
+https://www.victronenergy.com/live/venus-os:extended
+
+
+==Simulators ==
+https://panaaj.bitbucket.io/
