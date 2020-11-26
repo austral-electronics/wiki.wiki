@@ -1,6 +1,6 @@
 ^ Back to [[Node-Red]]
 
-Install a node
+Install a new node :
  cd ~/.node-red
  npm install node-red-<nodename>
 
