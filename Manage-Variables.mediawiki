@@ -1,3 +1,5 @@
+^ Back to [[Node-Red]]
+
 * [http://www.steves-internet-guide.com/node-red-variables/ Storing variables]
 * [https://www.youtube.com/watch?v=dfKtwRaKRA0 Node-Red Context and Persisting Data]
 * [https://www.youtube.com/watch?v=JYQXF9JlOsg Backing up and restoring global variables in Node Red]
