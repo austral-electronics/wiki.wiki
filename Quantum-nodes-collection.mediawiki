@@ -113,9 +113,9 @@ Audio
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] npm install node-red-node-ui-microphone
 
 User Interface
+* [https://flows.nodered.org/node/node-red-dashboard Dashboard] npm install node-red-dashboard
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] npm install node-red-contrib-dashboard-bar-chart-data
 * [https://flows.nodered.org/node/node-red-contrib-chartjs Chartjs] npm install node-red-contrib-chartjs
-* [https://flows.nodered.org/node/node-red-dashboard >>Dashboard<<] npm install node-red-dashboard
 * [https://flows.nodered.org/node/node-red-contrib-mdashboard Dashboard Multiple Users] npm install node-red-contrib-mdashboard
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-sum-bars Dashboard Sum bars]
 * [https://flows.nodered.org/node/node-red-contrib-freeboard Freeboard Dashboard] npm install node-red-contrib-freeboard
