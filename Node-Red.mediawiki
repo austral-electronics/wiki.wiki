@@ -1,3 +1,5 @@
+[[Quantum Calculator]]
+
 Tutorial
 * [https://nodered.org/docs/ Official Documentation]
 * [http://www.steves-internet-guide.com/node-red-overview/ steves-internet-guide]
