@@ -1,8 +1,8 @@
 The universal IOT Marine gateway and calculator
 
 * [[Description]]
-* [[Quantum Lite Specifications]]
-* [[Quantum Lite Installation]]
+* [[Quantum Lite Hardware Specifications]]
+* [[Quantum Lite Installation Guide]]
 * [[Node-Red]]
 * [[Signal K]]
 * [[InfluxDB]]
