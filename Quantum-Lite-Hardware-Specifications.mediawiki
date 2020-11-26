@@ -10,9 +10,9 @@
 |
 |
 |-
-! scope="row"| Pain
-| 0.3 kg
-| $0.65
+! scope="row"| CPU
+| ARM v8 Quad-core, 64 bits, 750Mhz
+| 1.5Ghz (improved passive cooling)
 |-
 ! scope="row"| Beurre
 | 0.125 kg
