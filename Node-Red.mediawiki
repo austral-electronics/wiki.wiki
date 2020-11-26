@@ -1,6 +1,6 @@
 ^ Back to [[Quantum Calculator]]
 
-'''Tutorial'''
+'''Tutorials'''
 * [https://nodered.org/docs/ Official Documentation]
 * [http://www.steves-internet-guide.com/node-red-overview/ steves-internet-guide]
 * [[Manage Variables]]
@@ -9,13 +9,6 @@
 
 '''Flows'''
 * [ https://flows.nodered.org/ Official Flows]
-
-[[Manage Variables]]
-
-
-[[Learn JavaScript]]
-
-[[Learn NodeJS]]
 
 '''Nodes'''
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
