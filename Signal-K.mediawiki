@@ -12,10 +12,11 @@ Server -> Default Login :
 
 == Test signal K using a simulated NMEA0183 flow over TCP ==
 
-Instal the panazzolo NMEA simulator 
+Instal the panazzolo NMEA simulator on a PC
+
 https://panaaj.bitbucket.io/
 
-Simulator settings : 
+Launch it and adjust the settings : 
  TCP (Server)
  Port : 4123
 Launch the simulation
