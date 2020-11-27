@@ -1,9 +1,32 @@
 
-https://signalk.org
+== Documentation ==
+*[https://signalk.org Signal K]
+
+== Administration web page ==
 
 Web Page : http://192.168.100.96:3000/admin/#/dashboard
 
 Default Login password : admin & quantum
+
+== test signal k usign a simulated NMEA0183 flow over TCP ==
+
+Instal the panazzolo NMEA simultor 
+https://panaaj.bitbucket.io/
+
+Simulator settings : 
+ TCP (Server)
+ Port : 4123
+Launch the simulation
+
+Signal K -> Server -> Data Connections -> Add a new connection : 
+ Type : NMEA0183 
+ ID=simulator
+ NMEA 0183 source : TCP Client
+ Host : The PC IP address
+ Port 4132
+
+Restart Signal K
+You can see the datas in the Signak K web page -> Data Browser
 
 == Node-Red nodes ==
 https://github.com/SignalK/node-red-embedded
