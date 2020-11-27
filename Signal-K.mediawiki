@@ -2,13 +2,13 @@
 == Documentation ==
 *[https://signalk.org Signal K]
 
-== Administration web page ==
+== Signal K Dashboard ==
 
-Default Signal K Dashboard link : http://192.168.100.96:3000/admin/#/dashboard
+Default link : http://192.168.100.100:3000/admin/#/dashboard
 
-Server mode login :
- Default Login : admin
- Default password : quantum
+Server -> Default Login :
+ Login : admin
+ password : quantum
 
 == Test signal K using a simulated NMEA0183 flow over TCP ==
 
