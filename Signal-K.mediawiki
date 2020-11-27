@@ -19,12 +19,17 @@ Simulator settings :
  Port : 4123
 Launch the simulation
 
+Test the IP flow with Putty : 
+ Host Name : 127.0.0.1
+ Port : 4123
+ Connection type : Raw
+
 Signal K -> Server -> Data Connections -> Add a new connection : 
  Type : NMEA0183 
  ID=simulator
  NMEA 0183 source : TCP Client
  Host : The PC IP address
- Port 4132
+ Port 4123
 
 Restart Signal K
 You can see the datas in the Signak K web page -> Data Browser
