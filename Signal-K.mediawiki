@@ -34,9 +34,9 @@ Signal K -> Server -> Data Connections -> Add a new connection :
  Host : The PC IP address
  Port 4123
 
-Restart Signal K
+Restart Signal K (Button at the right top of the web page)
 
-You can see the datas in the Signak K Dashboard -> Data Browser
+You can see the simulated datas in the Signak K Dashboard -> Data Browser
 
 == Node-Red nodes ==
 https://github.com/SignalK/node-red-embedded
