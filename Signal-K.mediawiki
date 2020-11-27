@@ -9,7 +9,7 @@ Web Page : http://192.168.100.96:3000/admin/#/dashboard
  Default Login : admin
  Default password : quantum
 
-== Test signal k usign a simulated NMEA0183 flow over TCP ==
+== Test signal K using a simulated NMEA0183 flow over TCP ==
 
 Instal the panazzolo NMEA simulator 
 https://panaaj.bitbucket.io/
