@@ -33,7 +33,7 @@ Signal K -> Server -> Data Connections -> Add a new connection :
  Port 4123
 
 Restart Signal K
-You can see the datas in the Signak K web page -> Data Browser
+You can see the datas in the Signak K Dashboard -> Data Browser
 
 == Node-Red nodes ==
 https://github.com/SignalK/node-red-embedded
