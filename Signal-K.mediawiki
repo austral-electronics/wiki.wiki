@@ -11,7 +11,7 @@ Web Page : http://192.168.100.96:3000/admin/#/dashboard
 
 == Test signal k usign a simulated NMEA0183 flow over TCP ==
 
-Instal the panazzolo NMEA simultor 
+Instal the panazzolo NMEA simulator 
 https://panaaj.bitbucket.io/
 
 Simulator settings : 
