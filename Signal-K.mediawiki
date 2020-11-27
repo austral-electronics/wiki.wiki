@@ -5,6 +5,7 @@
 == Quantum Signal K Dashboard ==
 
 Default Ethernet link : http://192.168.100.100:3000/admin/#/dashboard
+
 Default Wifi link : http://192.168.1.100:3000/admin/#/dashboard
 
 Server -> Default Login :
