@@ -50,9 +50,5 @@ https://pysselilivet.blogspot.com/2018/07/signalk-measuring-temperature.html
 
 https://github.com/SignalK/signalk-node-red
 
-== Victron Venus ==
+== Usefull links ==
 https://www.victronenergy.com/live/venus-os:extended
-
-
-==Simulators ==
-https://panaaj.bitbucket.io/
