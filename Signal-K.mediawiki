@@ -52,4 +52,11 @@ https://github.com/SignalK/signalk-node-red
 
 == Usefull links ==
 https://www.victronenergy.com/live/venus-os:extended
+
 https://labs.cd2h.org/gitforager/repository/repository.jsp?id=102506494
+
+https://github.com/SignalK/nmea0183-signalk
+
+https://github.com/SignalK/n2k-signalk
+
+
