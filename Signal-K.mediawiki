@@ -44,10 +44,12 @@ You can also try the Signal K Webapps
 == Connect a Quantum NMEA2000 bus to Signal K ==
 
 Signal K -> Server -> Data Connections -> Add a new connection : 
- Data Type : NMEA2000 
- ID : N2K_M (N2K_S for the secondary port)
+ Data Type :        NMEA2000 
+ ID :               N2K_M (for example for the main bus)
+                    N2K_S (for example for the secondary bus)
  NMEA 2000 Source : Canbus (canboat)
- Interface : can0 (can1 for the secondary port)
+ Interface :        can0 (for the main port)
+                    can1 (for the secondary port)
 
 Note: the secondary CANBus port is isolated
 
