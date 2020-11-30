@@ -53,7 +53,7 @@ Note: the secondary CANBus port is isolated
 
 == Expand the NMEA2000 numbers of connexions ==
 
-You can use a USB or TCP external instrument to have more than 2 Nmea2000 Bus (Actisense, iKonvert, NavLink2, YachDevices)
+If you want to have more than two Nmea2000. You expand the Quantum hardware using an USB or TCP external instrument (Actisense, iKonvert, NavLink2, YachDevices)
 
 == Node-Red nodes ==
 
