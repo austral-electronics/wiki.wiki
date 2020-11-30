@@ -50,21 +50,22 @@ You can also try the Signal K Webapps
 == Connect a Quantum NMEA0183 instrument to Signal K ==
 
 Signal K -> Server -> Data Connections -> Add a new connection : 
- Data Type : NMEA0183 
+ Data Type :        NMEA0183 
  
- ID=GPS
+ ID :               GPS
  
  NMEA 0183 source : serial
 
- Serial Port : /dev/ttyS1   (Serial port 1)
-               /dev/ttyS2   (Serial port 2)
-               /dev/ttyS3   (Serial port 3)
-               /dev/ttyUSB0 (First USB instrument, a USB GPS for example)
-               /Dev/ttyUSB1 (Second USB instrument, etc...)
-               /Dev/ttyACM0 (First Bluetooth instrument, like a GPS or a backup windvane)
+ Serial Port :      /dev/ttyS1   (Serial port 1)
+                    /dev/ttyS2   (Serial port 2)
+                    /dev/ttyS3   (Serial port 3)
+                    /dev/ttyUSB0 (First USB instrument, a USB GPS for example)
+                    /Dev/ttyUSB1 (Second USB instrument, etc...)
+                    /Dev/ttyACM0 (First Bluetooth instrument, like a GPS or a backup windvane)
 
- Baud Rate :   4800         (Default NMEA0183 baudrate)
-               38400        (Default NMEA0183_HS baudrate)
+ Baud Rate :        4800         (Default NMEA0183 baudrate, for a GPS or an instrument)
+                    38400        (Default NMEA0183_HS baudrate, for an INS)
+                    115200       (High speed)
 
 == Connect a Quantum NMEA2000 bus to Signal K ==
 
