@@ -44,6 +44,7 @@ You can also try the Signal K Webapps
 == Add a native NMEA2000 connexion ==
 
 Signal K -> Server -> Data Connections -> Add a new connection : 
+
  Data Type : NMEA2000 
  ID : N2K_M (N2K_S for the secondary port)
  NMEA 2000 Source : Canbus (canboat)
