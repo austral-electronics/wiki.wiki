@@ -63,9 +63,9 @@ Signal K -> Server -> Data Connections -> Add a new connection :
  Serial Port :      /dev/ttyS1   (Serial port 1)
                     /dev/ttyS2   (Serial port 2)
                     /dev/ttyS3   (Serial port 3)
-                    /dev/ttyUSB0 (First USB instrument, a USB GPS for example)
-                    /dev/ttyACM0 (Ublox USB GPS, etc...)
-                    /dev/rfcomm0 (First Bluetooth instrument)
+                    /dev/ttyUSB0 (First USB<->Serial Interface : FTDI, Prolific ...)
+                    /dev/ttyACM0 (First USB instrument : Ublox GPS ...)
+                    /dev/rfcomm0 (Bluetooth instrument)
 
  Baud Rate :        4800         (Default NMEA0183 baudrate, for a GPS or an instrument)
                     38400        (Default NMEA0183_HS baudrate, for an INS)
