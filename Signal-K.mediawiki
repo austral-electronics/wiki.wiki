@@ -25,14 +25,20 @@ Launch the simulation
 
 Test the IP flow with Putty : 
  Host Name : 127.0.0.1
+ 
  Port : 4123
+ 
  Connection type : Raw
 
 Signal K -> Server -> Data Connections -> Add a new connection : 
  Data Type : NMEA0183 
+ 
  ID=simulator
+ 
  NMEA 0183 source : TCP Client
+ 
  Host : The PC IP address
+ 
  Port 4123
 
 Restart Signal K (Button at the right top of the web page)
@@ -40,6 +46,25 @@ Restart Signal K (Button at the right top of the web page)
 You can see the simulated datas in the Signak K Dashboard -> Data Browser
 
 You can also try the Signal K Webapps
+
+== Connect a Quantum NMEA0183 instrument to Signal K ==
+
+Signal K -> Server -> Data Connections -> Add a new connection : 
+ Data Type : NMEA0183 
+ 
+ ID=GPS
+ 
+ NMEA 0183 source : serial
+
+ Serial Port : /dev/ttyS1   (Serial port 1)
+               /dev/ttyS2   (Serial port 2)
+               /dev/ttyS3   (Serial port 3)
+               /dev/ttyUSB0 (First USB instrument, a USB GPS for example)
+               /Dev/ttyUSB1 (Second USB instrument, etc...)
+               /Dev/ttyACM0 (First Bluetooth instrument, like a GPS or a backup windvane)
+
+ Baud Rate :   4800         (Default NMEA0183 baudrate)
+               38400        (Default NMEA0183_HS baudrate)
 
 == Connect a Quantum NMEA2000 bus to Signal K ==
 
