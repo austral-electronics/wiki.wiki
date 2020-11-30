@@ -48,6 +48,9 @@ Signal K -> Server -> Data Connections -> Add a new connection :
  ID : N2K_M (N2K_S for the secondary port)
  NMEA 2000 Source : Canbus (canboat)
  Interface : can0 (can1 for the secondary port)
+
+Note: the secondary CANBus port is isolated
+
  
 == Node-Red nodes ==
 
