@@ -56,7 +56,8 @@ Signal K -> Server -> Data Connections -> Add a new connection :
 
 == Expand the NMEA2000 numbers of connexions ==
 
-If you want to have more than two Nmea2000. You expand the Quantum hardware using an USB or TCP external instrument (Actisense, iKonvert, NavLink2, YachDevices)
+If you want to have more than two Nmea2000.
+You expand the Quantum hardware using an USB or TCP external instrument (Actisense, iKonvert, NavLink2, YachDevices)
 
 == Node-Red nodes ==
 
