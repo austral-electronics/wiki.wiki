@@ -47,7 +47,11 @@ You can see the simulated datas in the Signak K Dashboard -> Data Browser
 
 You can also try the Signal K Webapps
 
-== Connect a Quantum NMEA0183 instrument to Signal K ==
+== Connect an NMEA0183 instrument to Signal K ==
+
+The Quantum calculator as 3 natives serials ports and one bluetooth port.
+
+You can expand the number of connexions using USB or UDP/TCP expansions.
 
 Signal K -> Server -> Data Connections -> Add a new connection : 
  Data Type :        NMEA0183 
@@ -67,7 +71,7 @@ Signal K -> Server -> Data Connections -> Add a new connection :
                     38400        (Default NMEA0183_HS baudrate, for an INS)
                     115200       (High speed)
 
-== Connect a Quantum NMEA2000 bus to Signal K ==
+== Connect an NMEA2000 bus to Signal K ==
 
 Signal K -> Server -> Data Connections -> Add a new connection : 
  Data Type :        NMEA2000 
