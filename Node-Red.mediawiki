@@ -14,6 +14,7 @@
 '''Nodes'''
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
 * [https://www.youtube.com/watch?v=pivBEvFegVs Adding additional Nodes to Node-RED]
+* [[Installed Nodes]]
 * [[Create a Node]]
 * [[Install a node]]
 * [[Remove a node]]
