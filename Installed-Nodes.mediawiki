@@ -6,25 +6,45 @@ node-red-node-tail
 
 
 @senx/node-red-contrib-warpscript
+
 node-red-contrib-austral-collection
+
 node-red-contrib-binary
+
 node-red-contrib-calc
+
 node-red-contrib-cpu
+
 node-red-contrib-file-function-ext
+
 node-red-contrib-influxdb
+
 node-red-contrib-interpolate
+
 node-red-contrib-os
+
 node-red-contrib-pid
+
 node-red-contrib-play-audio
+
 node-red-contrib-python3-function
+
 node-red-contrib-socketcan
+
 node-red-contrib-statistics
+
 node-red-contrib-timeout
+
 node-red-contrib-unsafe-function
+
 node-red-dashboard
+
 node-red-node-ping
+
 node-red-node-random
+
 node-red-node-serialport
+
 node-red-node-smooth
 
 
