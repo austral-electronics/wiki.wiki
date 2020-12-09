@@ -20,4 +20,5 @@
 * [[Install a node]]
 * [[Remove a node]]
 * [[Quantum nodes collection]]
+* [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 * [[Advanced use]]
