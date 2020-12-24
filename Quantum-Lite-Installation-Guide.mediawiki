@@ -26,6 +26,10 @@
  # Send a sentence
  echo -e "TX on /dev/ttyXXX is Working\x0D\x0A" > /dev/ttyXXX
 
-== How to Test a port in console mode ==
+== Change the configuration of the RXD0/TXD0 port ==
+ # Configure in RS232 mode 
+ echo "0" > /sys/class/gpio/gpio24/value
 
+ # Configure in RS485 mode 
+ echo "1" > /sys/class/gpio/gpio24/value
 
