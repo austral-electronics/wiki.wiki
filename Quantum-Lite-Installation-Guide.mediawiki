@@ -2,7 +2,7 @@
 
 * [https://github.com/austral-electronics/wiki/blob/main/QuantumLiteInstalGuide01.pdf Installation Guide]
 
-== Serial port Name in signal K and Node Red ==
+== Serials ports names (Console, signal K, Node Red) ==
 
  Internal RS232 (TXD3, RXD3) :        /dev/ttyAMA1
  Internal RS232 (TXD5, RXD5 :         /dev/ttyAMA2
