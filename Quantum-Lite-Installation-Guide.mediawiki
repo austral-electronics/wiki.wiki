@@ -1,3 +1,31 @@
 ^ Back to [[Quantum Calculator]]
 
 * [https://github.com/austral-electronics/wiki/blob/main/QuantumLiteInstalGuide01.pdf Installation Guide]
+
+== Serial port Name in signal K and Node Red ==
+
+Internal RS232 (TXD3, RXD3) : /dev/ttyAMA1
+Internal RS232 (TXD5, RXD5 : /dev/ttyAMA2
+Internal RS232/RS485 (TXD0, RXD0) : /dev/ttyS0
+External USB GPS : /dev/ttyACM0
+External RS232/RS485 USB converter : /dev/ttyUSB0
+
+== How to Test a port in console mode ==
+ # Verify that the USB equipment is connected
+  lsusb 
+
+ # List of connected ports
+  dmesg | grep tty
+
+ # Configure 
+ stty -F /dev/ttyXXX speed 4800 cs8 -cstopb -parenb
+
+ # Read a flow
+ cat /dev/ttyXXX
+
+ # Send a sentence
+ echo -e "TX on /dev/ttyXXX is Working\x0D\x0A" > /dev/ttyXXX
+
+== How to Test a port in console mode ==
+
+
