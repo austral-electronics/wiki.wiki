@@ -4,11 +4,11 @@
 
 == Serial port Name in signal K and Node Red ==
 
-Internal RS232 (TXD3, RXD3) : /dev/ttyAMA1
-Internal RS232 (TXD5, RXD5 : /dev/ttyAMA2
-Internal RS232/RS485 (TXD0, RXD0) : /dev/ttyS0
-External USB GPS : /dev/ttyACM0
-External RS232/RS485 USB converter : /dev/ttyUSB0
+ Internal RS232 (TXD3, RXD3) :        /dev/ttyAMA1
+ Internal RS232 (TXD5, RXD5 :         /dev/ttyAMA2
+ Internal RS232/RS485 (TXD0, RXD0) :  /dev/ttyS0
+ External USB GPS :                   /dev/ttyACM0
+ External RS232/RS485 USB converter : /dev/ttyUSB0
 
 == How to Test a port in console mode ==
  # Verify that the USB equipment is connected
