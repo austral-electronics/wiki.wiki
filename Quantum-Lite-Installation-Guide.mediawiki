@@ -26,7 +26,7 @@
  # Send a sentence
  echo -e "TX on /dev/ttyXXX is Working\x0D\x0A" > /dev/ttyXXX
 
-== How to change the configuration of the internal multifonction port ==
+== How to change the configuration of the internal RS232/RS485 port ==
  # Configure in RS232 mode 
  echo "0" > /sys/class/gpio/gpio24/value
 
