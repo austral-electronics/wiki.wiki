@@ -17,16 +17,16 @@
  # List of connected ports
   dmesg | grep tty
 
- # Configure 
+ # Configure baudrate
  stty -F /dev/ttyXXX speed 4800 cs8 -cstopb -parenb
 
- # Read a flow
+ # View the data flow
  cat /dev/ttyXXX
 
  # Send a sentence
  echo -e "TX on /dev/ttyXXX is Working\x0D\x0A" > /dev/ttyXXX
 
-== Change the configuration of the RXD0/TXD0 port ==
+== Change the configuration of the internal multifonction port ==
  # Configure in RS232 mode 
  echo "0" > /sys/class/gpio/gpio24/value
 
