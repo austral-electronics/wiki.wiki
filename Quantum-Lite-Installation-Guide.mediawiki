@@ -4,13 +4,13 @@
 
 == Serials ports names in Linux, signal K and Node Red ==
 
- Internal RS232 (TXD3, RXD3) :        /dev/ttyAMA1
- Internal RS232 (TXD5, RXD5 :         /dev/ttyAMA2
- Internal RS232/RS485 (TXD0, RXD0) :  /dev/ttyS0
- External USB GPS :                   /dev/ttyACM0
- External RS232/RS485 USB converter : /dev/ttyUSB0
+ Internal RS232 port (TXD3, RXD3) :     /dev/ttyAMA1
+ Internal RS232 port (TXD5, RXD5 :      /dev/ttyAMA2
+ Internal RS232/RS485 (TXD0, RXD0):     /dev/ttyS0
+ External USB GNSS :                    /dev/ttyACM0, /dev/ttyACM1...
+ External RS232 or RS485 USB converter: /dev/ttyUSB0, /dev/ttyUSB1...
 
-== How to Test a port in console mode ==
+== How to test a serial interface in a linux console ==
  # Verify that the USB equipment is connected
   lsusb 
 
@@ -26,7 +26,7 @@
  # Send a sentence
  echo -e "TX on /dev/ttyXXX is Working\x0D\x0A" > /dev/ttyXXX
 
-== Change the configuration of the internal multifonction port ==
+== How to change the configuration of the internal multifonction port ==
  # Configure in RS232 mode 
  echo "0" > /sys/class/gpio/gpio24/value
 
