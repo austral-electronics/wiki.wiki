@@ -112,6 +112,7 @@ Protocols
 * [https://flows.nodered.org/node/node-red-contrib-advanced-ftp Advanced FTP] npm install node-red-contrib-advanced-ftp
 * [https://flows.nodered.org/node/node-red-contrib-ftp-sftp FTP SFTP] npm install node-red-contrib-ftp-sftp
 * [https://flows.nodered.org/node/node-red-contrib-better-sftp SFTP] npm install node-red-contrib-better-sftp
+* [https://flows.nodered.org/node/node-red-contrib-nmea NMEA0183] npm install node-red-contrib-nmea
 * [https://flows.nodered.org/node/node-red-contrib-serial-modbus ModBus Serial] npm install node-red-contrib-serial-modbus
 * [https://flows.nodered.org/node/node-red-contrib-modbus ModBus TCP] npm install node-red-contrib-modbus 
 * [https://flows.nodered.org/node/node-red-node-ping Ping] npm install node-red-node-ping
