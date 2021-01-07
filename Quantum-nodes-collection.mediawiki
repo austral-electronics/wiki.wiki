@@ -48,6 +48,9 @@ Math
 
 AI 
 * [https://flows.nodered.org/node/node-red-contrib-brain-js Brain JS] npm install node-red-contrib-brain-js
+* [https://flows.nodered.org/node/node-red-contrib-neuralnet Another Brain JS] npm install node-red-contrib-neuralnet
+* [https://flows.nodered.org/node/node-red-contrib-neuralnetwork Another Brain JS] npm install node-red-contrib-neuralnetwork
+* [https://flows.nodered.org/node/node-red-contrib-machine-learning Machine Learning] npm install node-red-contrib-machine-learning
 * [https://flows.nodered.org/node/node-red-contrib-machine-learning-v2 Machine Learning V2] npm install node-red-contrib-machine-learning-v2
 * [https://flows.nodered.org/node/node-red-contrib-tf-model Tensor Flow JS] npm install node-red-contrib-tf-model
 * [https://flows.nodered.org/node/node-red-contrib-tfjs-coco-ssd Tensor Flow JS Object Detection] npm install node-red-contrib-tfjs-coco-ssd
