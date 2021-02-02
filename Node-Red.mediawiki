@@ -22,6 +22,7 @@
 * [[Remove a node]]
 
 '''How-to'''
+* [https://scadavis.io/nodered.html Create a SCADA HMI]
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
 * [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
 * [http://www.steves-internet-guide.com/using-the-exec-node/ Using the Exec Node to Run External Commands]
