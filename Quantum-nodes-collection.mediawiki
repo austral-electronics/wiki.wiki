@@ -110,7 +110,6 @@ Buttons and Power management
 Protocols
 * [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] npm install node-red-contrib-ais
 * [https://flows.nodered.org/node/node-red-contrib-binary Binary] npm install node-red-contrib-binary
-* [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex (ROS2)] npm install node-red-contrib-vortex
 * [https://flows.nodered.org/node/node-red-node-email Email] npm install node-red-node-email
 * [https://flows.nodered.org/node/node-red-contrib-sendgrid Email using Sendgrid] npm install node-red-contrib-sendgrid
 * [https://flows.nodered.org/node/node-red-contrib-ftp FTP] npm install node-red-contrib-ftp
@@ -164,6 +163,8 @@ User Interface
 
 Robotics
 * [https://flows.nodered.org/node/node-red-contrib-ros ROS Bridge] npm install node-red-contrib-ros
+* [https://flows.nodered.org/node/node-red-contrib-ros-wnm ROS WNM] npm install node-red-contrib-ros-wnm
+* [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex for ROS2] npm install node-red-contrib-vortex
 
 Forecast
 * [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
