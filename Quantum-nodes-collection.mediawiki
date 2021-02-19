@@ -141,6 +141,7 @@ Audio Interface
 
 Visual Interface
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] npm install node-red-contrib-dashboard-bar-chart-data
+* [https://flows.nodered.org/node/node-red-contrib-browser-utils Browser Utils] npm install node-red-contrib-browser-utils
 * [https://flows.nodered.org/node/node-red-contrib-chartjs Chartjs] npm install node-red-contrib-chartjs
 * [https://flows.nodered.org/node/node-red-dashboard '''Dashboard'''] npm install node-red-dashboard
 * [https://flows.nodered.org/node/node-red-contrib-mdashboard Dashboard Multiple Users] npm install node-red-contrib-mdashboard
