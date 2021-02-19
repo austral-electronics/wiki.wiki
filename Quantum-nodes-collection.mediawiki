@@ -22,6 +22,7 @@ Messages/Flows management
 * [https://flows.nodered.org/node/node-red-contrib-input-split Message Input Split] npm install node-red-contrib-input-split
 * [https://flows.nodered.org/node/node-red-contrib-stoptimer2 Message Stop Timer 2] npm install node-red-contrib-stoptimer2
 * [https://flows.nodered.org/node/node-red-contrib-persist Persist Data] npm install node-red-contrib-persist
+* [https://flows.nodered.org/node/node-red-contrib-queue-gate Queue Gate] npm install node-red-contrib-queue-gate
 * [https://flows.nodered.org/node/node-red-contrib-wait-paths Wait paths] npm install node-red-contrib-wait-paths
 * [https://flows.nodered.org/node/node-red-contrib-timeout Timeout] npm install node-red-contrib-timeout
 * [https://flows.nodered.org/node/node-red-contrib-unit-converter Unit Converter] npm install node-red-contrib-unit-converter
