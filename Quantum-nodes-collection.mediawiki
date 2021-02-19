@@ -164,6 +164,7 @@ User Interface
 * [https://flows.nodered.org/node/node-red-contrib-ui-statechart UI State Chart] npm install node-red-contrib-ui-statechart
 * [https://flows.nodered.org/node/node-red-contrib-ui-state-trail UI State Trail] npm install node-red-contrib-ui-state-trail
 * [https://flows.nodered.org/node/node-red-node-ui-table UI table]
+* [https://flows.nodered.org/node/node-red-contrib-ui-svg UI SVG] npm install node-red-contrib-ui-svg
 * [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] npm install node-red-contrib-ui-value-trail
 * [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] npm install node-red-contrib-component-dashboard
 
