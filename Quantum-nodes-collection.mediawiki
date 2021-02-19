@@ -164,6 +164,7 @@ User Interface
 Robotics
 * [https://flows.nodered.org/node/node-red-contrib-ros ROS Bridge] npm install node-red-contrib-ros
 * [https://flows.nodered.org/node/node-red-contrib-ros-wnm ROS WNM] npm install node-red-contrib-ros-wnm
+* [https://flows.nodered.org/node/snappy-ros Snappy ROS] npm install snappy-ros
 * [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex for ROS2] npm install node-red-contrib-vortex
 
 Forecast
