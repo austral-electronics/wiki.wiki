@@ -180,6 +180,12 @@ Forecast
 Git
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] npm install node-red-contrib-git-nodes
 
+Energy
+* [https://github.com/victronenergy/node-red-contrib-victron Victron]
+
+CanOpen I/O
+* [https://flows.nodered.org/node/node-red-contrib-canopen-mcan MicroControl CANopen devices]
+
 <!--
 * [https://flows.nodered.org/node/node-red-contrib-ds18b20-sensor ds18b20]
 * [https://flows.nodered.org/node/node-red-node-pi-gpio GPIO] npm install node-red-node-pi-gpio
