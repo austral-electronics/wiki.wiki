@@ -180,6 +180,8 @@ Robotics
 * [https://flows.nodered.org/node/node-red-contrib-ros-wnm ROS WNM] npm install node-red-contrib-ros-wnm
 * [https://flows.nodered.org/node/snappy-ros Snappy ROS] npm install snappy-ros
 * [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex for ROS2] npm install node-red-contrib-vortex
+* [https://github.com/tygoto/node-red-contrib-ros2 ROS2 Test using rclnodejs]
+* [https://github.com/RobotWebTools/rclnodejs rclnodejs]
 
 Forecast
 * [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
