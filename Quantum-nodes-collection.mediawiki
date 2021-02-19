@@ -41,6 +41,7 @@ Math
 * [https://flows.nodered.org/node/node-red-contrib-calc Calc : Basic math] npm install node-red-contrib-calc
 * [https://flows.nodered.org/node/node-red-contrib-interpolate Interpolate 1D] npm install node-red-contrib-interpolate
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
+* [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] npm install node-red-contrib-pid-autotune
 * [https://flows.nodered.org/node/node-red-contrib-statistics Statistics] npm install node-red-contrib-statistics
 * [https://github.com/node-red/node-red-nodes/tree/master/function/random Random] npm i node-red-node-random
 * [https://github.com/node-red/node-red-nodes/tree/master/function/rbe report-by-exception (RBE) and deadband] npm install node-red-node-rbe
