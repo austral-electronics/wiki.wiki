@@ -155,6 +155,7 @@ User Interface
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-average-bars UI Average bars] npm install node-red-contrib-dashboard-average-bars
 * [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] npm install node-red-contrib-ui-contextmenu
 * [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] npm install node-red-node-ui-etable
+* [https://flows.nodered.org/node/node-red-node-ui-iframe UI Frame] npm install node-red-node-ui-iframe
 * [https://flows.nodered.org/node/node-red-contrib-ui-joystick UI Joystick] npm install node-red-contrib-ui-joystick
 * [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] npm install node-red-contrib-ui-led
 * [https://flows.nodered.org/node/node-red-node-ui-microphone UI Microphone] https://flows.nodered.org/node/node-red-node-ui-microphone
