@@ -150,7 +150,6 @@ User Interface
 * [https://flows.nodered.org/node/node-red-contrib-ui_j ui j] npm install node-red-contrib-ui_j
 * [https://flows.nodered.org/node/node-red-contrib-pushover Pushover] npm install node-red-contrib-pushover
 * [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] npm install node-red-contrib-web-worldmap
-
 * [https://flows.nodered.org/node/node-red-contrib-ui-artless-gauge UI artless gauge] npm install node-red-contrib-ui-artless-gauge
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-average-bars UI Average bars] npm install node-red-contrib-dashboard-average-bars
 * [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] npm install node-red-contrib-ui-contextmenu
@@ -166,7 +165,7 @@ User Interface
 * [https://flows.nodered.org/node/node-red-node-ui-list UI list] npm install node-red-node-ui-list
 * [https://flows.nodered.org/node/node-red-contrib-ui-statechart UI State Chart] npm install node-red-contrib-ui-statechart
 * [https://flows.nodered.org/node/node-red-contrib-ui-state-trail UI State Trail] npm install node-red-contrib-ui-state-trail
-* [https://flows.nodered.org/node/node-red-node-ui-table UI table]
+* [https://flows.nodered.org/node/node-red-node-ui-table UI table] npm install node-red-node-ui-table
 * [https://flows.nodered.org/node/node-red-contrib-ui-svg UI SVG] npm install node-red-contrib-ui-svg
 * [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] npm install node-red-contrib-ui-value-trail
 * [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] npm install node-red-node-ui-webcam
