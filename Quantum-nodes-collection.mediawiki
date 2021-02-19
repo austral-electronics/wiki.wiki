@@ -153,6 +153,7 @@ User Interface
 * [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] npm install node-red-contrib-ui-contextmenu
 * [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] npm install node-red-node-ui-etable
 * [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] npm install node-red-contrib-ui-led
+* [https://flows.nodered.org/node/node-red-contrib-ui-multistate-switch UI multistate switch] npm install node-red-contrib-ui-multistate-switch
 * [https://flows.nodered.org/node/node-red-contrib-ui-led-fork UI LED fork] npm install node-red-contrib-ui-led-fork
 * [https://flows.nodered.org/node/node-red-contrib-ui-level UI Level] npm install node-red-contrib-ui-level
 * [https://flows.nodered.org/node/node-red-node-ui-lineargauge UI Linear Gauge] npm install node-red-node-ui-lineargauge
