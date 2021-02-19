@@ -57,6 +57,7 @@ AI
 * [https://flows.nodered.org/node/node-red-contrib-machine-learning-v2 Machine Learning V2] npm install node-red-contrib-machine-learning-v2
 * [https://flows.nodered.org/node/bigml-nodered Machine Learning BigML] npm install bigml-nodered
 * [https://flows.nodered.org/node/node-red-contrib-giant Machine Learning Giant] npm install node-red-contrib-giant
+* [https://flows.nodered.org/node/node-red-contrib-neuralnet Neural Net] npm install node-red-contrib-neuralnet 
 * [https://flows.nodered.org/node/node-red-contrib-tf-model Tensor Flow JS] npm install node-red-contrib-tf-model
 * [https://flows.nodered.org/node/node-red-contrib-tfjs-coco-ssd Tensor Flow JS Object Detection] npm install node-red-contrib-tfjs-coco-ssd
 
