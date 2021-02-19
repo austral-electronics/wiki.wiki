@@ -76,6 +76,7 @@ Cloud
 * [https://flows.nodered.org/node/node-red-contrib-aws-iot-hub AWS IOT Hub] npm install node-red-contrib-aws-iot-hub
 * [https://flows.nodered.org/node/node-red-node-aws AWS Amazon S3] npm install node-red-node-aws
 * [https://flows.nodered.org/node/node-red-contrib-azure-data-lake-storage Azure Data Lake Storage] npm install node-red-contrib-azure-data-lake-storage
+* [https://flows.nodered.org/node/node-red-contrib-azureiothubnode Azure IOT Hub] npm install node-red-contrib-azureiothubnode
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch7 Elastisearch] npm install node-red-contrib-elasticsearch7
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch-jupalcf All in one Elastisearch] npm install node-red-contrib-elasticsearch-jupalcf
 * [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] npm install node-red-contrib-google-cloud
