@@ -114,7 +114,8 @@ https://infrontconsulting.asia/excel-convert-iso-8601-formatted-timestamp-into-d
 === Plot CSV with datplot ===
 http://www.datplot.com/download/
 
-With an editor in 'time' column replace '-' with '/' , 'T' with ' ' , 'Z' with '' and save the .csv
+With an editor replace all ',' with ';'
+with excel in 'time' column replace '-' with '/' , 'T' with ' ' , 'Z' with '' and save the .csv
 
  2021-02-23T13:31:53.895Z    ->    2021/02/23 13:31:53.895
 
