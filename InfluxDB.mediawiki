@@ -88,7 +88,7 @@ So see the datas:
 
 == Database Size ==
 
- du -sh /var/lib/influxdb/data/quantum
+ sudo du -sh /var/lib/influxdb/data/quantum
 
 == Backup and restore a database ==
 
