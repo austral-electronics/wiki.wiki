@@ -86,6 +86,14 @@ So see the datas:
 
 -precision rfc3339
 
+== Database Size ==
+
+ du -sh /var/lib/influxdb/meta
+
+== Backup and restore a database ==
+
+https://docs.influxdata.com/influxdb/v1.8/administration/backup_and_restore/
+
 == Import or export CSV file ==
 
 https://docs.influxdata.com/influxdb/v2.0/write-data/developer-tools/csv/
