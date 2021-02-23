@@ -88,6 +88,7 @@ So see the datas:
 
 == Import or export CSV file ==
 
+https://docs.influxdata.com/influxdb/v2.0/write-data/developer-tools/csv/
 https://stackoverflow.com/questions/50770966/influxdb-data-table-be-downloaded-as-csv-file
 http://googlielmo.blogspot.com/2017/10/exporting-influxdb-data-to-cvs-file.html
 https://getkotori.org/docs/handbook/influxdb.html
