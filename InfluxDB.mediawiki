@@ -3,6 +3,8 @@ https://projetsdiy.fr/tutoriel-influxdb-installation-configuration-macos/
 
 https://projetsdiy.fr/tutoriel-node-red-enregistrer-mesures-dht22-mysensors-influxdb/
 
+https://funprojects.blog/2020/02/01/influxdb-with-node-red/
+
 <!--https://bentek.fr/influxdb-grafana-raspberry-pi/-->
 
 === Node documentation ===
