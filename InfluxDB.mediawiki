@@ -46,7 +46,7 @@ To go further :
 
 https://flows.nodered.org/node/node-red-contrib-influxdb
 
-store your boatspeed flow in msg.payload
+store your datas flow in a msg.payload array
 
 Add a 'InfluxDB Out' node and configure it :
 
