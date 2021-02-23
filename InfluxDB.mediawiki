@@ -28,12 +28,12 @@ Open influxDB (in a console)
  influx
 
 Create a new Database and show all databases :
- > CREATE DATABASE boatspeed
+ > CREATE DATABASE quantum
  > SHOW DATABASES
 
 Create a new retention Policy and show it :
- > CREATE RETENTION POLICY "a_year" ON boatspeed DURATION 365d REPLICATION 1 DEFAULT
- > SHOW RETENTION POLICIES ON boatspeed
+ > CREATE RETENTION POLICY "3 months" ON quantum DURATION 90d REPLICATION 1 DEFAULT
+ > SHOW RETENTION POLICIES ON quantum
 
 Quit influx :
  > quit
