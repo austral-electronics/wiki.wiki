@@ -73,7 +73,7 @@ So see the datas:
   name
   ----
   navigation
- >select * from navigation
+ >select time,Boatspeed,AW_angle from navigation where time > now() - 1m
 
 == Import or export CSV file ==
 
