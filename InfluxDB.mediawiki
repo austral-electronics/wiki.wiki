@@ -55,15 +55,28 @@ Add a 'InfluxDB Out' node and configure it :
  Database : quantum
 
 
-
+In a console:
  influx
 
  >SHOW SERIES ON quantum
 
+show:
  key
  ---
  navigation
 
+So see the datas:
+ > use farwind
+  Using database farwind
+ > show measurements
+  name: measurements
+  name
+  ----
+  navigation
+ >select * from navigation
+
+
+ 
 == Import or export CSV file ==
 
 https://stackoverflow.com/questions/50770966/influxdb-data-table-be-downloaded-as-csv-file
