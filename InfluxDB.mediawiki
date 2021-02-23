@@ -68,11 +68,13 @@ show:
 So see the datas:
  > use farwind
   Using database farwind
+
  > show measurements
   name: measurements
   name
   ----
   navigation
+
  >select time,Boatspeed,AW_angle from navigation where time > now() - 1m
   name: navigation
   time                Boatspeed AW_angle
