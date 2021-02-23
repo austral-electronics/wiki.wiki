@@ -52,17 +52,17 @@ Add a 'InfluxDB Out' node and configure it :
 
  Host : 127.0.0.1
  Port : 8086
- Database : boatspeed
+ Database : quantum
 
 
 
  influx
 
- >SHOW SERIES ON boatspeed
+ >SHOW SERIES ON quantum
 
  key
  ---
- msg.payload
+ navigation
 
 == Import or export CSV file ==
 
