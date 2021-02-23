@@ -84,6 +84,8 @@ So see the datas:
   1614074120880261180           -30.1
   1614074120880583580 16.5      
 
+-precision rfc3339
+
 == Import or export CSV file ==
 
 https://stackoverflow.com/questions/50770966/influxdb-data-table-be-downloaded-as-csv-file
@@ -92,6 +94,8 @@ https://getkotori.org/docs/handbook/influxdb.html
 
 Export to a csv file :
  influx -database 'quantum' -execute 'SELECT * FROM navigation' -format csv > ~/influxdb-export/navigation.csv
+
+ influx -precision rfc3339 -database 'quantum' -execute 'SELECT * FROM navigation where time > now() - 1m' -format csv > ~/influxdb-export/navigation.csv
 
 === Web Admin (Deprecated) ===
 https://docs.influxdata.com/chronograf/v1.7/administration/transition-web-admin-interface/#web-admin-interface
