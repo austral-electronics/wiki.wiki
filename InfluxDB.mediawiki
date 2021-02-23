@@ -5,6 +5,10 @@ https://projetsdiy.fr/tutoriel-node-red-enregistrer-mesures-dht22-mysensors-infl
 
 <!--https://bentek.fr/influxdb-grafana-raspberry-pi/-->
 
+=== Node documentation ===
+
+* [https://flows.nodered.org/node/node-red-contrib-influxdb node-red-contrib-influxdb]
+
 === Configure InfluxDB ===
 Vérify if influxDB is running (in a console) :
  curl -sl -I localhost:8086/ping
