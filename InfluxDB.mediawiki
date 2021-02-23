@@ -111,5 +111,8 @@ Export to a csv file :
 
 https://infrontconsulting.asia/excel-convert-iso-8601-formatted-timestamp-into-datetime/
 
+=== Plot CSV===
+http://www.datplot.com/download/
+
 === Web Admin (Deprecated) ===
 https://docs.influxdata.com/chronograf/v1.7/administration/transition-web-admin-interface/#web-admin-interface
