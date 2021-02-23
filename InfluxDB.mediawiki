@@ -113,6 +113,7 @@ https://infrontconsulting.asia/excel-convert-iso-8601-formatted-timestamp-into-d
 
 === Plot CSV===
 http://www.datplot.com/download/
+File -> Load New Data Source -> \\quantum\partage\influxdb-export\navigation.csv
 
 === Web Admin (Deprecated) ===
 https://docs.influxdata.com/chronograf/v1.7/administration/transition-web-admin-interface/#web-admin-interface
