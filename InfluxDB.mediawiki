@@ -74,6 +74,13 @@ So see the datas:
   ----
   navigation
  >select time,Boatspeed,AW_angle from navigation where time > now() - 1m
+  name: navigation
+  time                Boatspeed AW_angle
+  ----                --------- --------
+  1614074120461105089           -30.1
+  1614074120461315066 16.5      
+  1614074120880261180           -30.1
+  1614074120880583580 16.5      
 
 == Import or export CSV file ==
 
