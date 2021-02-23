@@ -101,5 +101,7 @@ Export to a csv file :
 
  influx -precision rfc3339 -database 'quantum' -execute 'SELECT * FROM navigation where time > now() - 1m' -format csv > ~/git/influxdb-export/navigation.csv
 
+https://infrontconsulting.asia/excel-convert-iso-8601-formatted-timestamp-into-datetime/
+
 === Web Admin (Deprecated) ===
 https://docs.influxdata.com/chronograf/v1.7/administration/transition-web-admin-interface/#web-admin-interface
