@@ -75,14 +75,14 @@ So see the datas:
   navigation
  >select * from navigation
 
-
- 
 == Import or export CSV file ==
 
 https://stackoverflow.com/questions/50770966/influxdb-data-table-be-downloaded-as-csv-file
 http://googlielmo.blogspot.com/2017/10/exporting-influxdb-data-to-cvs-file.html
 https://getkotori.org/docs/handbook/influxdb.html
 
+Export to a csv file :
+ influx -database 'quantum' -execute 'SELECT * FROM navigation' -format csv > ~/influxdb-export/navigation.csv
 
 === Web Admin (Deprecated) ===
 https://docs.influxdata.com/chronograf/v1.7/administration/transition-web-admin-interface/#web-admin-interface
