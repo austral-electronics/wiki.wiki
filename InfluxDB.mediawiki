@@ -107,7 +107,7 @@ Export to a csv file :
  mkdir influxdb-export
  influx -database 'quantum' -execute 'SELECT * FROM navigation' -format csv > ~/git/influxdb-export/navigation.csv
 
- influx -precision rfc3339 -database 'quantum' -execute 'SELECT * FROM navigation where time > now() - 1m' -format csv > ~/git/influxdb-export/navigation.csv
+ influx -precision rfc3339 -database 'quantum' -execute 'SELECT * FROM navigation where time > now() - 1m fill(previous)' -format csv > ~/git/influxdb-export/navigation.csv
 
 https://infrontconsulting.asia/excel-convert-iso-8601-formatted-timestamp-into-datetime/
 
