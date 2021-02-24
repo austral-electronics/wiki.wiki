@@ -6,6 +6,7 @@ Plugins:
 * [https://grafana.com/grafana/plugins Plugins List]
 * [https://grafana.com/grafana/plugins/fatcloud-windrose-panel fatcloud-windrose-panel]
 * [https://grafana.com/grafana/plugins/pr0ps-trackmap-panel?pg=plugins&plcmt=featured-undefined Track Map]
+* [https://grafana.com/grafana/plugins/scadavis-synoptic-panel?pg=plugins&plcmt=featured-undefined Scadavis SCADA-Like]
 
 Add a pluging:
 
