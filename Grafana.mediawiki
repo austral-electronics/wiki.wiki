@@ -1,8 +1,14 @@
 * [https://www.youtube.com/channel/UCPmKamRcnyPwUtNFb5rwzBg/videos Grafana video tutorials]
 * [https://corlysis.com/docs/tutorials/get-csv-data/#download-raw-data-from-influxdb-in-csv-format Export in CSV]
 
+PLUGINS:
+* [https://grafana.com/grafana/plugins Plugins List]
+* [https://grafana.com/grafana/plugins/fatcloud-windrose-panel fatcloud-windrose-panel]
 
-https://grafana.com/grafana/plugins/fatcloud-windrose-panel
+Add a pluging:
+
+ sudo grafana-cli plugins install grafana-piechart-panel
+ service grafana-server restart
 
 <!--
 https://bentek.fr/influxdb-grafana-raspberry-pi/
