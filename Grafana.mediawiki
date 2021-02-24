@@ -5,6 +5,7 @@ Tutorials:
 Plugins:
 * [https://grafana.com/grafana/plugins Plugins List]
 * [https://grafana.com/grafana/plugins/fatcloud-windrose-panel fatcloud-windrose-panel]
+* [https://grafana.com/grafana/plugins/pr0ps-trackmap-panel?pg=plugins&plcmt=featured-undefined Track Map]
 
 Add a pluging:
 
