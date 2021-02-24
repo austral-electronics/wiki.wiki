@@ -12,6 +12,9 @@ Add a pluging:
  sudo grafana-cli plugins install grafana-piechart-panel
  service grafana-server restart
 
+Backup and Restore 👍 
+* [https://pypi.org/project/grafana-backup/ Grafana Backup in Python]
+
 <!--
 https://bentek.fr/influxdb-grafana-raspberry-pi/
 * [https://www.youtube.com/watch?v=JdV4x925au0 Node-Red, InfluxDB, and Grafana Tutorial on a Raspberry Pi - Video]
