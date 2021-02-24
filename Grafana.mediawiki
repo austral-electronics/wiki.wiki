@@ -12,7 +12,8 @@ Add a pluging:
  sudo grafana-cli plugins install grafana-piechart-panel
  service grafana-server restart
 
-Backup and Restore 👍 
+Backup and Restore:
+* [https://grafana.com/docs/grafana/latest/dashboards/export-import/ Export/Import]
 * [https://pypi.org/project/grafana-backup/ Grafana Backup in Python]
 
 <!--
