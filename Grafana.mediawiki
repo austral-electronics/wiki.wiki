@@ -1,6 +1,7 @@
 Tutorials:
 * [https://www.youtube.com/channel/UCPmKamRcnyPwUtNFb5rwzBg/videos Grafana video tutorials]
 * [https://corlysis.com/docs/tutorials/get-csv-data/#download-raw-data-from-influxdb-in-csv-format Export in CSV]
+* [https://flows.nodered.org/flow/8e96b8630c4edc866aa0459354033c9b/in/u1hmO7pQPVSi Grafana in Node-red]
 
 Plugins:
 * [https://grafana.com/grafana/plugins Plugins List]
