@@ -1,7 +1,10 @@
 ^ Back to [[Node-Red]]
 
+== N-API METHOD ==: 
 * [https://nodejs.org/api/addons.html C++ Addons N-API Official documentation]
 
+== Node-gyp == :
 The addon is loaded with 'require' in 'settings.js' and used in a function node
 
 * [https://www.npmjs.com/package/node-pre-gyp Node-gyp]
+* [https://github.com/springmeyer/node-addon-example Example]
