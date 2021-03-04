@@ -73,6 +73,7 @@ Data
 
 Database
 * [https://flows.nodered.org/node/node-red-contrib-influxdb '''Influxdb'''] npm install node-red-contrib-influxdb
+* [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 stackhero-influxdb-v2] node-red-contrib-stackhero-influxdb-v2
 * [https://flows.nodered.org/node/node-red-contrib-redis Redis] npm install node-red-contrib-redis
 * [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript Warpscript Warp 10] npm install @senx/node-red-contrib-warpscript
 * [https://www.npmjs.com/package/node-red-contrib-tdengine TDengine] npm install td2.0-connector
