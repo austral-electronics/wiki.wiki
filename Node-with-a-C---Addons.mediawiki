@@ -8,6 +8,9 @@ TUTORIALS :
 N-API METHOD : 
 * [https://nodejs.org/api/addons.html C++ Addons N-API Official documentation]
 
+NPM with Prebuild binaries :
+* [https://github.com/prebuild/prebuildify prebuildify]
+
 NODE-GYP :
 The addon is loaded with 'require' in 'settings.js' and used in a function node
 
