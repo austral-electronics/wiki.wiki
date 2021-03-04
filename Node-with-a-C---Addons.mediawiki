@@ -1,0 +1,4 @@
+^ Back to [[Node-Red]]
+
+ cd ~/.node-red
+ npm uninstall node-red-<nodename>
