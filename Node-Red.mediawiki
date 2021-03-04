@@ -22,6 +22,7 @@
 * [[Remove a node]]
 
 '''How-to'''
+* [https://nodejs.org/api/addons.html Node with a C++ Addons]
 * [https://scadavis.io/nodered.html Create a SCADA-like HMI]
 * [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Idem]
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
