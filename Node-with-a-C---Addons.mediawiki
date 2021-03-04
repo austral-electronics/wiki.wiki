@@ -1,7 +1,5 @@
 ^ Back to [[Node-Red]]
 
-https://medium.com/jspoint/a-simple-guide-to-load-c-c-code-into-node-js-javascript-applications-3fcccf54fd32
-
 TUTORIALS : 
 * [ https://medium.com/jspoint/a-simple-guide-to-load-c-c-code-into-node-js-javascript-applications-3fcccf54fd32 A simple guide to load C/C++ code into Node.js JavaScript Applications]
 
