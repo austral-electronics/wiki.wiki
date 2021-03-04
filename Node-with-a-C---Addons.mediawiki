@@ -1,5 +1,7 @@
 ^ Back to [[Node-Red]]
 
-* [https://nodejs.org/api/addons.html C++ Addons Official documentation]
+* [https://nodejs.org/api/addons.html C++ Addons N-API Official documentation]
 
 The addon is loaded with 'require' in 'settings.js' and used in a function node
+
+* [https://www.npmjs.com/package/node-pre-gyp Node-gyp]
