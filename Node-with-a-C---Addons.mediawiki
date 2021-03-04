@@ -1,4 +1,5 @@
 ^ Back to [[Node-Red]]
 
- cd ~/.node-red
- npm uninstall node-red-<nodename>
+* [https://nodejs.org/api/addons.html C++ Addons Official documentation]
+
+The addon is loaded with 'require' in 'settings.js' and used in a function node
