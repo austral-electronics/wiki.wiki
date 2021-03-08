@@ -20,7 +20,7 @@ N-API EXAMPLES :
 Object and function references :
 * [https://napi.inspiredware.com/special-topics/object-function-refs.html Object and function references]
 
-Async Worker (C/C++ code run in the background instead of on Node’s main event loop) : 
+Async Worker (CPU heavy C/C++ task running in the background instead of on Node’s main event loop) : 
 * [https://napi.inspiredware.com/special-topics/asyncworker.html#Introduction asyncworker Introduction]
 * [https://github.com/nodejs/node-addon-api/blob/main/doc/async_worker.md github async_worker]
 
