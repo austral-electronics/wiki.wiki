@@ -2,6 +2,7 @@
 
 TUTORIALS : 
 
+* [https://napi.inspiredware.com/getting-started/first.html The N-API Resource]
 * [https://github.com/nodejs/node-addon-examples node-addon-examples]
 * [https://medium.com/@marcinbaraniecki/extending-node-js-with-native-c-modules-63294a91ce4 extending-node-js-with-native-c-modules]
 * [https://medium.com/@a7ul/beginners-guide-to-writing-nodejs-addons-using-c-and-n-api-node-addon-api-9b3b718a9a7f beginners-guide-to-writing-nodejs-addons]
