@@ -13,6 +13,9 @@ TUTORIALS :
 N-API METHOD : 
 * [https://nodejs.org/api/addons.html C++ Addons N-API Official documentation]
 
+N-API EXAMPLES :
+* [https://github.com/wadey/node-microtime node-microtime]
+ 
 NPM with Prebuild binaries :
 * [https://github.com/prebuild/prebuildify prebuildify]
 
