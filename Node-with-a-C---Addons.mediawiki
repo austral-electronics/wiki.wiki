@@ -22,6 +22,7 @@ Object and function references :
 
 Async Worker (C/C++ code run in the background instead of on Node’s main event loop) : 
 * [https://napi.inspiredware.com/special-topics/asyncworker.html#Introduction asyncworker Introduction]
+* [https://github.com/nodejs/node-addon-api/blob/main/doc/async_worker.md github async_worker]
 
 Prebuild binaries :
 * [https://github.com/prebuild/prebuildify prebuildify]
