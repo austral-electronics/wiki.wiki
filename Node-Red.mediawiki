@@ -20,6 +20,7 @@
 * [[Create a Node]]
 * [[Install a node]]
 * [[Remove a node]]
+* [https://github.com/node-red/node-red-nodegen Node Generator]
 
 '''How-to'''
 * [https://scadavis.io/nodered.html Create a SCADA-like HMI]
