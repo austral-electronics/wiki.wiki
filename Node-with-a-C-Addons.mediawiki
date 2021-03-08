@@ -17,6 +17,9 @@ N-API METHOD :
 N-API EXAMPLES :
 * [https://github.com/wadey/node-microtime node-microtime]
 
+Generator (quickly generate a skeleton module using N-API) :
+* [https://www.npmjs.com/package/generator-napi-module generator-napi-module]
+
 Object and function references :
 * [https://napi.inspiredware.com/special-topics/object-function-refs.html Object and function references]
 
