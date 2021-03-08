@@ -20,8 +20,10 @@ N-API EXAMPLES :
 Async Worker (C/C++ code run in the background instead of on Node’s main event loop) : 
 * [https://napi.inspiredware.com/special-topics/asyncworker.html#Introduction asyncworker Introduction]
 
-NPM with Prebuild binaries :
+Prebuild binaries :
 * [https://github.com/prebuild/prebuildify prebuildify]
+* [https://napi.inspiredware.com/build-tools/node-pre-gyp.html node-pre-gyp]
+* [https://napi.inspiredware.com/build-tools/prebuild.html prebuild]
 
 NODE-GYP :
 The addon is loaded with 'require' in 'settings.js' and used in a function node
