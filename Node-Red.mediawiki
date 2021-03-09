@@ -35,4 +35,5 @@
 
 '''Speed up & Obfuscate'''
 * [[Bytenode : Hide node JS source code]]
+* [https://cython.readthedocs.io/en/latest/src/tutorial/cython_tutorial.html Cython compile Python]
 * [[Node with a C Addons]]
