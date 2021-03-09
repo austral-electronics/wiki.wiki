@@ -3,6 +3,7 @@
 * [https://github.com/OsamaAbbas/bytenode#readme GitHub Bytenode]
 * [https://medium.com/hackernoon/how-to-compile-node-js-code-using-bytenode-11dcba856fa9 How to Compile Node.js Code Using Bytenode?]
 
+https://hackernoon.com/how-to-compile-node-js-code-using-bytenode-11dcba856fa9
 https://www.hebergementwebs.com/nouvelles/comment-compiler-le-code-node-js-en-utilisant-bytenode
 https://anees.in/compile-nodejs-code-using-bytenode/
 https://freesoft.dev/program/154481603
