@@ -40,6 +40,19 @@ Run:
 Console Output:
  Value: 30
 
+2) Test it from node-red:
+ cd .node-red
+ cp settings.js settings.bkup
+
+Add the module to the settings :
+
+ nano settings.js
+
+ functionGlobalContext: {
+      cal: require('cal'),
+      ....
+
+
 2) Install bytenode:
 
  cd .node-red
