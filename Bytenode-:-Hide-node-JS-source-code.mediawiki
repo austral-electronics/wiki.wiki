@@ -112,6 +112,21 @@ Create test.js
  var value = tools.sum(10,20);
  console.log('sum=' + value);
 
+test it:
+ node test.js
+
+Install the private module in node-red: 
+ cd ~/.node-red
+ npm install ~/git/private_module
+
+Relaunch node red:
+ node-red-stop && node-red-start
+
+Function in node red
+ const myTools = global.get('myTools');
+ myTools.print();
+ msg.payload=myTools.sum(10,20);
+ return msg;
 
 
 
