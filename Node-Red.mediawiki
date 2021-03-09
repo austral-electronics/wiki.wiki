@@ -32,6 +32,6 @@
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 * [[Alerts & Notifications]]
 
-* [[bytenode : Hide node JS source code]]
+* [[Bytenode : Hide node JS source code]]
 * [[Node with a C Addons]]
 * [[Advanced use]]
