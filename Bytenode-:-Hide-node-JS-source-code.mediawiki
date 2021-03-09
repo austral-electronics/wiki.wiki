@@ -8,7 +8,7 @@ Tutorial bytenode :
 * [https://freesoft.dev/program/154481603 bytenode]
 * [https://www.hebergementwebs.com/nouvelles/comment-compiler-le-code-node-js-en-utilisant-bytenode comment-compiler-le-code-node-js-en-utilisant-bytenode]
 
-Tutorial : call a node JS module in node-red:
+Tutorial : Call a node JS module in node-red:
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 
 Install bytenode:
