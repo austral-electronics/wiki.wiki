@@ -128,5 +128,11 @@ Function in node red
  msg.payload=myTools.sum(10,20);
  return msg;
 
+ cd ~/git/private_module
+ cat package.json
+change "main":
+  "main": "index.jsc",
+
+ 
 
 
