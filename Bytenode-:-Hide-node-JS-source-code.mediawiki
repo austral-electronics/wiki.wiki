@@ -80,8 +80,22 @@ Add an inject and debug function to test-in :
 
 2) Install bytenode:
 
+Install bytecode
+
  cd .node-red
  sudo npm install -g bytenode
 
-Call a compiled module in node-red: 
+Modify index.js
+ module.exports = function sum(a,b) {
+    return a+b
+ }
+
+Compile :
+ bytenode --compile index.js
+
+Create test.js
+ var tools = require('private_module');
+ var value = tools.sum(10,20);
+ console.log('value'+value);
+
 
