@@ -98,7 +98,7 @@ Compile index.js in index.jcs :
  bytenode --compile index.js
 
 Install bytenode in the project :
-npm install bytenode --save
+ npm install bytenode --save
 
 Create test.js
  require('bytenode');
