@@ -106,4 +106,15 @@ Create test.js
  var value = tools.sum(10,20);
  console.log('sum=' + value);
 
+Marche:
+ module.exports = function Something() {
+     console.log('bla bla');
+ }
+
+et
+ require('bytenode');
+ var tools = require('./index2.jsc');
+ tools();
+
+
 
