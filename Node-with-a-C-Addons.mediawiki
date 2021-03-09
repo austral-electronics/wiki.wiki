@@ -37,6 +37,7 @@ Prebuild binaries :
 * [https://github.com/prebuild/prebuildify prebuildify]
 * [https://napi.inspiredware.com/build-tools/node-pre-gyp.html node-pre-gyp]
 * [https://napi.inspiredware.com/build-tools/prebuild.html prebuild]
+* [https://github.com/oznu/node-pty-prebuilt-multiarch node-pty-prebuilt-multiarch]
 
 NODE-GYP :
 The addon is loaded with 'require' in 'settings.js' and used in a function node
