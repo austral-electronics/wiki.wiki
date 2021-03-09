@@ -1,3 +1,4 @@
+^ Back to [[Node-Red]]
 
 * [https://github.com/OsamaAbbas/bytenode#readme GitHub Bytenode]
 * [https://medium.com/hackernoon/how-to-compile-node-js-code-using-bytenode-11dcba856fa9 How to Compile Node.js Code Using Bytenode?]
