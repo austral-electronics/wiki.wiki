@@ -31,5 +31,7 @@
 * [http://www.steves-internet-guide.com/using-the-exec-node/ Using the Exec Node to Run External Commands]
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 * [[Alerts & Notifications]]
+
+* [[Hide node JS code]]
 * [[Node with a C Addons]]
 * [[Advanced use]]
