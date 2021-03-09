@@ -11,12 +11,11 @@ Tutorial bytenode :
 Tutorial : Call a node JS module in node-red:
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 
-Install bytenode:
+1) First test with a simple node JS module :
 
- cd .node-red
- sudo npm install -g bytenode
-
-First test with a simple node JS module :
+ cd ~/git
+ mkdir bytenode_test
+ cd bytenode_test
 
 Create 'cal.js' :
 
@@ -40,6 +39,11 @@ Run:
 
 Console Output:
  Value: 30
+
+2) Install bytenode:
+
+ cd .node-red
+ sudo npm install -g bytenode
 
 Call a compiled module in node-red: 
 
