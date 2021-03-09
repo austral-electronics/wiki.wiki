@@ -50,10 +50,10 @@ Install the private module in node-red:
  cd ~/.node-red
  npm install ~/git/private_module
 
-To view the copy :
+The installed module is in :
  cd ~/.node-red/node_modules/private_module
 
-Add the module to the Node Red functionGlobalContext, edit :
+Add the module to the Node Red functionGlobalContext, edit settings.js :
 
  nano settings.js
 
@@ -67,7 +67,7 @@ Relaunch node red:
 
  node-red-stop && node-red-start
 
-Create a node-red function:
+Create a node-red test function:
 
  const myTools = global.get('myTools');
  msg.payload=myTools.sum(10,20);
