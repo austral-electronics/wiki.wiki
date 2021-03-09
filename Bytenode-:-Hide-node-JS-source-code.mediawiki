@@ -85,17 +85,22 @@ Install bytecode
  cd .node-red
  sudo npm install -g bytenode
 
-Modify index.js
+Modify index.js:
+ cd ~/git/private_module
+ nano index.js
+
+And modify with:
  module.exports = function sum(a,b) {
     return a+b
  }
 
-Compile :
+Compile index.js in index.jcs :
  bytenode --compile index.js
 
 Create test.js
- var tools = require('private_module');
+ require('bytenode');
+ var tools = require('./index.jsc');
  var value = tools.sum(10,20);
- console.log('value'+value);
+ console.log('sum=' + value);
 
 
