@@ -4,7 +4,7 @@ Tutorial bytenode :
 * [https://github.com/OsamaAbbas/bytenode#readme GitHub Bytenode]
 * [https://medium.com/hackernoon/how-to-compile-node-js-code-using-bytenode-11dcba856fa9 How to Compile Node.js Code Using Bytenode?]
 
-* [https://anees.in/compile-nodejs-code-using-bytenode/ Ccompile nodejs usig bytecode]
+* [https://anees.in/compile-nodejs-code-using-bytenode/ Ccompile nodejs using bytecode]
 * [https://freesoft.dev/program/154481603 bytenode]
 * [https://www.hebergementwebs.com/nouvelles/comment-compiler-le-code-node-js-en-utilisant-bytenode comment-compiler-le-code-node-js-en-utilisant-bytenode]
 
