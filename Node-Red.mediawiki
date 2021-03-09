@@ -33,6 +33,6 @@
 * [[Alerts & Notifications]]
 * [[Advanced use]]
 
-'''Compile & Obfuscate'''
+'''Speed up & Obfuscate'''
 * [[Bytenode : Hide node JS source code]]
 * [[Node with a C Addons]]
