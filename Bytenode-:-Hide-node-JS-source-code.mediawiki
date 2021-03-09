@@ -16,5 +16,30 @@ Install bytenode:
  cd .node-red
  sudo npm install -g bytenode
 
+First test with a simple node JS module :
+
+Create 'cal.js' :
+
+ module.exports = {
+    sum: function(a,b) {
+        return a+b
+    },
+    multiply: function(a,b) {
+        return a*b
+    }
+ };
+
+And 'app.js'
+
+ var tools = require("./cal.js");
+ var value = tools.sum(10,20);
+ console.log("Value: "+value);
+
+Run:
+ node app.js
+
+Console Output:
+ Value: 30
+
 Call a compiled module in node-red: 
 
