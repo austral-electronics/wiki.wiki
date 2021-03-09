@@ -100,6 +100,7 @@ System
 * [https://flows.nodered.org/node/node-red-contrib-linux-memory Memory Usage] npm install node-red-contrib-linux-memory
 * [https://flows.nodered.org/node/node-red-contrib-process-env Process-env] npm install node-red-contrib-process-env
 * [https://flows.nodered.org/node/node-red-contrib-ip IP Address] npm install node-red-contrib-ip
+* [https://www.npmjs.com/package/node-red-contrib-xterm XTERM a Linux terminal front-end] npm install bartbutenaers/node-red-contrib-xterm
 
 Hardware
 * [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] npm install node-red-contrib-generic-ble
