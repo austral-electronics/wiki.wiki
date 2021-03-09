@@ -49,6 +49,8 @@ with
 Install the private module in node-red: 
  cd ~/.node-red
  npm install ~/git/private_module
+
+To view the copy :
  cd ~/.node-red/node_modules/private_module
 
 Add the module to the Node Red functionGlobalContext, edit :
@@ -61,37 +63,20 @@ Add :
       myTools:require("private_module"),
       ...
 
+Relaunch node red:
 
-nano app.js
-
- var tools = require("./cal.js");
- var value = tools.sum(10,20);
- console.log("Value: "+value);
-
-Run:
- node app.js
-
-Console Output:
- Value: 30
-
-2) Test it from node-red:
- cd .node-red
- cp settings.js settings.bkup
-
-Add the module to the settings :
-
-nano settings.js > add the module to the functionGlobalContext
-
- functionGlobalContext: {
-      myTools: require('~/git/bytenode_test/cal'),
-      ....
+ node-red-stop && node-red-start
 
 Create a node-red function:
 
- var tools = global.get('myTools');
- msg.payload = tools.sum(10,20);
+ const myTools = global.get('myTools');
+ msg.payload=myTools.sum(10,20);
  return msg;
 
+Add an inject and debug function to test-in : 
+
+ msg.payload : number
+ 30
 
 2) Install bytenode:
 
