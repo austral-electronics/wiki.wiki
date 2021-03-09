@@ -46,6 +46,22 @@ with
     }
  };
 
+Install the private module in node-red: 
+ cd ~/.node-red
+ npm install ~/git/private_module
+ cd ~/.node-red/node_modules/private_module
+
+Add the module to the Node Red functionGlobalContext, edit :
+
+ nano settings.js
+
+Add :
+
+ functionGlobalContext: {
+      myTools:require("private_module"),
+      ...
+
+
 nano app.js
 
  var tools = require("./cal.js");
