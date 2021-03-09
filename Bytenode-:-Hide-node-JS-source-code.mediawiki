@@ -131,7 +131,7 @@ Function in node red
  cd ~/git/private_module
  cat package.json
 change "main":
-  "main": "index.jsc",
+  "main": "index",
 
  
 
