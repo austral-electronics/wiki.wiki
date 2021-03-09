@@ -17,7 +17,7 @@ Tutorial : Call a node JS module in node-red:
  mkdir bytenode_test
  cd bytenode_test
 
-Create 'cal.js' :
+nano cal.js
 
  module.exports = {
     sum: function(a,b) {
@@ -28,7 +28,7 @@ Create 'cal.js' :
     }
  };
 
-And 'app.js'
+nano app.js
 
  var tools = require("./cal.js");
  var value = tools.sum(10,20);
