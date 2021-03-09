@@ -12,13 +12,30 @@ Tutorial : Create and call a NPM module in node-red:
 * [https://docs.npmjs.com/creating-node-js-modules Create de node js module]
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 
-1) First test with a simple node JS module :
+1) First test a simple node JS module called from Node-red :
 
  cd ~/git
- mkdir bytenode_test
- cd bytenode_test
+ mkdir cd private_module/
+ cd private_module/
 
-nano cal.js
+Initialize the NPM
+ npm init
+
+ package name: (private_module) private_module
+ version: (1.0.0) 
+ description: Quantum private module
+ entry point: (index.js) 
+ test command: 
+ git repository: 
+ keywords: 
+ author:
+ license: (ISC)
+
+Edit index.js
+
+ nano index.js
+
+with
 
  module.exports = {
     sum: function(a,b) {
