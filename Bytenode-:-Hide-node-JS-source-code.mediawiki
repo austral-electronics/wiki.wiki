@@ -13,6 +13,7 @@ Tutorial : Call a node JS module in node-red:
 
 Install bytenode:
 
+ cd .node-red
  sudo npm install -g bytenode
 
 Call a compiled module in node-red: 
