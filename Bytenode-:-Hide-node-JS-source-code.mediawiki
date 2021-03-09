@@ -1,6 +1,6 @@
 ^ Back to [[Node-Red]]
 
-TUTORIAL :
+Tutorial bytenode :
 * [https://github.com/OsamaAbbas/bytenode#readme GitHub Bytenode]
 * [https://medium.com/hackernoon/how-to-compile-node-js-code-using-bytenode-11dcba856fa9 How to Compile Node.js Code Using Bytenode?]
 
@@ -8,9 +8,12 @@ TUTORIAL :
 * [https://freesoft.dev/program/154481603 bytenode]
 * [https://www.hebergementwebs.com/nouvelles/comment-compiler-le-code-node-js-en-utilisant-bytenode comment-compiler-le-code-node-js-en-utilisant-bytenode]
 
-INSTALLATION:
+Tutorial node JS module:
+* [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
+
+Install bytenode:
 
  sudo npm install -g bytenode
 
-CALL A COMPILED MODULE IN NODE-RED: 
+Call a compiled module in node-red: 
 
