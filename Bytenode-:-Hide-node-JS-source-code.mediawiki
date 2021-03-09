@@ -52,6 +52,12 @@ Add the module to the settings :
       cal: require('cal'),
       ....
 
+Create a node-red function:
+
+ var tools = global.get('cal');
+ msg.payload = tools.sum(3,4);
+ return msg;
+
 
 2) Install bytenode:
 
