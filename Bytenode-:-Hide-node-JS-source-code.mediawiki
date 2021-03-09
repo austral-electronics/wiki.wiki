@@ -90,9 +90,14 @@ Modify index.js:
  nano index.js
 
 And modify with:
- module.exports = function sum(a,b) {
-    return a+b
- }
+ module.exports = {
+   print() {
+     console.log('works!');
+   },
+   sum(a,b) {
+     return a+b;
+   }
+ };
 
 Compile index.js in index.jcs :
  bytenode --compile index.js
@@ -103,18 +108,10 @@ Install bytenode in the project :
 Create test.js
  require('bytenode');
  var tools = require('./index.jsc');
+ tools.print();
  var value = tools.sum(10,20);
  console.log('sum=' + value);
 
-Marche:
- module.exports = function Something() {
-     console.log('bla bla');
- }
-
-et
- require('bytenode');
- var tools = require('./index2.jsc');
- tools();
 
 
 
