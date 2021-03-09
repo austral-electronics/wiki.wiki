@@ -46,15 +46,15 @@ Console Output:
 
 Add the module to the settings :
 
- nano settings.js
+nano settings.js > add the module to the functionGlobalContext
 
  functionGlobalContext: {
-      cal: require('cal'),
+      myTools: require('~/git/bytenode_test/cal'),
       ....
 
 Create a node-red function:
 
- var tools = global.get('cal');
+ var tools = global.get('myTools');
  msg.payload = tools.sum(10,20);
  return msg;
 
