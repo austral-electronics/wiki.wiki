@@ -114,7 +114,8 @@ Install bytenode in the project :
  module.exports = require('./private.jsc');
 
 '''Optionally, test your module in node JS first : ''' You can also deploy and test directly in Node-Red :
-Create test.js with :
+
+Create test.js :
  var tools = require('./index.js');
  tools.print();
  var value = tools.sum(10,20);
