@@ -76,13 +76,27 @@ Add an inject and debug function to test-in :
 
 ''' Create a compiled node JS module call from Node red'''
 
-Modify the previous example:
+ cd ~/git
+ mkdir cd private_module/
+ cd private_module/
+
+Initialize the NPM
+ npm init
+
+ package name: (private_module) private_module
+ version: (1.0.0) 
+ description: Quantum private module
+ entry point: (index.js) 
+ test command: 
+ git repository: 
+ keywords: 
+ author:
+ license: (ISC)
 
 Install bytenode in the project :
- cd ~/git/private_module
  npm install bytenode --save
 
-Create the private file to compile and to hide : '''private.js''' 
+Create '''private.js''' (the private source file to compile in V8 and erase in production) :
  module.exports = {
    print() {
      console.log('works!');
@@ -93,7 +107,7 @@ Create the private file to compile and to hide : '''private.js'''
    }
  };
 
-Edit '''index.js''' in order to bind to each private.js functions :
+Create '''index.js''' and to bind to each '''private.js''' functions :
  require('bytenode');
  var priv = require('./private.jsc');
  
@@ -106,7 +120,7 @@ Edit '''index.js''' in order to bind to each private.js functions :
     }
  };
 
-Edit a test fonction '''test.js''' with:
+Create '''test.js''', for testing the index.js binding and private.js functions:
  var tools = require('./index.js');
  tools.print();
  var value = tools.sum(10,20);
@@ -115,14 +129,14 @@ Edit a test fonction '''test.js''' with:
 Compile private.js in private.jcs :
  bytenode --compile private.js
 
-Test outside of node-red
+Test your module outside of node-red :
  node test.js
 
-You can see :
+You must see : 👍  
  works!
- sum=30
+ sum=30 
 
-If you are in production, you can save the modifications in a private git and then remove '''private.js''' before publishing the NPM or installing it in node-red
+If you are in production, you can save the modifications in a private git and then remove '''private.js''' before publishing the NPM or installing it in node-red :
  rm private.js
 
 Install this module in node-red and relaunch node-red :
@@ -134,10 +148,11 @@ Create a function in node red to test
  msg.payload=myTools.sum(10,20);
  return msg;
 
-Add an inject and a debug nodes to test it in the debug tab, you must see.
+Add an inject and a debug nodes to test it in the debug tab, you must see : 👍 
  msg.payload : number
  30
 
+You must see 'works!' in the node-red linux console.
  
 
 
