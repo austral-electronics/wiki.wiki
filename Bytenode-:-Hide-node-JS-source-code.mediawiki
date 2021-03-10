@@ -90,28 +90,17 @@ Add an inject and a debug nodes to test it in the debug tab, you must see at eac
 And also in the node-red linux console.
  works!
 
------------------------------------------
-
-Obsolete (bind to each '''private.js''' functions) :
- require('bytenode');
- var priv = require('./private.jsc'); 
- module.exports = {
-    print() {
-        priv.print();
-    },
-    sum(a,b) {
-        return priv.sum(a,b);
-    }
- };
-
 ''' CREATE A COMPILED NODE-RED NODE :'''
 
 Initialize a new node with 'lower-case-private' name.
 
-Install bytenode in the node :
+Create a V8 directory for the compiled code :
+ mkdir V8
+ 
+Install bytenode in this node :
  npm install bytenode --save
 
-Edit lower-case-private_V8.js 👍 
+Edit lower-case-private_V8.js (The confidential file) 
  module.exports = function(RED) {
     function LowerCaseNode(config) {
         RED.nodes.createNode(this,config);
@@ -167,3 +156,13 @@ Edit lower-case-private.html
     <p>A private Austral demo node that converts the message payloads into all lower-case characters</p>
  </script>
 
+Compile the *_V8.js files and move them in V8 directory:
+ bytenode --compile *_V8.js && mv *.jsc V8
+
+Deploy the node and relaunch node-red
+
+The 'lower-case-private' node is now in node-red.
+
+You can store the node in a private git and erase all *_V8.js source code in production.
+ rm *_V8.js
+ 
