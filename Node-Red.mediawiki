@@ -25,7 +25,6 @@
 '''How-to : HMI'''
 * [https://scadavis.io/nodered.html Create a SCADA-like HMI]
 * [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Idem]
-* [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
 * [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
 * [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
 
@@ -40,5 +39,6 @@
 See also '''neonjs''' for Rust and '''edge-js''' for C#
 
 '''How-to : Advanced'''
+* [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
 * [[Alerts & Notifications]]
 * [[Advanced use]]
