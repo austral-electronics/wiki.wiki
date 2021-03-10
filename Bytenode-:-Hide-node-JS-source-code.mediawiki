@@ -1,78 +1,16 @@
 ^ Back to [[Node-Red]]
 
-Tutorial bytenode :
+''TUTORIALS :'''
+Bytenode :
 * [https://github.com/OsamaAbbas/bytenode#readme GitHub Bytenode]
 * [https://medium.com/hackernoon/how-to-compile-node-js-code-using-bytenode-11dcba856fa9 How to Compile Node.js Code Using Bytenode?]
-
 * [https://anees.in/compile-nodejs-code-using-bytenode/ Compile nodejs using bytecode]
 * [https://freesoft.dev/program/154481603 bytenode]
 * [https://www.hebergementwebs.com/nouvelles/comment-compiler-le-code-node-js-en-utilisant-bytenode comment-compiler-le-code-node-js-en-utilisant-bytenode]
 
-Tutorial : Create and call a NPM module in node-red:
+Create and call a NPM module in node-red :
 * [https://docs.npmjs.com/creating-node-js-modules Create de node js module]
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
-
-'''Create a simple non compiled node JS module called from Node-red'''
-
- cd ~/git
- mkdir private_module
- cd private_module
-
-Initialize the NPM
- npm init
-
- package name: (private_module) private_module
- version: (1.0.0) 
- description: Quantum private module
- entry point: (index.js) 
- test command: 
- git repository: 
- keywords: 
- author:
- license: (ISC)
-
-Edit index.js
-
- module.exports = {
-    sum: function(a,b) {
-        return a+b
-    },
-    multiply: function(a,b) {
-        return a*b
-    }
- };
-
-Install the private module in node-red: 
- cd ~/.node-red
- npm install ~/git/private_module
-
-The installed module is in :
- cd ~/.node-red/node_modules/private_module
-
-Add the module to the Node Red functionGlobalContext, edit settings.js :
-
- nano settings.js
-
-Add :
-
- functionGlobalContext: {
-      myTools:require("private_module"),
-      ...
-
-Relaunch node red:
-
- node-red-stop && node-red-start
-
-Create a node-red test function:
-
- const myTools = global.get('myTools');
- msg.payload=myTools.sum(10,20);
- return msg;
-
-Add an inject and debug function to test-in : 
-
- msg.payload : number
- 30
 
 ''' CREATE A COMPILED NODE JS MODULE CALLED FROM A NODE-RED FUNCTION '''
 
