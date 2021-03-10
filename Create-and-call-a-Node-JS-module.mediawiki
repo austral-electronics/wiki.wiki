@@ -61,7 +61,7 @@ Create a node-red test function:
  msg.payload=myTools.sum(10,20);
  return msg;
 
-Add an inject and debug function to test-in : 
+Add an inject and debug function to test your module : 
 
  msg.payload : number
  30
