@@ -122,13 +122,13 @@ You can see :
  works!
  sum=30
 
-Install this module in node-red :
- cd ~/.node-red && npm install ~/git/private_module
+If you are in production, you can save the modifications in a private git and then remove '''private.js''' before publishing the NPM or installing it in node-red
+ rm private.js
 
-Relaunch node red:
- node-red-stop && node-red-start
+Install this module in node-red and relaunch node-red :
+ node-red-stop && cd ~/.node-red && npm install ~/git/private_module && node-red-start
 
-Create a function node in node red
+Create a function in node red to test 
  const myTools = context.global.get('myTools');
  myTools.print();
  msg.payload=myTools.sum(10,20);
