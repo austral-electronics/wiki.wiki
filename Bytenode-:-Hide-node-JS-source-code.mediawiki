@@ -96,7 +96,7 @@ Initialize the NPM
 Install bytenode in the project :
  npm install bytenode --save
 
-Create '''private.js''' (the private source file to be compiled in V8 and erase in production) :
+Create '''private.js''' (this private source file will be compiled in V8 and erase in production) :
  module.exports = {
    print() {
      console.log('works!');
@@ -106,33 +106,36 @@ Create '''private.js''' (the private source file to be compiled in V8 and erase 
    }
  };
 
-Create '''index.js''' witch re-export all '''private.js''' functions :
+Compile '''private.js''' in '''private.jcs''' using '''bytenode''' :
+ bytenode --compile private.js
+
+Create '''index.js''', This file re-export all '''private.jsc''' functions :
  require('bytenode');
  module.exports = require('./private.jsc');
 
-Create '''test.js''', for testing the index.js binding and '''private.jsc''' functions:
+Create '''test.js''', An optional file for testing '''private.jsc''' functions in node JS first (you can test directly in Node-Red) :
  var tools = require('./index.js');
  tools.print();
  var value = tools.sum(10,20);
  console.log('sum=' + value);
 
-Compile private.js in private.jcs :
- bytenode --compile private.js
-
-Test your module outside of node-red :
+To test in node JS first :
  node test.js
 
 You must see : 👍  
  works!
  sum=30 
 
-If you are in production, you can save the modifications in a private git and then remove '''private.js''' before publishing the NPM or installing it in node-red :
- rm private.js
+If you are in production, you must save the modifications in a private git and then remove '''private.js''' before publishing the NPM or installing it in node-red.
 
-Install this module in node-red and relaunch node-red :
+'''Deploy for production''' : Remove private source code, Stop node-red, Install the compiled module in node-red and relaunch node-red :
+ rm private.js && node-red-stop && cd ~/.node-red && npm install ~/git/private_module && node-red-start
+
+'''Deploy in development''' : Compile, Stop node-red, Install the compiled module in node-red and relaunch node-red :
+ bytenode --compile private.js
  node-red-stop && cd ~/.node-red && npm install ~/git/private_module && node-red-start
 
-Create a function in node red to test 
+Test your module in Node-Red : Create a test node red function with : 
  const myTools = context.global.get('myTools');
  myTools.print();
  msg.payload=myTools.sum(10,20);
@@ -142,7 +145,7 @@ Add an inject and a debug nodes to test it in the debug tab, you must see : 👍
  msg.payload : number
  30
 
-You must see 'works!' in the node-red linux console.
+You must also see 'works!' in the node-red linux console.
 
 -----------------------------------------
 
