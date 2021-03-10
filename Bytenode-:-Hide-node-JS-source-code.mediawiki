@@ -109,10 +109,10 @@ Edit index.js with:
 
  module.exports = {
     print() {
-	priv.print();
+        priv.print();
     },
     sum(a,b) {
-	return priv.sum(a,b);
+        return priv.sum(a,b);
     }
  };
 
