@@ -12,7 +12,7 @@ Tutorial : Create and call a NPM module in node-red:
 * [https://docs.npmjs.com/creating-node-js-modules Create de node js module]
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 
-'''test a simple non compiled node JS module called from Node-red'''
+'''Test a simple non compiled node JS module called from Node-red'''
 
  cd ~/git
  mkdir cd private_module/
@@ -78,13 +78,24 @@ Add an inject and debug function to test-in :
  msg.payload : number
  30
 
-2) Install bytenode:
+''' Test a compiled node JS module call from Node red'''
 
-Install bytecode
-
+Install bytenode:
  cd .node-red
  sudo npm install -g bytenode
 
+Create a new file : private.js
+ module.exports = {
+   print() {
+     console.log('works!');
+   },
+   sum(a,b) {
+     //console.log('a='+a+ ' b='+b);
+     return a+b;
+   }
+ };
+
+cat 
 Modify index.js:
  cd ~/git/private_module
  nano index.js
