@@ -110,7 +110,7 @@ Create '''index.js''' witch re-export all '''private.js''' functions :
  require('bytenode');
  module.exports = require('./private.jsc');
 
-Create '''test.js''', for testing the index.js binding and private.js functions:
+Create '''test.js''', for testing the index.js binding and '''private.jsc''' functions:
  var tools = require('./index.js');
  tools.print();
  var value = tools.sum(10,20);
