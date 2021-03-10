@@ -22,21 +22,23 @@
 * [[Remove a node]]
 * [https://github.com/node-red/node-red-nodegen Node Generator]
 
-'''How-to'''
-* [[Create and call a Node JS module]]
+'''How-to : HMI'''
 * [https://scadavis.io/nodered.html Create a SCADA-like HMI]
 * [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Idem]
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
 * [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
 * [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
-* [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 * [[Alerts & Notifications]]
 * [[Advanced use]]
 
-'''Speed up & Obfuscate'''
+'''How-to : Use NPM modules'''
+* [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an existing NodeJS NPM module in Node-Red]
+* [[Create and call a Node JS module]]
+
+'''How-to : Compile, Speed up, Obfuscate'''
 * [[Bytenode : Hide node JS source code]]
 * [https://cython.readthedocs.io/en/latest/src/tutorial/cython_tutorial.html Cython : Compile Python]
 * [[Node with a C Addons]]
+See also neonjs for Rust and edge-js for C#
 
-neonjs for Rust
-edge-js for C#
+^ Back to [[Node-Red]]
