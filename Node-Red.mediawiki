@@ -23,6 +23,7 @@
 * [https://github.com/node-red/node-red-nodegen Node Generator]
 
 '''How-to'''
+* [[Create and call a Node JS module]]
 * [https://scadavis.io/nodered.html Create a SCADA-like HMI]
 * [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Idem]
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
