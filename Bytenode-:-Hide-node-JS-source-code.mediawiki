@@ -102,7 +102,6 @@ Create '''private.js''' (the private source file to compile in V8 and erase in p
      console.log('works!');
    },
    sum(a,b) {
-     //console.log('a='+a+ ' b='+b);
      return a+b;
    }
  };
@@ -110,18 +109,6 @@ Create '''private.js''' (the private source file to compile in V8 and erase in p
 Create '''index.js''' witch re-export all '''private.js''' functions :
  require('bytenode');
  module.exports = require('./private.jsc');
-
-Obsolete (bind to each '''private.js''' functions) :
- require('bytenode');
- var priv = require('./private.jsc'); 
- module.exports = {
-    print() {
-        priv.print();
-    },
-    sum(a,b) {
-        return priv.sum(a,b);
-    }
- };
 
 Create '''test.js''', for testing the index.js binding and private.js functions:
  var tools = require('./index.js');
@@ -156,6 +143,20 @@ Add an inject and a debug nodes to test it in the debug tab, you must see : 👍
  30
 
 You must see 'works!' in the node-red linux console.
- 
+
+-----------------------------------------
+
+Obsolete (bind to each '''private.js''' functions) :
+ require('bytenode');
+ var priv = require('./private.jsc'); 
+ module.exports = {
+    print() {
+        priv.print();
+    },
+    sum(a,b) {
+        return priv.sum(a,b);
+    }
+ };
+
 
 
