@@ -12,7 +12,7 @@ Tutorial : Create and call a NPM module in node-red:
 * [https://docs.npmjs.com/creating-node-js-modules Create de node js module]
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 
-'''Test a simple non compiled node JS module called from Node-red'''
+'''Create a simple non compiled node JS module called from Node-red'''
 
  cd ~/git
  mkdir cd private_module/
@@ -78,13 +78,18 @@ Add an inject and debug function to test-in :
  msg.payload : number
  30
 
-''' Test a compiled node JS module call from Node red'''
+''' Create a compiled node JS module call from Node red'''
 
-Install bytenode:
- cd .node-red
- sudo npm install -g bytenode
+Modify the previous example:
 
-Create a new file : private.js
+Install bytenode in the project :
+ cd ~/git/private_module
+ npm install bytenode --save
+
+Create a new file to hide : 
+ nano private.js
+
+Edit private.js with :
  module.exports = {
    print() {
      console.log('works!');
@@ -95,54 +100,53 @@ Create a new file : private.js
    }
  };
 
-cat 
-Modify index.js:
- cd ~/git/private_module
+Modify index.js in order to bind to each private functions :
  nano index.js
 
-And modify with:
+Edit index.js with:
+ require('bytenode');
+ var priv = require('./private.jsc');
+
  module.exports = {
-   print() {
-     console.log('works!');
-   },
-   sum(a,b) {
-     return a+b;
-   }
+    print() {
+	priv.print();
+    },
+    sum(a,b) {
+	return priv.sum(a,b);
+    }
  };
 
-Compile index.js in index.jcs :
- bytenode --compile index.js
-
-Install bytenode in the project :
- npm install bytenode --save
-
-Create test.js
- require('bytenode');
- var tools = require('./index.jsc');
+Modify test.js with:
+ var tools = require('./index.js');
  tools.print();
  var value = tools.sum(10,20);
  console.log('sum=' + value);
 
-test it:
+Compile private.js in private.jcs :
+ bytenode --compile private.js
+
+Test outside of node-red
  node test.js
 
-Install the private module in node-red: 
- cd ~/.node-red
- npm install ~/git/private_module
+You can see :
+ works!
+ sum=30
+
+Install this module in node-red :
+ cd ~/.node-red && npm install ~/git/private_module
 
 Relaunch node red:
  node-red-stop && node-red-start
 
-Function in node red
- const myTools = global.get('myTools');
+Create a function node in node red
+ const myTools = context.global.get('myTools');
  myTools.print();
  msg.payload=myTools.sum(10,20);
  return msg;
 
- cd ~/git/private_module
- cat package.json
-change "main":
-  "main": "index",
+Add an inject and a debug nodes to test it in the debug tab, you must see.
+ msg.payload : number
+ 30
 
  
 
