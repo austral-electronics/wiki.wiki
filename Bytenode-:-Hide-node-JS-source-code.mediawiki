@@ -113,19 +113,21 @@ Install bytenode in the project :
  require('bytenode');
  module.exports = require('./private.jsc');
 
-Create '''test.js''', An optional file for testing '''private.jsc''' functions in node JS first (you can test directly in Node-Red) :
+'''Optional : Test your functions in node JS first''' (you can deploy and test directly in Node-Red)
+Create test.js, An optional file for testing private.jsc functions in node JS :
  var tools = require('./index.js');
  tools.print();
  var value = tools.sum(10,20);
  console.log('sum=' + value);
 
-To test in node JS first :
+Launch the test:
  node test.js
 
 You must see : 👍  
  works!
  sum=30 
 
+'''Save :'''
 If you are in production, you must save the modifications in a private git and then remove '''private.js''' before publishing the NPM or installing it in node-red.
 
 '''Deploy for production''' : Remove private source code, Stop node-red, Install the compiled module in node-red and relaunch node-red :
