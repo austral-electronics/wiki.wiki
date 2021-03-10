@@ -96,7 +96,7 @@ Initialize the NPM
 Install bytenode in the project :
  npm install bytenode --save
 
-Create '''private.js''' (the private source file to compile in V8 and erase in production) :
+Create '''private.js''' (the private source file to be compiled in V8 and erase in production) :
  module.exports = {
    print() {
      console.log('works!');
