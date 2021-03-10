@@ -1,3 +1,5 @@
+^ Back to [[Node-Red]]
+
 '''Tutorial :'''
 * [https://docs.npmjs.com/creating-node-js-modules Create de node js module]
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
