@@ -109,6 +109,10 @@ Create '''private.js''' (the private source file to compile in V8 and erase in p
 
 Create '''index.js''' and to bind to each '''private.js''' functions :
  require('bytenode');
+ module.exports = require('./private.jsc');
+
+Obsolete :
+ require('bytenode');
  var priv = require('./private.jsc'); 
  module.exports = {
     print() {
