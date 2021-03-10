@@ -74,15 +74,15 @@ Add an inject and debug function to test-in :
  msg.payload : number
  30
 
-''' Create a compiled node JS module called from a Node-Red function'''
+''' CREATE A COMPILED NODE JS MODULE CALLED FROM A NODE-RED FUNCTION '''
 
+'''Initialize the module: '''
  cd ~/git
  mkdir private_module
  cd private_module
-
-Initialize the NPM
  npm init
 
+Then respond like this :
  package name: (private_module) private_module
  version: (1.0.0) 
  description: Quantum private module
@@ -96,7 +96,7 @@ Initialize the NPM
 Install bytenode in the project :
  npm install bytenode --save
 
-Create '''private.js''' (this private source file will be compiled in V8 and erase in production) :
+'''Create private.js''' : this private source file will be compiled in V8 and erase in production :
  module.exports = {
    print() {
      console.log('works!');
@@ -106,10 +106,10 @@ Create '''private.js''' (this private source file will be compiled in V8 and era
    }
  };
 
-Compile '''private.js''' in '''private.jcs''' using '''bytenode''' :
+'''Compile private.js :''' in private.jcs using bytenode :
  bytenode --compile private.js
 
-Create '''index.js''', This file re-export all '''private.jsc''' functions :
+'''Create index.js''', This file re-export all '''private.jsc''' functions :
  require('bytenode');
  module.exports = require('./private.jsc');
 
@@ -135,7 +135,7 @@ If you are in production, you must save the modifications in a private git and t
  bytenode --compile private.js
  node-red-stop && cd ~/.node-red && npm install ~/git/private_module && node-red-start
 
-Test your module in Node-Red : Create a test node red function with : 
+'''Test your module in Node-Red''' : Create a test node red function with : 
  const myTools = context.global.get('myTools');
  myTools.print();
  msg.payload=myTools.sum(10,20);
