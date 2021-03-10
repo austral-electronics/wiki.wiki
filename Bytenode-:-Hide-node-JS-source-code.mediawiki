@@ -33,10 +33,6 @@ Initialize the NPM
 
 Edit index.js
 
- nano index.js
-
-with
-
  module.exports = {
     sum: function(a,b) {
         return a+b
@@ -86,10 +82,7 @@ Install bytenode in the project :
  cd ~/git/private_module
  npm install bytenode --save
 
-Create a new file to hide : 
- nano private.js
-
-Edit private.js with :
+Create the private file to compile and to hide : '''private.js''' 
  module.exports = {
    print() {
      console.log('works!');
@@ -100,13 +93,10 @@ Edit private.js with :
    }
  };
 
-Modify index.js in order to bind to each private functions :
- nano index.js
-
-Edit index.js with:
+Edit '''index.js''' in order to bind to each private.js functions :
  require('bytenode');
  var priv = require('./private.jsc');
-
+ 
  module.exports = {
     print() {
         priv.print();
@@ -116,7 +106,7 @@ Edit index.js with:
     }
  };
 
-Modify test.js with:
+Edit a test fonction '''test.js''' with:
  var tools = require('./index.js');
  tools.print();
  var value = tools.sum(10,20);
