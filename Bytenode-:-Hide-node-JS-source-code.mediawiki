@@ -15,8 +15,8 @@ Tutorial : Create and call a NPM module in node-red:
 '''Create a simple non compiled node JS module called from Node-red'''
 
  cd ~/git
- mkdir cd private_module/
- cd private_module/
+ mkdir private_module
+ cd private_module
 
 Initialize the NPM
  npm init
@@ -77,8 +77,8 @@ Add an inject and debug function to test-in :
 ''' Create a compiled node JS module called from a Node-Red function'''
 
  cd ~/git
- mkdir cd private_module/
- cd private_module/
+ mkdir private_module
+ cd private_module
 
 Initialize the NPM
  npm init
