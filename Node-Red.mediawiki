@@ -28,8 +28,6 @@
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
 * [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
 * [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
-* [[Alerts & Notifications]]
-* [[Advanced use]]
 
 '''How-to : Use NPM modules'''
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an existing NodeJS NPM module in Node-Red]
@@ -40,3 +38,7 @@
 * [https://cython.readthedocs.io/en/latest/src/tutorial/cython_tutorial.html Cython : Compile Python]
 * [[Node with a C Addons]]
 See also '''neonjs''' for Rust and '''edge-js''' for C#
+
+'''How-to : Advanced'''
+* [[Alerts & Notifications]]
+* [[Advanced use]]
