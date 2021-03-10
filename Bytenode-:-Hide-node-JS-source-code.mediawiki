@@ -96,12 +96,11 @@ Initialize a new node with 'lower-case-private' name.
 
 Create a V8 directory for the compiled code :
  mkdir V8
- 
 
 Install bytenode in this node :
  npm install bytenode --save
 
-Edit lower-case-private_V8.js (The confidential file) 
+Edit lower-case-private_V8.js (The file to hide in production) 
  module.exports = function(RED) {
     function LowerCaseNode(config) {
         RED.nodes.createNode(this,config);
