@@ -104,5 +104,66 @@ Obsolete (bind to each '''private.js''' functions) :
     }
  };
 
+''' CREATE A COMPILED NODE-RED NODE :'''
 
+Initialize a new node with 'lower-case-private' name.
+
+Install bytenode in the node :
+ npm install bytenode --save
+
+Edit lower-case-private_V8.js 👍 
+ module.exports = function(RED) {
+    function LowerCaseNode(config) {
+        RED.nodes.createNode(this,config);
+        var node = this;
+        node.status({fill:"blue",shape:"dot",text:"Started"});
+        //node.log("Started");
+        this.on('input', function(msg) {
+            //node.log("On input : " + msg.payload);
+            var nodeContext = this.context();
+            var init=nodeContext.get('init')||false;
+            if (init == false) {
+                init=true;
+                nodeContext.set('init',init);
+                node.status({fill:"green",shape:"dot",text:"Operational"});
+                //node.log("Init");
+            }
+            msg.payload = msg.payload.toLowerCase();
+            node.send(msg);
+        });
+    }
+    RED.nodes.registerType("lower-case-private",LowerCaseNode);
+ }
+
+Edit lower-case-private.js
+ require('bytenode');
+ module.exports = require('./V8/lower-case-private_V8.jsc');
+
+Edit lower-case-private.html
+ <script type="text/javascript">
+    RED.nodes.registerType('lower-case-private',{
+        category: 'function',
+        color: '#a6bbcf',
+        defaults: {
+            name: {value:""}
+        },
+        inputs:1,
+        outputs:1,
+        icon: "sailing_64.png",
+        label: function() {
+            return this.name||"lower-case-private";
+        }
+    });
+ </script>
+
+ <script type="text/x-red" data-template-name="lower-case-private">
+    <div class="form-row">
+        <label for="node-input-name"><i class="icon-tag"></i> Name</label>
+        <input type="text" id="node-input-name" placeholder="Name">
+    </div>
+ </script>
+
+ <script type="text/x-red" data-help-name="lower-case-private">
+    <p>A private Austral demo node that converts the message payloads into all lower-case characters</p>
+ </script>
 
