@@ -74,7 +74,7 @@ Add an inject and debug function to test-in :
  msg.payload : number
  30
 
-''' Create a compiled node JS module call from Node red'''
+''' Create a compiled node JS module called from a Node-Red function'''
 
  cd ~/git
  mkdir cd private_module/
