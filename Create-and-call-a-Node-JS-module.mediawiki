@@ -1,8 +1,8 @@
-Tutorial : Create and call a NPM module in node-red:
+'''Tutorial :'''
 * [https://docs.npmjs.com/creating-node-js-modules Create de node js module]
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an external javascript in a function node]
 
-'''Create a simple non compiled node JS module called from Node-red'''
+'''Create a simple open source node JS module called from Node-red'''
 
  cd ~/git
  mkdir private_module
