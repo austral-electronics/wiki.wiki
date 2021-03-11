@@ -31,6 +31,7 @@
 '''How-to : Use NPM modules'''
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an existing NodeJS NPM module in Node-Red]
 * [[Create and call a Node JS module]]
+* [https://docs.npmjs.com/cli/v7/using-npm/developers Publish your NPM]
 
 '''How-to : Other languages, Compile, Speed up, Obfuscate'''
 * [[Bytenode : Hide node JS source code]]
