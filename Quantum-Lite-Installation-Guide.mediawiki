@@ -7,8 +7,9 @@
  password : quantum (default password)
 
 == How to relaunch node-red in console (debug) mode ==
- node-red-stop
- node-red-start
+
+  node-red-stop
+  node-red-start
  
 == Serials ports names in Linux, signal K and Node Red ==
 
