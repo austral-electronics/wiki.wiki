@@ -41,6 +41,15 @@
  # Configure in RS485 mode 
  echo "1" > /sys/class/gpio/gpio24/value
 
+== How to test a CAN bus ==
+ sudo /sbin/ip link set can1 up type can bitrate 250000
+
+RX
+ candump can1
+
+TX
+ cansend can1 7DF#0201050000000000
+
 == How to change IP address ==
 
  sudo nano /etc/dhcpcd.conf
