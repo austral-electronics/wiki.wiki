@@ -2,6 +2,10 @@
 
 * [https://github.com/austral-electronics/wiki/blob/main/QuantumLiteInstalGuide01.pdf Installation Guide]
 
+== How to connect in SSH ==
+ ssh admin@192.168.100.100 (default IP)
+ password : quantum (default password)
+
 == Serials ports names in Linux, signal K and Node Red ==
 
  Internal RS232 port (TXD3, RXD3) :     /dev/ttyAMA1
