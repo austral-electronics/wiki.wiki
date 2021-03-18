@@ -4,15 +4,7 @@
 
 == How to open a linux console ==
  ssh admin@192.168.100.100 (default IP address)
- password : quantum (default password)
-
-== How to change IP address ==
-
- sudo nano /etc/dhcpcd.conf
-
- # Example static IP configuration:
- interface eth0
- static ip_address=192.168.100.100/24
+ password : quantum        (default password, change it)
 
 == How to relaunch node-red in console/debug mode ==
  node-red-stop
@@ -49,7 +41,15 @@
  # Configure in RS485 mode 
  echo "1" > /sys/class/gpio/gpio24/value
 
-=== Share a quantum directory in windows ===
+== How to change IP address ==
+
+ sudo nano /etc/dhcpcd.conf
+
+ # Example static IP configuration:
+ interface eth0
+ static ip_address=192.168.100.100/24
+
+== Share a quantum directory in windows ==
 
 Create the directory :
  mkdir -p /home/admin/git
