@@ -8,7 +8,8 @@
 
 == Relaunch node-red in console mode ==
 
- node-red-stop && node-red-start
+ node-red-stop
+ node-red-start
  
 == Serials ports names in Linux, signal K and Node Red ==
 
