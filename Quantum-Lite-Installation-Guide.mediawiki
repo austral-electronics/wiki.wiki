@@ -2,12 +2,11 @@
 
 * [https://github.com/austral-electronics/wiki/blob/main/QuantumLiteInstalGuide01.pdf Installation Guide]
 
-== SSH linux console ==
+== How to open a linux console ==
  ssh admin@192.168.100.100 (default IP)
  password : quantum (default password)
 
-== Relaunch node-red in console mode ==
-
+== How to relaunch node-red in console (debug) mode ==
  node-red-stop
  node-red-start
  
