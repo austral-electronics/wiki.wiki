@@ -49,7 +49,7 @@
  # Configure in RS485 mode 
  echo "1" > /sys/class/gpio/gpio24/value
 
-=== Share a directory with Samba ===
+=== Share a quantum directory in windows ===
 
 Create the directory :
  mkdir -p /home/admin/git
@@ -76,16 +76,14 @@ Modify smb.conf :
  directory mask=0777
  public=no
 
-Nota : domaine du PC sous windows en ligne de cmd
 To get the domain name on windows, open a console with 'cmd' and then :
  net config workstation
 
 Autoriser les utilisateurs à accéder aux dossiers de partage
 
  sudo smbpasswd -a admin
-
-New SMB password: austral (example)
-Retype new SMB password: austral (example)
+ New SMB password: austral           (example)
+ Retype new SMB password: austral    (example)
 
 Restart service after file modification :
  sudo systemctl restart smbd.service
