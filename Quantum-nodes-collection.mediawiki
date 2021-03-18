@@ -30,7 +30,7 @@ Messages/Flows management
 
 Package management
 * [https://flows.nodered.org/node/node-red-contrib-admin Admin nodes tab] npm install node-red-contrib-admin
-* [https://flows.nodered.org/node/node-red-contrib-npm Exopse npm] npm install node-red-contrib-npm
+* [https://flows.nodered.org/node/node-red-contrib-npm Expose npm] npm install node-red-contrib-npm
 
 Functions
 * [https://flows.nodered.org/node/node-red-contrib-func-exec Func exec] npm install node-red-contrib-func-exec
