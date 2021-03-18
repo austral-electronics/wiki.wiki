@@ -196,7 +196,7 @@ Git
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] npm install node-red-contrib-git-nodes
 
 Energy
-* [https://github.com/victronenergy/node-red-contrib-victron Victron]
+* [https://github.com/victronenergy/node-red-contrib-victron Victron] npm install @victronenergy/node-red-contrib-victron
 
 CanOpen I/O
 * [https://flows.nodered.org/node/node-red-contrib-canopen-mcan MicroControl CANopen devices]
