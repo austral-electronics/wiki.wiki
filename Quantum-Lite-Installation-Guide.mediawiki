@@ -49,3 +49,56 @@
  # Configure in RS485 mode 
  echo "1" > /sys/class/gpio/gpio24/value
 
+=== Share a directory with Samba ===
+
+Create the directory :
+ mkdir -p /home/admin/git
+
+Backup smb.conf :
+ sudo mv /etc/samba/smb.conf /etc/samba/smb.conf.bak
+ sudo nano /etc/samba/smb.conf
+
+Modify smb.conf :
+
+ [global]
+ workgroup = WORKGROUP
+ server string = Samba Server %v
+ netbios name = quantum
+ security = user
+ map to guest = bad user
+ dns proxy = no
+ 
+ [partage]
+ comment = Share git directory
+ path = /home/admin/git
+ writeable=Yes
+ create mask=0777
+ directory mask=0777
+ public=no
+
+Nota : domaine du PC sous windows en ligne de cmd
+To get the domain name on windows, open a console with 'cmd' and then :
+ net config workstation
+
+Autoriser les utilisateurs à accéder aux dossiers de partage
+
+ sudo smbpasswd -a admin
+
+New SMB password: austral (example)
+Retype new SMB password: austral (example)
+
+Restart service after file modification :
+ sudo systemctl restart smbd.service
+
+Service status :
+ sudo systemctl status smbd.service
+
+To stop the Samba service :
+ sudo systemctl stop smbd.service
+
+Connect a Win 10 PC:
+
+Cortana->Execute
+
+ \\quantum
+
