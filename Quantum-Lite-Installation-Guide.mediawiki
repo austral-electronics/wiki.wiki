@@ -6,7 +6,11 @@
  ssh admin@192.168.100.100 (default IP)
  password : quantum (default password)
 
-== How to relaunch node-red in console (debug) mode ==
+== How to relaunch node-red in console/debug mode ==
+ dfdfkj
+ dfdfdf
+
+== How to relaunch node-red in console/debug mode ==
 
   node-red-stop
   node-red-start
