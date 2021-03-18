@@ -3,10 +3,10 @@
 * [https://github.com/austral-electronics/wiki/blob/main/QuantumLiteInstalGuide01.pdf Installation Guide]
 
 == How to open a linux console ==
- ssh admin@192.168.100.100 (default IP)
+ ssh admin@192.168.100.100 (default IP address)
  password : quantum (default password)
 
-== How to change IP ==
+== How to change IP address ==
 
  sudo nano /etc/dhcpcd.conf
 
