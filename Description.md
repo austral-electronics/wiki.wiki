@@ -2,4 +2,4 @@
 
 The universal IOT Marine gateway and calculator
 
-[[https://github.com/austral-electronics/wiki/blob/main/quantum_env.png|alt=blueprint]]
+[[https://github.com/austral-electronics/wiki/blob/main/Quatum_framework-1.png|alt=blueprint]]
