@@ -34,6 +34,9 @@ Create a new Database and show all databases :
  > CREATE DATABASE quantum
  > SHOW DATABASES
 
+To delete an obsolete database:
+ > DROP DATABASE quantum
+
 Create a new retention Policy and show it :
  > CREATE RETENTION POLICY "3 months" ON quantum DURATION 90d REPLICATION 1 DEFAULT
  > SHOW RETENTION POLICIES ON quantum
