@@ -1,4 +1,7 @@
 == InfluxDB ==
+
+https://docs.influxdata.com/influxdb/v1.8/query_language/manage-database/
+
 https://projetsdiy.fr/tutoriel-influxdb-installation-configuration-macos/
 
 https://projetsdiy.fr/tutoriel-node-red-enregistrer-mesures-dht22-mysensors-influxdb/
