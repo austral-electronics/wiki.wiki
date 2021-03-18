@@ -7,8 +7,8 @@
  password : quantum (default password)
 
 == How to relaunch node-red in console/debug mode ==
- dfdfkj
- dfdfdf
+ node-red-stop
+ node-red-start
 
 == How to relaunch node-red in console/debug mode ==
 
