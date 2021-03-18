@@ -72,8 +72,8 @@ show:
  navigation
 
 So see the datas:
- > use farwind
-  Using database farwind
+ > use quantum
+  Using database quantum
 
  > show measurements
   name: measurements
