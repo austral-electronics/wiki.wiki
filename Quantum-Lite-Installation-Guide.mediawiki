@@ -6,6 +6,14 @@
  ssh admin@192.168.100.100 (default IP)
  password : quantum (default password)
 
+== How to change IP ==
+
+ sudo nano /etc/dhcpcd.conf
+
+ # Example static IP configuration:
+ interface eth0
+ static ip_address=192.168.100.100/24
+
 == How to relaunch node-red in console/debug mode ==
  node-red-stop
  node-red-start
