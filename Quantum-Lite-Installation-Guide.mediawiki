@@ -44,10 +44,10 @@
 == How to test a CAN bus ==
  sudo /sbin/ip link set can1 up type can bitrate 250000
 
-RX
+Dump reception flow in a console :
  candump can1
 
-TX
+Send a sentence :
  cansend can1 7DF#0201050000000000
 
 == How to change IP address ==
