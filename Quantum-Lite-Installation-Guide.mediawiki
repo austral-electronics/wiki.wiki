@@ -79,11 +79,10 @@ Modify smb.conf :
 To get the domain name on windows, open a console with 'cmd' and then :
  net config workstation
 
-Autoriser les utilisateurs à accéder aux dossiers de partage
-
+Allow users to access shares folders :
  sudo smbpasswd -a admin
- New SMB password: austral           (example)
- Retype new SMB password: austral    (example)
+ New SMB password: quantum           (example)
+ Retype new SMB password: quantum    (example)
 
 Restart service after file modification :
  sudo systemctl restart smbd.service
