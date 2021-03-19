@@ -12,9 +12,9 @@
 
 == Serials ports names in Linux, signal K and Node Red ==
 
- Internal RS232 port (TXD3, RXD3) :     /dev/ttyAMA1
- Internal RS232 port (TXD5, RXD5 :      /dev/ttyAMA2
- Internal RS232/RS485 (TXD0, RXD0):     /dev/ttyS0
+ Internal RS232 port :                  /dev/ttyAMA1
+ Internal RS232 port :                  /dev/ttyAMA2
+ Internal RS232/RS485 :                 /dev/ttyS0
  External USB GNSS :                    /dev/ttyACM0, /dev/ttyACM1...
  External RS232 or RS485 USB converter: /dev/ttyUSB0, /dev/ttyUSB1...
 
