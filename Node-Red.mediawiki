@@ -40,6 +40,7 @@
 * [[Node with a C Addons]]
 * [https://neon-bindings.com/ Neonjs - Rust]
 * [https://www.infoq.com/news/2020/10/neon-node-rust-modules/ Neon Enables Embedding Rust Code in Node.js Apps]
+* [https://github.com/fbecart/rust-node-benchmarks rust benchmark]
 * [https://tjanczuk.github.io/edge/#/ Edge-js - C#]
 
 '''How-to : Advanced'''
