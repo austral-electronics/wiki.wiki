@@ -16,6 +16,7 @@ TUTORIALS :
 N-API METHOD : 
 * [https://nodejs.org/api/addons.html C++ Addons N-API Official documentation]
 * [https://nodejs.github.io/node-addon-examples/about/what Node js : What is N-API]
+* [https://blog.logrocket.com/rust-and-node-js-a-match-made-in-heaven/ Bind C++ using Rust]
 
 N-API EXAMPLES :
 * [https://github.com/wadey/node-microtime node-microtime]
