@@ -5,6 +5,7 @@
 * [https://github.com/phyunsj/node-red-native-addon Node-RED Native (WebAssembly) Addon]
 * [https://github.com/bartbutenaers/node-red-contrib-ffmpeg-wasm node-red-contrib-ffmpeg-wasm example] 
 * [https://radu-matei.com/blog/nodejs-wasi/ Getting started with NodeJS and the WebAssembly System Interface]
+* [https://www.joyent.com/blog/improved-wasm-support-coming-to-node Improved WebAssembly Support is Coming to Node.js 2019]
 
 '''Qt :'''
 * [https://doc.qt.io/qt-5/wasm.html Qt for WebAssembly]
