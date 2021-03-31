@@ -33,6 +33,11 @@ Async Worker (CPU heavy C/C++ task running in the background instead of on Nodeâ
 * [https://napi.inspiredware.com/special-topics/asyncworker.html#Introduction asyncworker Introduction]
 * [https://github.com/nodejs/node-addon-api/blob/main/doc/async_worker.md github async_worker]
 
+WebAssembly Method for C/C++/Rust :
+* [https://github.com/phyunsj/node-red-native-addon Node-RED Native (WebAssembly) Addon]
+* [https://radu-matei.com/blog/nodejs-wasi/ Getting started with NodeJS and the WebAssembly System Interface]
+* [https://github.com/Hanks10100/wasm-examples WebAssembly cpp/js/rust examples]
+
 Prebuild binaries :
 * [https://github.com/prebuild/prebuildify prebuildify]
 * [https://napi.inspiredware.com/build-tools/node-pre-gyp.html node-pre-gyp]
