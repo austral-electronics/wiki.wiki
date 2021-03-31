@@ -42,6 +42,7 @@ WebAssembly Method for C/C++/Rust :
 * [https://developer.ibm.com/technologies/web-development/articles/why-webassembly-and-rust-together-improve-nodejs-performance/ Why using WebAssembly and Rust together improves Node.js performance]
 * [https://dev.to/alabulei1/how-to-call-rust-funtion-in-node-js-p36 How to call Rust functions from Node.js]
 * [https://rust-by-example-ext.com/webassembly/nodejs.html Rust and WebAssembly on the server side]
+* [https://github.com/second-state SSVM WebAssembly Virtual Machine]
 
 Prebuild binaries :
 * [https://github.com/prebuild/prebuildify prebuildify]
