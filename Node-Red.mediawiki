@@ -25,6 +25,7 @@
 '''How-to : HMI'''
 * [https://scadavis.io/nodered.html Create a SCADA-like HMI]
 * [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Idem]
+* [https://www.qt.io/qt-examples-for-webassembly WebAssembly : Qt on the web]
 * [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
 * [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
 
