@@ -37,7 +37,7 @@
 '''How-to : Other languages, Compile, Speed up, Obfuscate'''
 
 * Obfuscate the node JS code with an uglifier (Not recommanded, see bytenode).
-* [[Use WASM (Web Assembly) for C/C++/rust/Go]]
+* [[Use WASM (Web Assembly) for C, CPP, Qt, Rust, Go]]
 * Language bindings to grab your data from a compiled format :
 ** [[Bytenode : Hide node JS source code]]
 ** [[N API for C & CPP]]
