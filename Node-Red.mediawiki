@@ -46,10 +46,6 @@
 ** [https://tjanczuk.github.io/edge/#/ Edge-js - C#]
 
 * [[Node with a C Addons]]
-* [https://neon-bindings.com/ Neonjs - Rust]
-* [https://www.infoq.com/news/2020/10/neon-node-rust-modules/ Neon Enables Embedding Rust Code in Node.js Apps]
-* [https://github.com/fbecart/rust-node-benchmarks rust benchmark]
-* [https://medium.com/paloit/speed-up-your-javascript-with-rust-7661922562fa Speed Up Your JavaScript With Rust]
 
 '''How-to : Advanced'''
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
