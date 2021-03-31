@@ -36,9 +36,10 @@
 
 '''How-to : Other languages, Compile, Speed up, Obfuscate'''
 
-* Obfuscate the code with an uglifier.
-* Use WASM
-* Language bindings to grab your data from a compiled format - Bytenode : Precompiled node JS
+* Obfuscate the node JS code with an uglifier (Not recommanded, see bytenode).
+* Use WASM (C/C++/rust/Go Web Assembly)
+* Language bindings to grab your data from a compiled format :
+- Bytenode : Precompiled node JS
 - neonjs for Rust
 - edge-js for C#
 - N-API for C/C++
