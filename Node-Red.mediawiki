@@ -45,10 +45,11 @@
 ** [[Neonjs for Rust]]
 ** [https://tjanczuk.github.io/edge/#/ Edge-js - C#]
 
-'''How-to : Advanced HMI with Qt'''
-* [https://www.qt.io/qt-examples-for-webassembly WebAssembly : Qt on the web]
-* [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Webassembly commercial video]
-* [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Webassembly tech video]
+'''How-to : Advanced HMI with Qt WebAssembly'''
+* [https://www.qt.io/qt-examples-for-webassembly Qt on the web]
+* [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Commercial video]
+* [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Tech video]
+* [https://www.theseus.fi/bitstream/handle/10024/184344/Laakso_Atte.pdf?sequence=2&isAllowed=y Thesis link with benchmarks]
 
 '''How-to : Advanced'''
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
