@@ -3,6 +3,7 @@
 '''C/C++ :'''
 * [https://developer.mozilla.org/en-US/docs/WebAssembly Mozilla WebAssembly]
 * [https://github.com/phyunsj/node-red-native-addon Node-RED Native (WebAssembly) Addon]
+* [https://github.com/bartbutenaers/node-red-contrib-ffmpeg-wasm node-red-contrib-ffmpeg-wasm example] 
 * [https://radu-matei.com/blog/nodejs-wasi/ Getting started with NodeJS and the WebAssembly System Interface]
 
 '''Qt :'''
