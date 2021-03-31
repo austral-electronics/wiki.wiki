@@ -39,6 +39,7 @@ WebAssembly Method for C/C++/Rust :
 * [https://radu-matei.com/blog/nodejs-wasi/ Getting started with NodeJS and the WebAssembly System Interface]
 * [https://github.com/Hanks10100/wasm-examples WebAssembly cpp/js/rust examples]
 * [https://medium.com/vacatronics/webassembly-in-go-vs-javascript-a-benchmark-6deb28f24e9d Experimental WebAssembly for Go - JS vs C vs GO benchmark]
+* [https://developer.ibm.com/technologies/web-development/articles/why-webassembly-and-rust-together-improve-nodejs-performance/ Why using WebAssembly and Rust together improves Node.js performance]
 
 Prebuild binaries :
 * [https://github.com/prebuild/prebuildify prebuildify]
