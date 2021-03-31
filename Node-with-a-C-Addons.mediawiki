@@ -37,7 +37,7 @@ WebAssembly Method for C/C++/Rust :
 * [https://github.com/phyunsj/node-red-native-addon Node-RED Native (WebAssembly) Addon]
 * [https://radu-matei.com/blog/nodejs-wasi/ Getting started with NodeJS and the WebAssembly System Interface]
 * [https://github.com/Hanks10100/wasm-examples WebAssembly cpp/js/rust examples]
-* [https://medium.com/vacatronics/webassembly-in-go-vs-javascript-a-benchmark-6deb28f24e9d Experimental WebAssembly for Go]
+* [https://medium.com/vacatronics/webassembly-in-go-vs-javascript-a-benchmark-6deb28f24e9d Experimental WebAssembly for Go - JS vs C vs GO benchmark]
 
 Prebuild binaries :
 * [https://github.com/prebuild/prebuildify prebuildify]
