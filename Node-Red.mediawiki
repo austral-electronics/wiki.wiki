@@ -47,8 +47,9 @@
 
 '''How-to : Advanced HMI with Qt WebAssembly'''
 * [https://www.qt.io/qt-examples-for-webassembly Qt on the web]
-* [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Commercial video]
-* [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Tech video]
+* [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Commercial - Video]
+* [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Tech - Video]
+* [https://resources.qt.io/videos/build-your-first-webassembly-application-qt-virtual-tech-con-2020-2 Build your first WebAssembly application {Qt Virtual Tech Con 2020} - Video]
 * [https://www.theseus.fi/bitstream/handle/10024/184344/Laakso_Atte.pdf?sequence=2&isAllowed=y Thesis link with benchmarks]
 
 '''How-to : Advanced'''
