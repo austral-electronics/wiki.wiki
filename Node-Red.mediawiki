@@ -35,6 +35,15 @@
 * [https://docs.npmjs.com/cli/v7/using-npm/developers Publish your NPM]
 
 '''How-to : Other languages, Compile, Speed up, Obfuscate'''
+
+- Obfuscate the code with an uglifier.
+- Use WASM
+- Language bindings to grab your data from a compiled format
+ - Bytenode : Precompiled node JS
+ - neonjs for Rust
+ - edge-js for C#
+ - N-API for C/C++
+
 * [[Bytenode : Hide node JS source code]]
 * [https://cython.readthedocs.io/en/latest/src/tutorial/cython_tutorial.html Cython : Compile Python]
 * [[Node with a C Addons]]
