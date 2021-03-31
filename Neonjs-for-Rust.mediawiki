@@ -4,5 +4,5 @@
 
 * [https://neon-bindings.com/ Neonjs - Rust]
 * [https://www.infoq.com/news/2020/10/neon-node-rust-modules/ Neon Enables Embedding Rust Code in Node.js Apps]
-* [https://github.com/fbecart/rust-node-benchmarks rust benchmark]
+* [https://github.com/fbecart/rust-node-benchmarks Rust benchmark]
 * [https://medium.com/paloit/speed-up-your-javascript-with-rust-7661922562fa Speed Up Your JavaScript With Rust]
