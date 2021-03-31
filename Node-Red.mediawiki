@@ -40,18 +40,16 @@
 * Use WASM (C/C++/rust/Go Web Assembly)
 * Language bindings to grab your data from a compiled format :
 ** [[Bytenode : Hide node JS source code]]
-** neonjs for Rust
-** edge-js for C#
 ** N-API for C/C++
+** [https://cython.readthedocs.io/en/latest/src/tutorial/cython_tutorial.html Cython : Compile Python]
+** [[neonjs for Rust]]
+** [https://tjanczuk.github.io/edge/#/ Edge-js - C#]
 
-* [[Bytenode : Hide node JS source code]]
-* [https://cython.readthedocs.io/en/latest/src/tutorial/cython_tutorial.html Cython : Compile Python]
 * [[Node with a C Addons]]
 * [https://neon-bindings.com/ Neonjs - Rust]
 * [https://www.infoq.com/news/2020/10/neon-node-rust-modules/ Neon Enables Embedding Rust Code in Node.js Apps]
 * [https://github.com/fbecart/rust-node-benchmarks rust benchmark]
 * [https://medium.com/paloit/speed-up-your-javascript-with-rust-7661922562fa Speed Up Your JavaScript With Rust]
-* [https://tjanczuk.github.io/edge/#/ Edge-js - C#]
 
 '''How-to : Advanced'''
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
