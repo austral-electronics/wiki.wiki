@@ -42,7 +42,7 @@
 ** [[Bytenode : Hide node JS source code]]
 ** N-API for C/C++
 ** [https://cython.readthedocs.io/en/latest/src/tutorial/cython_tutorial.html Cython : Compile Python]
-** [[neonjs for Rust]]
+** [[Neonjs for Rust]]
 ** [https://tjanczuk.github.io/edge/#/ Edge-js - C#]
 
 * [[Node with a C Addons]]
