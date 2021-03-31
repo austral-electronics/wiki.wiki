@@ -8,7 +8,7 @@
 '''Qt :'''
 * [https://doc.qt.io/qt-5/wasm.html Qt for WebAssembly]
 
-'''RUST :'''
+'''Rust :'''
 * [https://github.com/Hanks10100/wasm-examples WebAssembly cpp/js/rust examples]
 * [https://developer.ibm.com/technologies/web-development/articles/why-webassembly-and-rust-together-improve-nodejs-performance/ Why using WebAssembly and Rust together improves Node.js performance]
 * [https://dev.to/alabulei1/how-to-call-rust-funtion-in-node-js-p36 How to call Rust functions from Node.js]
