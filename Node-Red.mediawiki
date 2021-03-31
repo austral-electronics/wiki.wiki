@@ -10,7 +10,7 @@
 
 '''Library'''
 * [ https://flows.nodered.org/ Official Library]
-* [['''Quantum nodes collection''']]
+'''* [[Quantum nodes collection]]'''
 
 '''Nodes'''
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
