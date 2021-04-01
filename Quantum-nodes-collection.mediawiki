@@ -206,8 +206,9 @@ Native
 CanOpen I/O
 * [https://flows.nodered.org/node/node-red-contrib-canopen-mcan MicroControl CANopen devices] - [https://www.microcontrol.net/en/products/io-module/ Rugged Microcontrol modules] 
 
-Modbus I/O
-*[http://www.brainboxes.com/faq/items/nodered-modbustcp-with-bb400-ed560 Bainboxes ED-560 with Modbus TCP example]
+Modbus TCP I/O
+*[http://www.brainboxes.com/faq/items/nodered-modbustcp-with-bb400-ed560 Brainboxes ED-560 example]
+*[http://www.brainboxes.com/modbus-tcp-remote-io  Brainboxes Modbus TCP Remote IO products]
 
 PLC
 * [https://flows.nodered.org/node/plcindustry Siemens S7] npm install plcindustry
