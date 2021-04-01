@@ -26,7 +26,8 @@
 * [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
 * [https://scadavis.io/nodered.html Create a SCADA-like HMI]
 * [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Idem]
-* [https://vega.github.io/vega/ Vega link]
+* [https://vega.github.io/vega/ Vega]
+* [https://vega.github.io/editor/#/custom/vega Vega online demo]
 * [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
 * [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
 
