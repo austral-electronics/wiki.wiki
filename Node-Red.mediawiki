@@ -23,12 +23,13 @@
 * [https://github.com/node-red/node-red-nodegen Node Generator]
 
 '''Create your dashboard'''
-* Node-red-dashboard :
+* Node-red-dashboard (the easy way) :
+** [http://stevesnoderedguide.com/node-red-dashboard stevesnoderedguide Tutorial]
 ** [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
-* SCADAvis.io industrial dashboard :
+* SCADAvis.io (industrial dashboard) :
 ** [https://scadavis.io/nodered.html SCADA-like HMI]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ SCADA-like HMI]
-* Qt WebAssembly :
+* Qt WebAssembly (Qt advanced dashboard) :
 ** [https://www.qt.io/qt-examples-for-webassembly Qt on the web]
 ** [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Commercial - Video]
 ** [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Tech - Video]
@@ -37,10 +38,7 @@
 * Advanced charts :
 ** [https://vega.github.io/vega/ Vega]
 ** [https://vega.github.io/editor/#/custom/vega Vega online demo]
-* [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
-
-* [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
-* [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
+** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
 
 '''How-to : Use NPM modules'''
 * [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an existing NodeJS NPM module in Node-Red]
@@ -63,3 +61,5 @@
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
 * [[Alerts & Notifications]]
 * [[Advanced use]]
+* [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
+* [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
