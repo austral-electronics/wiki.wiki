@@ -178,6 +178,7 @@ Visual Interface
 * [https://flows.nodered.org/node/node-red-contrib-ui-svg UI SVG] npm install node-red-contrib-ui-svg
 * [https://flows.nodered.org/node/node-red-contrib-ui-upload UI Upload] npm install node-red-contrib-ui-upload
 * [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] npm install node-red-contrib-ui-value-trail
+* [https://flows.nodered.org/node/node-red-node-ui-vega UI Vega visualization grammar] npm install node-red-node-ui-vega
 * [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] npm install node-red-node-ui-webcam
 * [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] npm install node-red-contrib-component-dashboard
 
