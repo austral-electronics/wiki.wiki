@@ -159,7 +159,7 @@ Visual Interface
 * [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] npm install node-red-contrib-web-worldmap
 * [https://flows.nodered.org/node/node-red-contrib-ui-artless-gauge UI artless gauge] npm install node-red-contrib-ui-artless-gauge
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-average-bars UI Average bars] npm install node-red-contrib-dashboard-average-bars
-* [https://flows.nodered.org/node/node-red-contrib-ui-clock] npm install node-red-contrib-ui-clock
+* [https://flows.nodered.org/node/node-red-contrib-ui-clock UI Clock] npm install node-red-contrib-ui-clock
 * [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] npm install node-red-contrib-ui-contextmenu
 * [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] npm install node-red-node-ui-etable
 * [https://flows.nodered.org/node/node-red-node-ui-iframe UI Frame] npm install node-red-node-ui-iframe
