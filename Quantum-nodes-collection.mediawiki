@@ -162,7 +162,7 @@ Visual Interface
 * [https://flows.nodered.org/node/node-red-contrib-ui-clock UI Clock] npm install node-red-contrib-ui-clock
 * [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] npm install node-red-contrib-ui-contextmenu
 * [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] npm install node-red-node-ui-etable
-* [https://flows.nodered.org/node/node-red-node-ui-iframe UI Frame] npm install node-red-node-ui-iframe
+* [https://flows.nodered.org/node/node-red-node-ui-iframe UI Iframe] node-red-node-ui-iframe | A Node-RED widget node for embedding a Web page.
 * [https://flows.nodered.org/node/node-red-contrib-ui-heatmap UI Heatmap] npm install node-red-contrib-ui-heatmap
 * [https://flows.nodered.org/node/node-red-contrib-ui-joystick UI Joystick] npm install node-red-contrib-ui-joystick
 * [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] npm install node-red-contrib-ui-led
