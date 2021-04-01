@@ -216,6 +216,7 @@ PLC
 * [https://flows.nodered.org/node/node-red-contrib-foxtrotnode Tecomat Foxtrot] npm install node-red-contrib-foxtrotnode
 * [https://flows.nodered.org/node/node-red-contrib-pccc Allen-Bradley PLCs using PCCC protocol] npm install node-red-contrib-pccc
 * [https://flows.nodered.org/node/depaula-contrib-ethip UR20-FBC-EIP Weidmueller] npm install depaula-contrib-ethip
+* [https://flows.nodered.org/node/node-red-contrib-mcprotocol MITSUBISHI using MC Protocol] npm install node-red-contrib-mcprotocol
 
 
 Remote acces
