@@ -38,11 +38,11 @@
 *** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
 ** Advanced gauges :
 ***[ https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
-* Grafana ():
+* Grafana (The analytics platform for all your metrics):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
-* SCADAvis.io (Industrial dashboard) :
-** [https://scadavis.io/nodered.html SCADA-like HMI]
-** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ SCADA-like HMI]
+* SCADAvis.io (Industrial SCADA-like dashboard) :
+** [https://scadavis.io/nodered.html Tutorial 1]
+** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Tutorial 2]
 * Qt WebAssembly (Qt advanced dashboard) :
 ** [https://www.qt.io/qt-examples-for-webassembly Qt on the web]
 ** [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Commercial - Video]
