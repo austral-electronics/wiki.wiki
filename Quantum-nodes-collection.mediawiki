@@ -212,6 +212,7 @@ PLC
 * [https://flows.nodered.org/node/node-red-contrib-ads Beckhoff TwinCAT over ADS] npm install node-red-contrib-ads
 * [https://flows.nodered.org/node/node-red-omronplc Omron such as CP1E,CP1H that support C Command] npm install node-red-omronplc
 * [https://flows.nodered.org/node/node-red-contrib-opcda-client OPC DA Reading and Writing] npm install node-red-contrib-opcda-client
+* [https://flows.nodered.org/node/node-red-contrib-foxtrotnode Tecomat Foxtrot] npm install node-red-contrib-foxtrotnode
 
 Remote acces
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] npm install node-red-contrib-remote
