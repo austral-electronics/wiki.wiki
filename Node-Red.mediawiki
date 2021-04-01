@@ -40,10 +40,10 @@
 ***[ https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
 * Grafana (Another easy way to visualize your metrics stored in a database):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
-* SCADAvis.io (Industrial SCADA-like dashboard) :
+* SCADAvis.io (Create an industrial SCADA-like dashboard) :
 ** [https://scadavis.io/nodered.html Tutorial 1]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Tutorial 2]
-* Qt WebAssembly (Futuristic dashboard) :
+* Qt WebAssembly (Create a futuristic dashboard) :
 ** [https://www.qt.io/qt-examples-for-webassembly Qt on the web]
 ** [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Commercial - Video]
 ** [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Tech - Video]
