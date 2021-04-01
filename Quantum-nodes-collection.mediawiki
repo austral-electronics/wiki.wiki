@@ -209,6 +209,7 @@ PLC
 * [https://flows.nodered.org/node/industrialcomm SIEMENS SIMATIC S7-300/1200/1500] npm install industrialcomm
 * [https://flows.nodered.org/node/node-red-contrib-s7comm Siemens S7] npm install node-red-contrib-s7comm
 * [https://flows.nodered.org/node/node-red-contrib-remote-io WAGO 750] npm install node-red-contrib-remote-io
+* [https://flows.nodered.org/node/node-red-contrib-kbus Kbus on the WAGO PFC200 Gen2 controller] npm install node-red-contrib-kbus
 * [https://flows.nodered.org/node/node-red-contrib-ads Beckhoff TwinCAT over ADS] npm install node-red-contrib-ads
 * [https://flows.nodered.org/node/node-red-omronplc Omron such as CP1E,CP1H that support C Command] npm install node-red-omronplc
 * [https://flows.nodered.org/node/node-red-contrib-opcda-client OPC DA Reading and Writing] npm install node-red-contrib-opcda-client
