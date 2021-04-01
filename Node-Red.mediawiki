@@ -36,6 +36,7 @@
 ** [https://resources.qt.io/videos/build-your-first-webassembly-application-qt-virtual-tech-con-2020-2 Build your first WebAssembly application {Qt Virtual Tech Con 2020} - Video]
 ** [https://www.theseus.fi/bitstream/handle/10024/184344/Laakso_Atte.pdf?sequence=2&isAllowed=y Thesis link with benchmarks]
 * Advanced charts :
+** [https://grafana.com/grafana/plugins/ Grafana plugins]
 ** [https://vega.github.io/vega/ Vega]
 ** [https://vega.github.io/editor/#/custom/vega Vega online demo]
 ** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
