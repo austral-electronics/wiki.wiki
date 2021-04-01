@@ -32,11 +32,11 @@
 * Node-red-dashboard (The easy way) :
 ** [http://stevesnoderedguide.com/node-red-dashboard stevesnoderedguide Tutorial]
 ** [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
-** Advanced charts :
-*** [https://grafana.com/grafana/plugins/ Grafana plugins]
-*** [https://vega.github.io/vega/ Vega]
-*** [https://vega.github.io/editor/#/custom/vega Vega online demo]
-*** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
+* Advanced charts :
+** [https://grafana.com/grafana/plugins/ Grafana plugins]
+** [https://vega.github.io/vega/ Vega]
+** [https://vega.github.io/editor/#/custom/vega Vega online demo]
+** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
 * SCADAvis.io (Industrial dashboard) :
 ** [https://scadavis.io/nodered.html SCADA-like HMI]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ SCADA-like HMI]
