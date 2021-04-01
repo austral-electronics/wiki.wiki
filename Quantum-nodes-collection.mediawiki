@@ -215,6 +215,7 @@ PLC
 * [https://flows.nodered.org/node/node-red-contrib-opcda-client OPC DA Reading and Writing] npm install node-red-contrib-opcda-client
 * [https://flows.nodered.org/node/node-red-contrib-foxtrotnode Tecomat Foxtrot] npm install node-red-contrib-foxtrotnode
 * [https://flows.nodered.org/node/node-red-contrib-pccc Allen-Bradley PLCs using PCCC protocol] npm install node-red-contrib-pccc
+* [https://flows.nodered.org/node/depaula-contrib-ethip UR20-FBC-EIP Weidmueller] npm install depaula-contrib-ethip
 
 
 Remote acces
