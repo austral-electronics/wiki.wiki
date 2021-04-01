@@ -22,12 +22,17 @@
 * [[Remove a node]]
 * [https://github.com/node-red/node-red-nodegen Node Generator]
 
-'''How-to : HMI tools'''
-* [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
-* [https://scadavis.io/nodered.html Create a SCADA-like HMI]
-* [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Idem]
-* [https://vega.github.io/vega/ Vega]
-* [https://vega.github.io/editor/#/custom/vega Vega online demo]
+'''Create your dashboard'''
+* Node-red-dashboard :
+** [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
+* scadavis.io industrial dashboard :
+** [https://scadavis.io/nodered.html Create a SCADA-like HMI]
+** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Create a SCADA-like HMI]
+* Advanced charts :
+** [https://vega.github.io/vega/ Vega]
+** [https://vega.github.io/editor/#/custom/vega Vega online demo]
+* [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
+
 * [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
 * [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
 
