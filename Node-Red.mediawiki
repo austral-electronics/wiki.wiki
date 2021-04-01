@@ -40,7 +40,7 @@
 ***[ https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
 ** 2D animation:
 *** [https://flows.nodered.org/node/node-red-contrib-ui-svg/in/590bc13ff3a5f005c7d2189bbb563976 interactive SVG (vector graphics) in the dashboard]
-*** [https://www.youtube.com/watch?v=xR9__HZ3crc Tutorial SVG - video]
+*** [https://www.youtube.com/watch?v=xR9__HZ3crc Example of Controllable SVG elements in Node RED Dashboard - video]
 * Grafana (Another easy way to visualize your metrics stored in a database):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
 * SCADAvis.io (Create an industrial SCADA-like dashboard) :
