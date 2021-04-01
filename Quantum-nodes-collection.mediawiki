@@ -205,6 +205,7 @@ CanOpen I/O
 * [https://flows.nodered.org/node/node-red-contrib-canopen-mcan MicroControl CANopen devices] - [https://www.microcontrol.net/en/products/io-module/ Microcontrol modules] 
 
 PLC
+* [https://flows.nodered.org/node/plcindustry Siemens S7] npm install plcindustry
 * [https://flows.nodered.org/node/node-red-contrib-remote-io WAGO 750] npm install node-red-contrib-remote-io
 
 Remote acces
