@@ -22,11 +22,22 @@
 * [[Remove a node]]
 * [https://github.com/node-red/node-red-nodegen Node Generator]
 
-'''Create your dashboard'''
-* Node-red-dashboard (the easy way) :
+'''How-to : Use NPM modules'''
+* [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an existing NodeJS NPM module in Node-Red]
+* [[Create and call a Node JS module]]
+* [https://nodered.org/docs/creating-nodes/packaging Packaging your NPM]
+* [https://docs.npmjs.com/cli/v7/using-npm/developers Publish your NPM]
+
+'''HTML Dashboard'''
+* Node-red-dashboard (The easy way) :
 ** [http://stevesnoderedguide.com/node-red-dashboard stevesnoderedguide Tutorial]
 ** [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
-* SCADAvis.io (industrial dashboard) :
+* Advanced charts :
+** [https://grafana.com/grafana/plugins/ Grafana plugins]
+** [https://vega.github.io/vega/ Vega]
+** [https://vega.github.io/editor/#/custom/vega Vega online demo]
+** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
+* SCADAvis.io (Industrial dashboard) :
 ** [https://scadavis.io/nodered.html SCADA-like HMI]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ SCADA-like HMI]
 * Qt WebAssembly (Qt advanced dashboard) :
@@ -35,17 +46,6 @@
 ** [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Tech - Video]
 ** [https://resources.qt.io/videos/build-your-first-webassembly-application-qt-virtual-tech-con-2020-2 Build your first WebAssembly application {Qt Virtual Tech Con 2020} - Video]
 ** [https://www.theseus.fi/bitstream/handle/10024/184344/Laakso_Atte.pdf?sequence=2&isAllowed=y Thesis link with benchmarks]
-* Advanced charts :
-** [https://grafana.com/grafana/plugins/ Grafana plugins]
-** [https://vega.github.io/vega/ Vega]
-** [https://vega.github.io/editor/#/custom/vega Vega online demo]
-** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
-
-'''How-to : Use NPM modules'''
-* [https://flows.nodered.org/flow/195773d3b493d81c9bf012f64da02ea3 Using an existing NodeJS NPM module in Node-Red]
-* [[Create and call a Node JS module]]
-* [https://nodered.org/docs/creating-nodes/packaging Packaging your NPM]
-* [https://docs.npmjs.com/cli/v7/using-npm/developers Publish your NPM]
 
 '''How-to : Other languages, Compile, Speed up, Obfuscate'''
 
