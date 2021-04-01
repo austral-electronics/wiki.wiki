@@ -207,6 +207,7 @@ CanOpen I/O
 PLC
 * [https://flows.nodered.org/node/plcindustry Siemens S7] npm install plcindustry
 * [https://flows.nodered.org/node/node-red-contrib-remote-io WAGO 750] npm install node-red-contrib-remote-io
+* [https://flows.nodered.org/node/node-red-omronplc Omron such as CP1E,CP1H that support C Command] npm install node-red-omronplc
 
 Remote acces
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] npm install node-red-contrib-remote
