@@ -38,7 +38,7 @@
 *** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
 ** Advanced gauges :
 ***[ https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
-* Grafana (The analytics platform for all your metrics):
+* Grafana (Another easy way to visualize your metrics stored in a database):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
 * SCADAvis.io (Industrial SCADA-like dashboard) :
 ** [https://scadavis.io/nodered.html Tutorial 1]
