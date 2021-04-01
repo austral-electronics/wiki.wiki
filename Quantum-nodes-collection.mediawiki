@@ -172,6 +172,7 @@ Visual Interface
 * [https://flows.nodered.org/node/node-red-node-ui-lineargauge UI Linear Gauge] npm install node-red-node-ui-lineargauge
 * [https://flows.nodered.org/node/node-red-node-ui-list UI list] npm install node-red-node-ui-list
 * [https://flows.nodered.org/node/node-red-contrib-ui-media UI Media] npm install node-red-contrib-ui-media
+* [https://github.com/node-red/node-red-ui-nodes/tree/master/node-red-node-ui-mylittleuinode UI mylittleuinode] A Node-RED dashboard ui node to help you create your own ui node
 * [https://flows.nodered.org/node/node-red-contrib-ui-statechart UI State Chart] npm install node-red-contrib-ui-statechart
 * [https://flows.nodered.org/node/node-red-contrib-ui-state-trail UI State Trail] npm install node-red-contrib-ui-state-trail
 * [https://flows.nodered.org/node/node-red-node-ui-table UI table] npm install node-red-node-ui-table
