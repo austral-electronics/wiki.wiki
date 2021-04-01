@@ -29,7 +29,7 @@
 * [https://docs.npmjs.com/cli/v7/using-npm/developers Publish your NPM]
 
 '''HTML Dashboard'''
-* Node-red-dashboard (The easy way for all platforms) :
+* '''Node-red-dashboard''' (The easy way for all platforms) :
 ** [http://stevesnoderedguide.com/node-red-dashboard stevesnoderedguide Tutorial]
 ** [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
 ** Advanced charts :
@@ -41,12 +41,12 @@
 ** 2D animation:
 *** [https://flows.nodered.org/node/node-red-contrib-ui-svg/in/590bc13ff3a5f005c7d2189bbb563976 interactive SVG (vector graphics) in the dashboard]
 *** [https://www.youtube.com/watch?v=xR9__HZ3crc Example of Controllable SVG elements in Node RED Dashboard - video]
-* Grafana (Another easy way to visualize your metrics stored in a database):
+* '''Grafana''' (Another easy way to visualize your metrics stored in a database):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
-* SCADAvis.io (Create an industrial SCADA-like dashboard) :
+* '''SCADAvis.io''' (Create an industrial SCADA-like dashboard) :
 ** [https://scadavis.io/nodered.html Tutorial 1]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Tutorial 2]
-* Qt WebAssembly (Create a futuristic dashboard) :
+* '''Qt WebAssembly''' (Create a futuristic dashboard) :
 ** [https://www.qt.io/qt-examples-for-webassembly Qt on the web]
 ** [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Commercial - Video]
 ** [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Tech - Video]
