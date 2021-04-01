@@ -43,7 +43,7 @@
 * SCADAvis.io (Industrial SCADA-like dashboard) :
 ** [https://scadavis.io/nodered.html Tutorial 1]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Tutorial 2]
-* Qt WebAssembly (Qt advanced dashboard) :
+* Qt WebAssembly (Futuristic dashboard) :
 ** [https://www.qt.io/qt-examples-for-webassembly Qt on the web]
 ** [https://www.youtube.com/watch?v=OJ1ieyuIQzE Qt Commercial - Video]
 ** [https://www.youtube.com/watch?v=W3WC-VpKdGQ Qt Tech - Video]
