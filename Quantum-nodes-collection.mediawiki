@@ -213,6 +213,7 @@ PLC
 * [https://flows.nodered.org/node/node-red-contrib-ads Beckhoff TwinCAT over ADS] npm install node-red-contrib-ads
 * [https://flows.nodered.org/node/node-red-omronplc Omron such as CP1E,CP1H that support C Command] npm install node-red-omronplc
 * [https://flows.nodered.org/node/node-red-contrib-opcda-client OPC DA Reading and Writing] npm install node-red-contrib-opcda-client
+* [https://flows.nodered.org/node/node-red-contrib-opc-da Talk to automation devices using the OPC-DA protocol] npm install node-red-contrib-opc-da
 * [https://flows.nodered.org/node/node-red-contrib-foxtrotnode Tecomat Foxtrot] npm install node-red-contrib-foxtrotnode
 * [https://flows.nodered.org/node/node-red-contrib-pccc Allen-Bradley PLCs using PCCC protocol] npm install node-red-contrib-pccc
 * [https://flows.nodered.org/node/depaula-contrib-ethip UR20-FBC-EIP Weidmueller] npm install depaula-contrib-ethip
