@@ -29,7 +29,7 @@
 * [https://docs.npmjs.com/cli/v7/using-npm/developers Publish your NPM]
 
 '''HTML Dashboard'''
-* Node-red-dashboard (The easy way) :
+* Node-red-dashboard (The easy way for all platforms) :
 ** [http://stevesnoderedguide.com/node-red-dashboard stevesnoderedguide Tutorial]
 ** [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
 ** Advanced charts :
