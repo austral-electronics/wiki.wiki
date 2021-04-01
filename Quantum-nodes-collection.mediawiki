@@ -206,6 +206,8 @@ Native
 CanOpen I/O
 * [https://flows.nodered.org/node/node-red-contrib-canopen-mcan MicroControl CANopen devices] - [https://www.microcontrol.net/en/products/io-module/ Rugged Microcontrol modules] 
 
+Modbus RTU
+https://www.directindustry.com/industrial-manufacturer/modbus-rtu-i-o-module-237875.html 
 Modbus TCP I/O
 *[http://www.brainboxes.com/faq/items/using-modbustcp-with-node-red Using ModbusTCP with Node-Red to control IO]
 *[http://www.brainboxes.com/faq/items/nodered-modbustcp-with-bb400-ed560 Brainboxes ED-560 example]
