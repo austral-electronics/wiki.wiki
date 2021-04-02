@@ -4,9 +4,9 @@
 * [https://nodered.org/docs/ Official Documentation]
 * [http://www.steves-internet-guide.com/node-red-overview/ steves-internet-guide]
 * [http://noderedguide.com/ noderedguide]
-* [[Manage Variables / Context Storage]]
 * [[Learn JavaScript]]
 * [[Learn NodeJS]]
+* [[Manage Variables / Context Storage]]
 
 '''Library'''
 * [ https://flows.nodered.org/ Official Library]
