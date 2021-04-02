@@ -3,3 +3,16 @@
 * [http://www.steves-internet-guide.com/node-red-variables/ Storing variables]
 * [https://www.youtube.com/watch?v=dfKtwRaKRA0 Node-Red Context and Persisting Data]
 * [https://www.youtube.com/watch?v=JYQXF9JlOsg Backing up and restoring global variables in Node Red]
+
+To erase a persistant context :
+ context.set('contextName',undefined, 'storeInFile');
+
+To initialise a persistant context 👎 
+ var cont = context.get('contextName', 'storeInFile');
+ if (cont===undefined) {
+    cont={};
+    cont.myVariable=0;
+    context.set('contextName',cont, 'storeInFile');
+ }
+
+The context is stored in a json file in ~/.node-red/context/ directory every 30s by default
