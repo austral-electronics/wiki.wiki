@@ -7,7 +7,7 @@
 To erase a persistant context :
  context.set('contextName',undefined, 'storeInFile');
 
-To initialise a persistant context 👎 
+To initialise a persistant context : 
  var cont = context.get('contextName', 'storeInFile');
  if (cont===undefined) {
     cont={};
