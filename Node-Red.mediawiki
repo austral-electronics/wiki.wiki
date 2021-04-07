@@ -39,21 +39,21 @@
 *** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
 ** Advanced gauges :
 ***[ https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
-** 2D animation:
-*** [https://flows.nodered.org/node/node-red-contrib-ui-svg/in/590bc13ff3a5f005c7d2189bbb563976 interactive SVG (vector graphics) in the dashboard]
-*** [https://www.youtube.com/watch?v=xR9__HZ3crc Example of Controllable SVG elements in Node RED Dashboard - video]
-** 3D animation:
-*** [https://threejs.org/ three.js link]
-*** [https://www.homesmartmesh.com/docs/applications/home3d/ three.js exemple]
-*** [https://www.babylonjs.com/ babylon.js link]
-*** [https://flows.nodered.org/node/node-red-contrib-web-babylonjs babylonjs for node-red]
-** Augmented reality:
-*** [https://developer.mozilla.org/fr/docs/Web/API/WebXR_Device_API WebXR]
-*** [https://www.smashingmagazine.com/2020/10/using-webxr-with-babylonjs/ Using WebXR With Babylon.js]
-*** [https://www.industry40.tv/blog/2019/08/09/how-to-build-an-augmented-reality-app-for-factory-floor-maintenance/ EcoStruxure: Build an Augmented Reality App For Factory Floor Maintenance]
-*** [https://s-mart2019.event.univ-lorraine.fr/data/program/Realite_Augmentee_Smart_Schneider_Mikula.pdf EcoStruxure: pdf]
-*** [https://ar-js-org.github.io/AR.js-Docs/ ar.js link]
-*** [https://github.com/dceejay/node-red-arjs ar.js for node-red]
+* 2D animation:
+** [https://flows.nodered.org/node/node-red-contrib-ui-svg/in/590bc13ff3a5f005c7d2189bbb563976 interactive SVG (vector graphics) in the dashboard]
+** [https://www.youtube.com/watch?v=xR9__HZ3crc Example of Controllable SVG elements in Node RED Dashboard - video]
+* 3D animation:
+** [https://threejs.org/ three.js link]
+** [https://www.homesmartmesh.com/docs/applications/home3d/ three.js exemple]
+** [https://www.babylonjs.com/ babylon.js link]
+** [https://flows.nodered.org/node/node-red-contrib-web-babylonjs babylonjs for node-red]
+* Augmented reality:
+** [https://developer.mozilla.org/fr/docs/Web/API/WebXR_Device_API WebXR]
+** [https://www.smashingmagazine.com/2020/10/using-webxr-with-babylonjs/ Using WebXR With Babylon.js]
+** [https://www.industry40.tv/blog/2019/08/09/how-to-build-an-augmented-reality-app-for-factory-floor-maintenance/ EcoStruxure: Build an Augmented Reality App For Factory Floor Maintenance]
+** [https://s-mart2019.event.univ-lorraine.fr/data/program/Realite_Augmentee_Smart_Schneider_Mikula.pdf EcoStruxure: pdf]
+** [https://ar-js-org.github.io/AR.js-Docs/ ar.js link]
+** [https://github.com/dceejay/node-red-arjs ar.js for node-red]
 * '''Grafana''' (Another easy way for all displays, your metrics must be stored in a database):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
 * '''SCADAvis.io''' (Create an industrial SCADA-like dashboard) :
