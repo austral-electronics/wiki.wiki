@@ -42,10 +42,13 @@
 *** [https://flows.nodered.org/node/node-red-contrib-ui-svg/in/590bc13ff3a5f005c7d2189bbb563976 interactive SVG (vector graphics) in the dashboard]
 *** [https://www.youtube.com/watch?v=xR9__HZ3crc Example of Controllable SVG elements in Node RED Dashboard - video]
 ** 3D animation:
+*** [https://threejs.org/ three.js link]
 *** [https://www.homesmartmesh.com/docs/applications/home3d/ three.js exemple]
-*** [https://flows.nodered.org/node/node-red-contrib-web-babylonjs babylonjs]
-** Augmented reality: 
-*** [https://github.com/dceejay/node-red-arjs ar.js]
+*** [https://www.babylonjs.com/ babylon.js link]
+*** [https://flows.nodered.org/node/node-red-contrib-web-babylonjs babylonjs for node-red]
+** Augmented reality:
+*** [https://ar-js-org.github.io/AR.js-Docs/ ar.js link]
+*** [https://github.com/dceejay/node-red-arjs ar.js for node-red]
 * '''Grafana''' (Another easy way for all displays, your metrics must be stored in a database):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
 * '''SCADAvis.io''' (Create an industrial SCADA-like dashboard) :
