@@ -47,6 +47,8 @@
 *** [https://www.babylonjs.com/ babylon.js link]
 *** [https://flows.nodered.org/node/node-red-contrib-web-babylonjs babylonjs for node-red]
 ** Augmented reality:
+*** [https://developer.mozilla.org/fr/docs/Web/API/WebXR_Device_API WebXR]
+*** [https://www.smashingmagazine.com/2020/10/using-webxr-with-babylonjs/ Using WebXR With Babylon.js]
 *** [https://www.industry40.tv/blog/2019/08/09/how-to-build-an-augmented-reality-app-for-factory-floor-maintenance/ EcoStruxure: Build an Augmented Reality App For Factory Floor Maintenance]
 *** [https://s-mart2019.event.univ-lorraine.fr/data/program/Realite_Augmentee_Smart_Schneider_Mikula.pdf EcoStruxure: pdf]
 *** [https://ar-js-org.github.io/AR.js-Docs/ ar.js link]
