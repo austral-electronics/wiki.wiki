@@ -44,6 +44,8 @@
 ** 3D animation:
 *** [https://www.homesmartmesh.com/docs/applications/home3d/ three.js exemple]
 *** [https://flows.nodered.org/node/node-red-contrib-web-babylonjs babylonjs]
+** Augmented reality: 
+*** [https://github.com/dceejay/node-red-arjs ar.js]
 * '''Grafana''' (Another easy way for all displays, your metrics must be stored in a database):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
 * '''SCADAvis.io''' (Create an industrial SCADA-like dashboard) :
