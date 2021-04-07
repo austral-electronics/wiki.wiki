@@ -154,6 +154,7 @@ Visual Interface
 * [https://flows.nodered.org/node/node-red-dashboard '''Dashboard'''] npm install node-red-dashboard
 * [https://flows.nodered.org/node/node-red-contrib-mdashboard Dashboard Multiple Users] npm install node-red-contrib-mdashboard
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-sum-bars Dashboard Sum bars]
+* [https://github.com/bartbutenaers/node-red-contrib-drawsvg#DrawSvg-drawing-editor Host a local DrawSvg service]
 * [https://flows.nodered.org/node/node-red-contrib-freeboard Freeboard Dashboard] npm install node-red-contrib-freeboard
 * [https://flows.nodered.org/node/node-red-contrib-graphs Graphs] npm install node-red-contrib-dashboard-sum-bars
 * [https://flows.nodered.org/node/node-red-contrib-ui_j ui j] npm install node-red-contrib-ui_j
