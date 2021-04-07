@@ -32,6 +32,7 @@
 * '''Node-red-dashboard''' (The easy way for all displays) :
 ** [http://stevesnoderedguide.com/node-red-dashboard stevesnoderedguide Tutorial]
 ** [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
+** [https://github.com/node-red/node-red-dashboard/blob/master/config-fields.md UI Widget configuration via msg.ui_control]
 ** Advanced charts :
 *** [https://vega.github.io/vega/ Vega]
 *** [https://vega.github.io/editor/#/custom/vega Vega online demo]
