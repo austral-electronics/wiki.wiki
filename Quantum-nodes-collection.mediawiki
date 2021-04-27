@@ -111,6 +111,8 @@ Hardware
 
 Energy & Buttons management
 * [https://github.com/victronenergy/node-red-contrib-victron Victron] npm install @victronenergy/node-red-contrib-victron
+* [https://flows.nodered.org/node/node-red-contrib-ocpp EV charging : Open Charge Point Protocol] npm install node-red-contrib-ocpp
+* [https://github.com/smappee/node-red-contrib-smappee EV charging : Smappee Protocol]
 * [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] npm install node-red-contrib-enocean
 * [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] npm install node-red-contrib-flic-buttons
 * [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota]
@@ -198,6 +200,13 @@ Robotics
 Forecast
 * [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
 * [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
+
+
+
+Languages
+* [https://flows.nodered.org/node/node-red-contrib-python-function Python function]
+* [https://flows.nodered.org/node/node-red-contrib-java-function Java function]
+* [https://github.com/phyunsj/node-red-native-addon WebAssembly function (C++, Qt, Rust...)
 
 Git
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] npm install node-red-contrib-git-nodes
