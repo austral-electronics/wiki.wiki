@@ -200,6 +200,7 @@ Robotics
 Forecast
 * [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
 * [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
+* [https://flows.nodered.org/node/node-red-contrib-windy-upload] npm install node-red-contrib-windy-upload
 
 
 
