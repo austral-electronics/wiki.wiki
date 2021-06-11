@@ -254,6 +254,7 @@ Languages
 * [https://flows.nodered.org/node/node-red-contrib-python-function Python function]
 * [https://flows.nodered.org/node/node-red-contrib-java-function Java function]
 * [https://github.com/phyunsj/node-red-native-addon WebAssembly function (C++, Qt, Rust...)
+
 Git
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] npm install node-red-contrib-git-nodes
 
@@ -287,16 +288,8 @@ CanOpen I/O
 * [https://flows.nodered.org/node/node-red-contrib-canopen-mcan MicroControl CANopen devices] - [https://www.microcontrol.net/en/products/io-module/ Rugged Microcontrol modules] 
 
 Modbus RTU
-https://www.directindustry.com/industrial-manufacturer/modbus-rtu-i-o-module-237875.html 
-Modbus TCP I/O
+*[https://www.directindustry.com/industrial-manufacturer/modbus-rtu-i-o-module-237875.html  Modbus TCP I/O]
 *[http://www.brainboxes.com/faq/items/using-modbustcp-with-node-red Using ModbusTCP with Node-Red to control IO]
 *[http://www.brainboxes.com/faq/items/nodered-modbustcp-with-bb400-ed560 Brainboxes ED-560 example]
 *[http://www.brainboxes.com/modbus-tcp-remote-io  Brainboxes Modbus TCP Remote IO products]
-
-<!--
-* [https://flows.nodered.org/node/node-red-contrib-ds18b20-sensor ds18b20]
-* [https://flows.nodered.org/node/node-red-node-pi-gpio GPIO] npm install node-red-node-pi-gpio
-* [https://flows.nodered.org/node/node-red-node-pi-sense-hat PI sense Hat] npm install node-red-node-pi-sense-ha
-* [https://flows.nodered.org/node/node-red-contrib-rpi-shutdown RPI shutdown] npm install node-red-contrib-rpi-shutdow
--->
 
