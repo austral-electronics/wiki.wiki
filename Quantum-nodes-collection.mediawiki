@@ -15,26 +15,28 @@ Install a new node from a linux console :
 Update the quantum node collection from node-RED :
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
+* '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
+* '''esprit in/out''' : Interface to the marine grade motion controller '''Esprit''' in order to control your fins and foils...
+* '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
+* '''latency''' : A tools for measuring a latency.
+* '''leeway''' : Measure or estimate the leeway angle.
+* '''nav3D''' : A 3D navigation control for underwater drone (AUV).
+* '''n0183 in/out''' : NMEA0183 protocol (Including proprietary sentences : iXblue...).
+* '''n2000 in/out''' : NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
+* '''remote-pilot''' : An autopilot remote in a browser (phone, tablet...)
+* '''replay''' : Replay a CSV log file.
+* '''select-gnss''' : GNSS Selection, Failsafe, Filtering...
+* '''select-ins''' : INS Selection, Failsafe, Filtering...
+* '''select-mast-rot''' : Mast angle Selection, Failsafe, Filtering...
+* '''select-sow''' : Speed Over Water Selection, Failsafe, Filtering...
+* '''status_led''' : Manage the status led of the quantum calculator.
+* '''watt_and_sea''' : Watt & Sea Hydrogenerator interface.
+* '''wmm''' : World Magnetic Model
+
+Quantum Ultima additional nodes:
 * '''autopilot''' : An autopilot designed for the sailing competion (Vendee Globe grade) and USV (surface drone).
-* _decim_log_ : Decimate and ticks metrics (used before sending to the cloud or a database).
-* _esprit in/out_ : Interface to the marine grade motion controller '''Esprit''' in order to control your fins and foils...
-* _fcs_ : A 3D flight Control System for foilers.
-* _gnss-ins_ :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
-* _latency_ : A tools for measuring a latency.
-* _leeway_ : Measure or estimate the leeway angle.
-* _nav3D_ : A 3D navigation control for underwater drone (AUV).
-* _n0183 in/out_ : NMEA0183 protocol (Including proprietary sentences : iXblue...).
-* _n2000 in/out_ : NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
-* _remote-pilot_ : An autopilot remote in a browser (phone, tablet...)
-* _replay_ : Replay a CSV log file.
-* _select-gnss_ : GNSS Selection, Failsafe, Filtering...
-* _select-ins_ : INS Selection, Failsafe, Filtering...
-* _select-mast-rot_ : Mast angle Selection, Failsafe, Filtering...
-* _select-sow_ : Speed Over Water Selection, Failsafe, Filtering...
-* _status_led_ : Manage the status led of the quantum calculator.
-* _watt_and_sea_ : Watt & Sea Hydrogenerator interface.
-* _wind_ : Calculate a true wind for the sailing competition (Vendee Globe, America Cup grade).
-* _wmm_ : World Magnetic Model
+* '''fcs''' : A 3D flight Control System for foilers.
+* '''wind''': Calculate a true wind for the sailing competition (Vendee Globe, America Cup grade).
 
 '''NODES SELECTION USEFULL FOR MARINE'''
 
