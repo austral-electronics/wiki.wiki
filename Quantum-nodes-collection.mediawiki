@@ -13,7 +13,7 @@ Install a new node from a console :
 '''QUANTUM NODES COLLECTION'''
 
 Update the the quantum node collection from node-RED :
- Manage palette -> Install -> Upload module tgz file -> Upload the the last node-red-contrib-austral-collection-xxx.tgz
+ Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
 '''NODES SELECTION USEFULL FOR MARINE COMPUTER'''
 
