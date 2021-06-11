@@ -161,13 +161,6 @@ Energy
 * [https://github.com/smappee/node-red-contrib-smappee EV charging : Smappee Protocol]
 * [https://flows.nodered.org/node/node-red-contrib-smartmeter Smartmeter Energy] npm install node-red-contrib-smartmeter
 
-Buttons management
-* [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] npm install node-red-contrib-enocean
-* [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] npm install node-red-contrib-flic-buttons
-* [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota]
-* [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] npm install node-red-contrib-usb-hid-relay
-* [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] npm install node-red-contrib-netatmo
-
 Protocols
 * [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] npm install node-red-contrib-ais
 * [https://flows.nodered.org/node/node-red-contrib-binary Binary] npm install node-red-contrib-binary
@@ -196,6 +189,13 @@ Audio Interface
 * [https://flows.nodered.org/node/node-red-contrib-audio Play Audio file]
 * [https://flows.nodered.org/node/node-red-contrib-play-audio Play Audio] npm install node-red-contrib-play-audio
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] npm install node-red-node-ui-microphone
+
+Buttons management
+* [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] npm install node-red-contrib-enocean
+* [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] npm install node-red-contrib-flic-buttons
+* [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota]
+* [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] npm install node-red-contrib-usb-hid-relay
+* [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] npm install node-red-contrib-netatmo
 
 Visual Interface
 * [https://github.com/dceejay/node-red-arjs ar.js augmented reality]
