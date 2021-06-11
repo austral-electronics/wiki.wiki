@@ -6,7 +6,7 @@ Search a protocol or function in more than 3300 nodes :
 Search and install a new node from node-RED :
  Manage palette -> Install -> type your text
 
-Install a new node from a console :
+Install a new node from a linux console :
  cd ~/.node-red
  npm install node-red-<nodename>
 
@@ -14,6 +14,27 @@ Install a new node from a console :
 
 Update the quantum node collection from node-RED :
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
+
+* _autopilot_ : An autopilot designed for the sailing competion (Vendee Globe grade) and USV (surface drone).
+* _decim_log_ : Decimate and ticks metrics (used before sending to the cloud or a database).
+* _esprit in/out_ : Interface to the marine grade motion controller [Esprit](http://austral-eng.com/servocommande-esprit/) in order to control your fins and foils...
+* _fcs_ : A 3D flight Control System for foilers.
+* _latency_ : A tools for measuring a latency.
+* _leeway_ : Measure or estimate the leeway angle.
+* _nav3D_ : A 3D navigation control for underwater drone (AUV).
+* _n0183 in/out_ : NMEA0183 protocol (Including proprietary sentences : iXblue...).
+* _n2000 in/out_ : NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
+* _remote-pilot_ : An autopilot remote in a browser (phone, tablet...)
+* _replay_ : Replay a CSV log file.
+* _gnss-ins_ :  Interface for GNSS & INS using a binary protocol (UBLOX, SBG...)
+* _select-gnss_ : GNSS Selection, Failsafe, Filtering...
+* _select-ins_ : INS Selection, Failsafe, Filtering...
+* _select-mast-rot_ : Mast angle Selection, Failsafe, Filtering...
+* _select-sow_ : Speed Over Water Selection, Failsafe, Filtering...
+* _status_led_ : Manage the status led of the quantum calculator.
+* _watt_and_sea_ : Watt & Sea Hydrogenerator interface.
+* _wind_ : Calculate a true wind for the sailing competition (Vendee Globe, America Cup grade).
+* _wmm_ : World Magnetic Model
 
 '''NODES SELECTION USEFULL FOR MARINE'''
 
