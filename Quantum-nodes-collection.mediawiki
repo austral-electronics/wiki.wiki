@@ -12,10 +12,10 @@ Install a new node from a linux console :
 
 '''QUANTUM NODES COLLECTION'''
 
-* [http://austral-eng.com/en/contact-en/ Contact]
-
+* [https://github.com/austral-electronics/nodes_public Client access to the github]  
+* [http://austral-eng.com/en/contact-en/ Contact Austral Electronics]
 * Update the Austral Electronics node collection from node-RED :
- Upload the last NPM package (private access to the github) 
+ Download the last .tgz package
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
 * '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
