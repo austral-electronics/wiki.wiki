@@ -20,7 +20,7 @@ Install a new node from a linux console :
  Download the last .tgz package from github
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
-'''QUANTUM NODES COLLECTION'''
+'''NODES'''
 
 Marine (Quantum lite & Ultima only)
 * '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
