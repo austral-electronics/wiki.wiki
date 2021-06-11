@@ -79,6 +79,7 @@
 ** [https://tjanczuk.github.io/edge/#/ Edge-js - C#]
 
 '''How-to : Advanced'''
+* [https://www.wouterbulten.nl/blog/tech/lightweight-javascript-library-for-noise-filtering/ Kalman Filter tutorial]
 * [https://nodered.org/docs/getting-started/raspberrypi#installing-and-upgrading-node-red Upgrade Node Red]
 * [[Alerts & Notifications]]
 * [[Advanced use]]
