@@ -12,7 +12,7 @@ Install a new node from a linux console :
  cd ~/.node-red
  npm install node-red-<nodename>
 
-'''UPDATE THE QUANTUM NODES COLLECTION'''
+'''UPDATE THE AUSTRAL ELECTRONICS NODES COLLECTION'''
 
 * [https://github.com/austral-electronics/nodes_public Client access to the github]  
 * [http://austral-eng.com/en/contact-en/ Contact] Austral Electronics to get the access
@@ -55,6 +55,10 @@ Cloud
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch7 Elastisearch] npm install node-red-contrib-elasticsearch7
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch-jupalcf All in one Elastisearch] npm install node-red-contrib-elasticsearch-jupalcf
 * [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] npm install node-red-contrib-google-cloud
+
+Control
+* [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
+* [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] npm install node-red-contrib-pid-autotune
 
 Control (Work Quantum Ultima only)
 * '''autopilot''' : An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone).
@@ -138,8 +142,6 @@ Math & Signal processing
 * [https://github.com/markert/fili.js/ Filters IIR,FIR,FFT (Javascript lib)]
 * [https://flows.nodered.org/node/node-red-contrib-interpolate Interpolate 1D] npm install node-red-contrib-interpolate
 * [https://github.com/syuhei176/node-red-contrib-kalman Kalman Filter] & [https://www.wouterbulten.nl/blog/tech/lightweight-javascript-library-for-noise-filtering/ Tutorial]
-* [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
-* [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] npm install node-red-contrib-pid-autotune
 * [https://flows.nodered.org/node/node-red-contrib-statistics Statistics] npm install node-red-contrib-statistics
 * [https://github.com/node-red/node-red-nodes/tree/master/function/random Random] npm i node-red-node-random
 * [https://github.com/node-red/node-red-nodes/tree/master/function/rbe report-by-exception (RBE) and deadband] npm install node-red-node-rbe
