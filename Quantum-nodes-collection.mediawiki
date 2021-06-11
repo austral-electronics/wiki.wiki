@@ -33,7 +33,9 @@ Install a new node from a linux console :
 * '''select-mast-rot''' : Mast angle Selection, Failsafe, Filtering...
 * '''select-sow''' : Speed Over Water Selection, Failsafe, Filtering...
 * '''status_led''' : Manage the status led of the quantum calculator.
+<!--
 * '''watt_and_sea''' : Watt & Sea Hydrogenerator interface.
+-->
 * '''wmm''' : World Magnetic Model
 
 Quantum Ultima only :
