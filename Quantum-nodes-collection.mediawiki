@@ -19,8 +19,6 @@ Update the quantum node collection from node-RED :
 * '''esprit in/out''' : Interface to the marine grade motion controller '''Esprit''' in order to control your fins and foils...
 * '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
 * '''latency''' : A tools for measuring a latency.
-* '''leeway''' : Measure or estimate the leeway angle.
-* '''nav3D''' : A 3D navigation control for underwater drone (AUV).
 * '''n0183 in/out''' : NMEA0183 protocol (Including proprietary sentences : iXblue...).
 * '''n2000 in/out''' : NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
 * '''remote-pilot''' : An autopilot remote in a browser (phone, tablet...)
@@ -36,7 +34,9 @@ Update the quantum node collection from node-RED :
 Quantum Ultima additional nodes:
 * '''autopilot''' : An autopilot designed for the sailing competion (Vendee Globe grade) and USV (surface drone).
 * '''fcs''' : A 3D flight Control System for foilers.
-* '''wind''': Calculate a true wind for the sailing competition (Vendee Globe, America Cup grade).
+* '''leeway''' : Measure or estimate the leeway angle.
+* '''nav3D''' : A 3D navigation control for underwater drone (AUV).
+* '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade Grade).
 
 '''NODES SELECTION USEFULL FOR MARINE'''
 
