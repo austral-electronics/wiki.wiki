@@ -5,6 +5,9 @@
 You did not find a protocol or function in the list below, search in more than 3300 nodes :
 * [https://flows.nodered.org/ Official node-RED Library]
 
+Still haven't found, search over 1.3 million NPM packages, you can install it and call it easely from a function node :
+* [https://www.npmjs.com/ NPM package search]
+
 Search and install a new node from node-RED :
  Manage palette -> Install -> type your text
 
