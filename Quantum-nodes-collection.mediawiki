@@ -14,7 +14,8 @@ Install a new node from a linux console :
 
 * [https://github.com/austral-electronics/nodes_public Client access to the github]  
 * [http://austral-eng.com/en/contact-en/ Contact Austral Electronics]
-* Update the Austral Electronics node collection from node-RED :
+
+* Update the node collection from node-RED :
  Download the last .tgz package
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
