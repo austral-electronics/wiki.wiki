@@ -15,7 +15,7 @@ Install a new node from a linux console :
  cd ~/.node-red
  npm install node-red-<nodename>
 
-'''UPDATE THE AUSTRAL ELECTRONICS NODES COLLECTION'''
+Update the AUSTRAL ELECTRONICS nodes collection :
 
 * [https://github.com/austral-electronics/nodes_public Client access to the github]  
 * [http://austral-eng.com/en/contact-en/ Contact] Austral Electronics to get the access
