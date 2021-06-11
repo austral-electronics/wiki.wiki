@@ -292,4 +292,3 @@ Modbus RTU
 *[http://www.brainboxes.com/faq/items/using-modbustcp-with-node-red Using ModbusTCP with Node-Red to control IO]
 *[http://www.brainboxes.com/faq/items/nodered-modbustcp-with-bb400-ed560 Brainboxes ED-560 example]
 *[http://www.brainboxes.com/modbus-tcp-remote-io  Brainboxes Modbus TCP Remote IO products]
-
