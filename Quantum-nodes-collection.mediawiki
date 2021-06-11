@@ -42,15 +42,15 @@ Math
 * [https://flows.nodered.org/node/node-red-contrib-aggregator Aggregator] npm install node-red-contrib-aggregator
 * [https://flows.nodered.org/node/node-red-contrib-average Average] npm install node-red-contrib-average
 * [https://flows.nodered.org/node/node-red-contrib-calc Calc : Basic math] npm install node-red-contrib-calc
+* [https://github.com/markert/fili.js/ Filters IIR,FIR,FFT (Javascript lib)]
 * [https://flows.nodered.org/node/node-red-contrib-interpolate Interpolate 1D] npm install node-red-contrib-interpolate
+* [https://github.com/syuhei176/node-red-contrib-kalman Kalman Filter] [https://www.wouterbulten.nl/blog/tech/lightweight-javascript-library-for-noise-filtering/ Tutorial]
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
 * [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] npm install node-red-contrib-pid-autotune
 * [https://flows.nodered.org/node/node-red-contrib-statistics Statistics] npm install node-red-contrib-statistics
 * [https://github.com/node-red/node-red-nodes/tree/master/function/random Random] npm i node-red-node-random
 * [https://github.com/node-red/node-red-nodes/tree/master/function/rbe report-by-exception (RBE) and deadband] npm install node-red-node-rbe
 * [https://github.com/node-red/node-red-nodes/tree/master/function/smooth Smooth : Min,Max,Mean,LP/HP Filter] npm install node-red-node-smooth
-* [https://github.com/syuhei176/node-red-contrib-kalman Kalman Filter] [https://www.wouterbulten.nl/blog/tech/lightweight-javascript-library-for-noise-filtering/ Tutorial]
-* [https://github.com/markert/fili.js/ Fifi digital Filters IIR,FIR,FFT]
 
 AI 
 * [https://flows.nodered.org/node/node-red-contrib-brain-js Neural Net Brain JS] npm install node-red-contrib-brain-js
