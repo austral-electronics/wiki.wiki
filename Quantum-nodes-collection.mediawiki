@@ -22,7 +22,7 @@ Install a new node from a linux console :
 
 '''QUANTUM NODES COLLECTION'''
 
-Quantum lite & Ultima only
+Marine (Quantum lite & Ultima only)
 * '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
 * '''esprit in/out''' : Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
 * '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
@@ -40,7 +40,7 @@ Quantum lite & Ultima only
 -->
 * '''wmm''' : World Magnetic Model
 
-Quantum Ultima only
+Marine (Quantum Ultima only)
 * '''autopilot''' : An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone).
 * '''fcs''' : A 3D flight Control System for foilers.
 * '''leeway''' : Measure or estimate the leeway angle.
