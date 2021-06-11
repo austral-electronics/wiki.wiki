@@ -254,7 +254,6 @@ Languages
 * [https://flows.nodered.org/node/node-red-contrib-python-function Python function]
 * [https://flows.nodered.org/node/node-red-contrib-java-function Java function]
 * [https://github.com/phyunsj/node-red-native-addon WebAssembly function (C++, Qt, Rust...)
-
 Git
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] npm install node-red-contrib-git-nodes
 
