@@ -49,17 +49,27 @@ Cloud
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch-jupalcf All in one Elastisearch] npm install node-red-contrib-elasticsearch-jupalcf
 * [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] npm install node-red-contrib-google-cloud
 
+Connected boat (Work on Quantum lite & Ultima only)
+* '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
+* '''esprit in/out''' : Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
+* '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
+* '''latency''' : A tools for measuring a latency.
+* '''n0183 in/out''' : NMEA0183 protocol (Including proprietary sentences : iXblue...).
+* '''n2000 in/out''' : NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
+* '''replay''' : Replay a CSV log file.
+* '''select-gnss''' : GNSS Selection, Failsafe, Filtering...
+* '''select-ins''' : INS Selection, Failsafe, Filtering...
+* '''select-mast-rot''' : Mast angle Selection, Failsafe, Filtering...
+* '''select-sow''' : Speed Over Water Selection, Failsafe, Filtering...
+* '''status_led''' : Manage the status led of the quantum calculator.
+<!--
+* '''watt_and_sea''' : Watt & Sea Hydrogenerator interface.
+-->
+* '''wmm''' : World Magnetic Model
+
 Control
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
 * [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] npm install node-red-contrib-pid-autotune
-
-Control (Work on Quantum Ultima depending of options)
-* '''autopilot''' : An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone).
-* '''fcs''' : A 3D flight Control System for foilers.
-* '''leeway''' : Measure or estimate the leeway angle.
-* '''nav3D''' : A 3D navigation control for underwater drone (AUV).
-* '''remote-pilot''' : An autopilot remote in a browser (phone, tablet, HTML5 App MFD...)
-* '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade).
 
 Data
 * [https://flows.nodered.org/node/node-red-contrib-csvtojson CSV to JSON] npm install node-red-contrib-csvtojson
@@ -78,6 +88,14 @@ Database (Embedded)
 * [https://flows.nodered.org/node/node-red-contrib-redis Redis] npm install node-red-contrib-redis
 * [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript Warpscript Warp 10] npm install @senx/node-red-contrib-warpscript
 * [https://www.npmjs.com/package/node-red-contrib-tdengine TDengine] npm install td2.0-connector
+
+Drones & Sailing competition (Work on Quantum Ultima depending of options)
+* '''autopilot''' : An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone).
+* '''fcs''' : A 3D flight Control System for foilers.
+* '''leeway''' : Measure or estimate the leeway angle.
+* '''nav3D''' : A 3D navigation control for underwater drone (AUV).
+* '''remote-pilot''' : An autopilot remote in a browser (phone, tablet, HTML5 App MFD...)
+* '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade).
 
 Energy
 * [https://github.com/victronenergy/node-red-contrib-victron Victron] npm install @victronenergy/node-red-contrib-victron
@@ -117,23 +135,7 @@ Languages
 * [https://flows.nodered.org/node/node-red-contrib-java-function Java function]
 * [https://github.com/phyunsj/node-red-native-addon WebAssembly function (C++, Qt, Rust...)
 
-Marine (Work on Quantum lite & Ultima only)
-* '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
-* '''esprit in/out''' : Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
-* '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
-* '''latency''' : A tools for measuring a latency.
-* '''n0183 in/out''' : NMEA0183 protocol (Including proprietary sentences : iXblue...).
-* '''n2000 in/out''' : NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
-* '''replay''' : Replay a CSV log file.
-* '''select-gnss''' : GNSS Selection, Failsafe, Filtering...
-* '''select-ins''' : INS Selection, Failsafe, Filtering...
-* '''select-mast-rot''' : Mast angle Selection, Failsafe, Filtering...
-* '''select-sow''' : Speed Over Water Selection, Failsafe, Filtering...
-* '''status_led''' : Manage the status led of the quantum calculator.
-<!--
-* '''watt_and_sea''' : Watt & Sea Hydrogenerator interface.
--->
-* '''wmm''' : World Magnetic Model
+
 
 Math & Signal processing
 * [https://flows.nodered.org/node/node-red-contrib-aggregator Aggregator] npm install node-red-contrib-aggregator
