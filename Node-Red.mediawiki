@@ -8,11 +8,8 @@
 * [[Learn NodeJS]]
 * [[Manage Variables / Context Storage]]
 
-'''Library'''
-* [ https://flows.nodered.org/ Official Library]
-* '''[[Quantum nodes collection]]'''
-
 '''Nodes'''
+* '''[[Quantum nodes collection]]'''
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
 * [https://www.youtube.com/watch?v=pivBEvFegVs Adding additional Nodes to Node-RED]
 * [[Directories]]
