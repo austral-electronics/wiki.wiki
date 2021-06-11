@@ -1,5 +1,7 @@
 ^ Back to [[Node-Red]]
 
+'''INSTALL A NODE'''
+
 Search a protocol or function in more than 3300 nodes :
 * [https://flows.nodered.org/ Official node-RED Library]
 
@@ -10,15 +12,15 @@ Install a new node from a linux console :
  cd ~/.node-red
  npm install node-red-<nodename>
 
-'''QUANTUM NODES COLLECTION'''
+'''UPDATE THE QUANTUM NODES COLLECTION'''
 
 * [https://github.com/austral-electronics/nodes_public Client access to the github]  
 * [http://austral-eng.com/en/contact-en/ Contact] Austral Electronics to get the access
 
-* Update the node collection from node-RED :
  Download the last .tgz package from github
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
+'''QUANTUM NODES COLLECTION'''
 * '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
 * '''esprit in/out''' : Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
 * '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
