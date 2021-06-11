@@ -38,7 +38,7 @@ Quantum Ultima only :
 * '''remote-pilot''' : An autopilot remote in a browser (phone, tablet, HTML5 App MFD...)
 * '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade).
 
-'''NODES SELECTION USEFULL FOR MARINE'''
+'''NODES SELECTION'''
 
 Messages/Flows management
 * [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows : loops and object oriented programming] npm install node-red-contrib-actionflows
