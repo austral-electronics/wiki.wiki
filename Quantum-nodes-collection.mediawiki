@@ -10,7 +10,7 @@ Install a new node from a console :
  cd ~/.node-red
  npm install node-red-<nodename>
 
-'''AUSTRAL SELECTION'''
+'''MARINE NODES SELECTION'''
 
 Messages/Flows management
 * [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows : loops and object oriented programming] npm install node-red-contrib-actionflows
