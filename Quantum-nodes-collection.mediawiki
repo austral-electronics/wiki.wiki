@@ -48,7 +48,7 @@ Quantum Ultima only :
 
 '''NODES SELECTION'''
 
-AI 
+artificial intelligence
 * [https://flows.nodered.org/node/node-red-contrib-brain-js Neural Net Brain JS] npm install node-red-contrib-brain-js
 * [https://flows.nodered.org/node/node-red-contrib-neuralnet Another Brain JS] npm install node-red-contrib-neuralnet
 * [https://flows.nodered.org/node/node-red-contrib-neuralnetwork Another Brain JS] npm install node-red-contrib-neuralnetwork
