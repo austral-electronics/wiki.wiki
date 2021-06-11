@@ -16,7 +16,7 @@ Update the quantum node collection from node-RED :
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
 * '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
-* '''esprit in/out''' : Interface to the marine grade motion controller '''Esprit''' in order to control your fins and foils...
+* '''esprit in/out''' : Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
 * '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
 * '''latency''' : A tools for measuring a latency.
 * '''n0183 in/out''' : NMEA0183 protocol (Including proprietary sentences : iXblue...).
