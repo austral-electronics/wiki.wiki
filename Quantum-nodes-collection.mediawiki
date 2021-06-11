@@ -1,13 +1,13 @@
 ^ Back to [[Node-Red]]
 
-More than 3300 nodes :
+Search a protocol or function in more than 3300 nodes :
 * [https://flows.nodered.org/ Official node-RED Library]
 
 Install a new node :
  cd ~/.node-red
  npm install node-red-<nodename>
 
-# Our selection for a marine use:
+'''AUSTRAL SELECTION'''
 
 Messages/Flows management
 * [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows : loops and object oriented programming] npm install node-red-contrib-actionflows
