@@ -21,6 +21,8 @@ Install a new node from a linux console :
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
 '''QUANTUM NODES COLLECTION'''
+
+Quantum lite & Ultima only
 * '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
 * '''esprit in/out''' : Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
 * '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
@@ -38,7 +40,7 @@ Install a new node from a linux console :
 -->
 * '''wmm''' : World Magnetic Model
 
-Quantum Ultima only :
+Quantum Ultima only
 * '''autopilot''' : An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone).
 * '''fcs''' : A 3D flight Control System for foilers.
 * '''leeway''' : Measure or estimate the leeway angle.
@@ -46,9 +48,7 @@ Quantum Ultima only :
 * '''remote-pilot''' : An autopilot remote in a browser (phone, tablet, HTML5 App MFD...)
 * '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade).
 
-'''NODES SELECTION'''
-
-artificial intelligence
+Artificial intelligence
 * [https://flows.nodered.org/node/node-red-contrib-brain-js Neural Net Brain JS] npm install node-red-contrib-brain-js
 * [https://flows.nodered.org/node/node-red-contrib-neuralnet Another Brain JS] npm install node-red-contrib-neuralnet
 * [https://flows.nodered.org/node/node-red-contrib-neuralnetwork Another Brain JS] npm install node-red-contrib-neuralnetwork
