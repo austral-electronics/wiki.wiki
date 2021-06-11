@@ -7,6 +7,8 @@ Install a new node :
  cd ~/.node-red
  npm install node-red-<nodename>
 
+# Our selection for a marine use:
+
 Messages/Flows management
 * [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows : loops and object oriented programming] npm install node-red-contrib-actionflows
 * [https://flows.nodered.org/node/node-red-node-daemon Deamon Exec] npm install node-red-node-daemon
