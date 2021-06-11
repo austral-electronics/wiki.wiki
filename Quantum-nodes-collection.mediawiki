@@ -1,5 +1,8 @@
 ^ Back to [[Node-Red]]
 
+More than 3300 nodes :
+* [https://flows.nodered.org/ Official node-RED Library]
+
 Install a new node :
  cd ~/.node-red
  npm install node-red-<nodename>
