@@ -12,8 +12,8 @@ Install a new node from a linux console :
 
 '''QUANTUM NODES COLLECTION'''
 
- [https://github.com/austral-electronics/nodes_public Client access to the github]  
- [http://austral-eng.com/en/contact-en/ Contact] Austral Electronics to get the access
+* [https://github.com/austral-electronics/nodes_public Client access to the github]  
+* [http://austral-eng.com/en/contact-en/ Contact] Austral Electronics to get the access
 
 * Update the node collection from node-RED :
  Download the last .tgz package from github
