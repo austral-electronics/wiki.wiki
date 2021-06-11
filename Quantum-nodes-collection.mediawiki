@@ -4,11 +4,16 @@ Search a protocol or function in more than 3300 nodes :
 * [https://flows.nodered.org/ Official node-RED Library]
 
 Search and install a new node from node-RED :
- Manage palette -> Install
+ Manage palette -> Install -> type your text
 
 Install a new node from a console :
  cd ~/.node-red
  npm install node-red-<nodename>
+
+'''QUANTUM NODES COLLECTION'''
+
+Update the the quantum node collection from node-RED :
+ Manage palette -> Install -> Upload module tgz file -> Upload the the last node-red-contrib-austral-collection-xxx.tgz
 
 '''NODES SELECTION USEFULL FOR MARINE COMPUTER'''
 
