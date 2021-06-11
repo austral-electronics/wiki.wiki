@@ -40,7 +40,7 @@ Marine (Quantum lite & Ultima only)
 -->
 * '''wmm''' : World Magnetic Model
 
-Marine (Quantum Ultima only)
+Control (Quantum Ultima only)
 * '''autopilot''' : An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone).
 * '''fcs''' : A 3D flight Control System for foilers.
 * '''leeway''' : Measure or estimate the leeway angle.
