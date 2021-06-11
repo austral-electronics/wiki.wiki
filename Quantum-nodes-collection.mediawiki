@@ -36,7 +36,7 @@ Quantum Ultima Only :
 * '''leeway''' : Measure or estimate the leeway angle.
 * '''nav3D''' : A 3D navigation control for underwater drone (AUV).
 * '''remote-pilot''' : An autopilot remote in a browser (phone, tablet...)
-* '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade Grade).
+* '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade).
 
 '''NODES SELECTION USEFULL FOR MARINE'''
 
