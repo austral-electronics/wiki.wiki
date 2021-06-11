@@ -23,7 +23,7 @@ Install a new node from a linux console :
  Download the last .tgz package from github
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
-'''NODES LIST'''
+'''SORTED BY FUNCTION NODE-RED NODES'''
 
 Artificial intelligence
 * [https://flows.nodered.org/node/node-red-contrib-brain-js Neural Net Brain JS] npm install node-red-contrib-brain-js
