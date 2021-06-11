@@ -60,7 +60,7 @@ Control
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
 * [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] npm install node-red-contrib-pid-autotune
 
-Control (Work Quantum Ultima only)
+Control (Work on Quantum Ultima depending of options)
 * '''autopilot''' : An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone).
 * '''fcs''' : A 3D flight Control System for foilers.
 * '''leeway''' : Measure or estimate the leeway angle.
