@@ -15,10 +15,11 @@ Install a new node from a linux console :
 Update the quantum node collection from node-RED :
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
-* _autopilot_ : An autopilot designed for the sailing competion (Vendee Globe grade) and USV (surface drone).
+* '''autopilot''' : An autopilot designed for the sailing competion (Vendee Globe grade) and USV (surface drone).
 * _decim_log_ : Decimate and ticks metrics (used before sending to the cloud or a database).
-* _esprit in/out_ : Interface to the marine grade motion controller [Esprit](http://austral-eng.com/servocommande-esprit/) in order to control your fins and foils...
+* _esprit in/out_ : Interface to the marine grade motion controller '''Esprit''' in order to control your fins and foils...
 * _fcs_ : A 3D flight Control System for foilers.
+* _gnss-ins_ :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
 * _latency_ : A tools for measuring a latency.
 * _leeway_ : Measure or estimate the leeway angle.
 * _nav3D_ : A 3D navigation control for underwater drone (AUV).
@@ -26,7 +27,6 @@ Update the quantum node collection from node-RED :
 * _n2000 in/out_ : NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
 * _remote-pilot_ : An autopilot remote in a browser (phone, tablet...)
 * _replay_ : Replay a CSV log file.
-* _gnss-ins_ :  Interface for GNSS & INS using a binary protocol (UBLOX, SBG...)
 * _select-gnss_ : GNSS Selection, Failsafe, Filtering...
 * _select-ins_ : INS Selection, Failsafe, Filtering...
 * _select-mast-rot_ : Mast angle Selection, Failsafe, Filtering...
