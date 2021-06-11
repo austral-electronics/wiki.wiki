@@ -11,9 +11,10 @@ Install a new node from a linux console :
  npm install node-red-<nodename>
 
 '''QUANTUM NODES COLLECTION'''
-[http://austral-eng.com/en/contact-en/ Contact]
 
-Update the Austral Electronics node collection from node-RED :
+* [http://austral-eng.com/en/contact-en/ Contact]
+
+* Update the Austral Electronics node collection from node-RED :
  Upload the last NPM package (private access to the github) 
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
