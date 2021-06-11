@@ -84,7 +84,3 @@
 * [[Advanced use]]
 * [https://www.npmjs.com/package/@node-red-contrib-themes/midnight-red Black Theme]
 * [https://github.com/node-red/node-red/wiki/Design:-Dynamic-node's-icon Dynamic node icon]
-
-'''How-to : Math'''
-* [https://www.wouterbulten.nl/blog/tech/lightweight-javascript-library-for-noise-filtering/ Kalman Filter tutorial]
-* [https://github.com/markert/fili.js/ Fifi digital Filters IIR,FIR,FFT]
