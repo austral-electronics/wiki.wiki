@@ -38,7 +38,7 @@ Functions
 * [https://flows.nodered.org/node/node-red-contrib-file-function-ext File Function Ext] npm install node-red-contrib-file-function-ext
 * [https://flows.nodered.org/node/node-red-contrib-function-npm A function node with npm load capabilities] npm install node-red-contrib-function-npm
 
-Math
+Math & Signal processing
 * [https://flows.nodered.org/node/node-red-contrib-aggregator Aggregator] npm install node-red-contrib-aggregator
 * [https://flows.nodered.org/node/node-red-contrib-average Average] npm install node-red-contrib-average
 * [https://flows.nodered.org/node/node-red-contrib-calc Calc : Basic math] npm install node-red-contrib-calc
