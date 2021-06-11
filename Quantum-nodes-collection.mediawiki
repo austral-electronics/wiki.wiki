@@ -38,13 +38,6 @@ Audio & Voice Interfaces
 * [https://flows.nodered.org/node/node-red-contrib-play-audio Play Audio] npm install node-red-contrib-play-audio
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] npm install node-red-node-ui-microphone
 
-Buttons HMI
-* [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] npm install node-red-contrib-enocean
-* [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] npm install node-red-contrib-flic-buttons
-* [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota]
-* [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] npm install node-red-contrib-usb-hid-relay
-* [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] npm install node-red-contrib-netatmo
-
 Cloud
 * [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] node-red-contrib-stackhero-influxdb-v2
 * [https://flows.nodered.org/node/node-red-contrib-aws AWS collection] npm install node-red-contrib-aws
@@ -111,6 +104,13 @@ Hardware interfaces
 * [https://flows.nodered.org/node/node-red-node-serialport Serial Port] npm install node-red-node-serialport
 * [https://flows.nodered.org/node/node-red-contrib-socketcan Socketcan] npm install node-red-contrib-socketcan
 * [https://flows.nodered.org/node/node-red-contrib-i2c I2C] npm install node-red-contrib-i2c
+
+Home Automation
+* [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] npm install node-red-contrib-enocean
+* [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] npm install node-red-contrib-flic-buttons
+* [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota]
+* [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] npm install node-red-contrib-usb-hid-relay
+* [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] npm install node-red-contrib-netatmo
 
 Languages
 * [https://flows.nodered.org/node/node-red-contrib-python-function Python function]
