@@ -11,9 +11,10 @@ Install a new node from a linux console :
  npm install node-red-<nodename>
 
 '''QUANTUM NODES COLLECTION'''
+[http://austral-eng.com/en/contact-en/ Contact]
 
 Update the Austral Electronics node collection from node-RED :
- Upload the last NPM package (private access to the github - [http://austral-eng.com/en/contact-en/ Contact]) 
+ Upload the last NPM package (private access to the github) 
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
 * '''decim_log''' : Decimate and ticks metrics (used before sending to the cloud or a database).
@@ -39,7 +40,7 @@ Quantum Ultima only :
 * '''remote-pilot''' : An autopilot remote in a browser (phone, tablet, HTML5 App MFD...)
 * '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade).
 
-'''NODES SELECTION'''
+'''ON DEMAND SELECTED NODES'''
 
 Messages/Flows management
 * [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows : loops and object oriented programming] npm install node-red-contrib-actionflows
