@@ -250,8 +250,6 @@ Forecast
 * [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
 * [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] npm install node-red-contrib-windy-upload
 
-
-
 Languages
 * [https://flows.nodered.org/node/node-red-contrib-python-function Python function]
 * [https://flows.nodered.org/node/node-red-contrib-java-function Java function]
@@ -280,17 +278,9 @@ PLC
 * [https://flows.nodered.org/node/node-red-contrib-mcprotocol MITSUBISHI using MC Protocol] npm install node-red-contrib-mcprotocol
 * [https://flows.nodered.org/node/node-red-contrib-ctr700-io SYS TEC sysWORXX CTR-700 series] npm install node-red-contrib-ctr700-io
 
-
 Remote acces
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] npm install node-red-contrib-remote
 * [https://www.remote-red.com/en/home-en/ Remode red Android/iOS app]
-
-<!--
-* [https://flows.nodered.org/node/node-red-contrib-ds18b20-sensor ds18b20]
-* [https://flows.nodered.org/node/node-red-node-pi-gpio GPIO] npm install node-red-node-pi-gpio
-* [https://flows.nodered.org/node/node-red-node-pi-sense-hat PI sense Hat] npm install node-red-node-pi-sense-ha
-* [https://flows.nodered.org/node/node-red-contrib-rpi-shutdown RPI shutdown] npm install node-red-contrib-rpi-shutdow
--->
 
 '''I/O EXPANSION'''
 
@@ -303,3 +293,11 @@ Modbus TCP I/O
 *[http://www.brainboxes.com/faq/items/using-modbustcp-with-node-red Using ModbusTCP with Node-Red to control IO]
 *[http://www.brainboxes.com/faq/items/nodered-modbustcp-with-bb400-ed560 Brainboxes ED-560 example]
 *[http://www.brainboxes.com/modbus-tcp-remote-io  Brainboxes Modbus TCP Remote IO products]
+
+<!--
+* [https://flows.nodered.org/node/node-red-contrib-ds18b20-sensor ds18b20]
+* [https://flows.nodered.org/node/node-red-node-pi-gpio GPIO] npm install node-red-node-pi-gpio
+* [https://flows.nodered.org/node/node-red-node-pi-sense-hat PI sense Hat] npm install node-red-node-pi-sense-ha
+* [https://flows.nodered.org/node/node-red-contrib-rpi-shutdown RPI shutdown] npm install node-red-contrib-rpi-shutdow
+-->
+
