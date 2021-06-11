@@ -15,7 +15,7 @@ Install a new node from a console :
 Update the quantum node collection from node-RED :
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
-'''NODES SELECTION USEFULL FOR MARINE COMPUTER'''
+'''NODES SELECTION USEFULL FOR MARINE'''
 
 Messages/Flows management
 * [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows : loops and object oriented programming] npm install node-red-contrib-actionflows
