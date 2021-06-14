@@ -112,9 +112,6 @@ Functions & Languages
 * [https://flows.nodered.org/node/node-red-contrib-java-function Java function] - '''node-red-contrib-java-function''' - Node-RED node to run Java code like function node
 * [https://github.com/phyunsj/node-red-native-addon WebAssembly function in C++, Qt, Rust...] - '''node-red-native-addon''' - Node-RED Native (WebAssembly) Addon.
 
-Git
-* [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] - '''node-red-contrib-git-nodes''' -  Manage the flow in git repository.
-
 Hardware interfaces
 * [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] - '''node-red-contrib-generic-ble''' - Node-RED nodes for generic BLE devices.
 * [https://flows.nodered.org/node/node-red-node-serialport Serial Port] - '''node-red-node-serialport''' - Node-RED nodes to talk to serial ports.
@@ -165,14 +162,12 @@ Messages & Flows management
 * [https://flows.nodered.org/node/node-red-contrib-wait-paths Wait paths] - '''node-red-contrib-wait-paths''' - Wait several branches to continue flow. Wait for incoming messages from diferent paths to generate only an output message. 
 * [https://flows.nodered.org/node/node-red-contrib-timeout Timeout] - '''node-red-contrib-timeout''' - A simple timeout node which can also be used as a toggle for testing.
 
-Native
-* [https://github.com/phyunsj/node-red-native-addon Node-RED Native WebAssembly C/C++/Rust Addon]
+Package management & versioning
+* [https://flows.nodered.org/node/node-red-contrib-admin Admin nodes tab] - '''node-red-contrib-admin - '''
+* [https://flows.nodered.org/node/node-red-contrib-npm Expose npm] - '''node-red-contrib-npm - '''
+* [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] - '''node-red-contrib-git-nodes - '''Manage the flow in git repository.
 
-Package management
-* [https://flows.nodered.org/node/node-red-contrib-admin Admin nodes tab] npm install node-red-contrib-admin
-* [https://flows.nodered.org/node/node-red-contrib-npm Expose npm] npm install node-red-contrib-npm
-
-PLC
+Programmable logic controller Interfaces
 * [https://flows.nodered.org/node/plcindustry Siemens S7] npm install plcindustry
 * [https://flows.nodered.org/node/industrialcomm SIEMENS SIMATIC S7-300/1200/1500] npm install industrialcomm
 * [https://flows.nodered.org/node/node-red-contrib-s7comm Siemens S7] npm install node-red-contrib-s7comm
