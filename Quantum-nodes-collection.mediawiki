@@ -43,22 +43,22 @@ Audio & Voice Interfaces
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] - '''node-red-node-ui-microphone''' - A Node-RED ui node to record audio or to recognize spoken text on a dashboard.
 
 Automate your boat (Work on Quantum lite & Ultima only)
-* [https://github.com/austral-electronics/nodes_public decim_log] - '''node-red-contrib-austral-collection''' - Decimate and ticks metrics (used before sending to the cloud or a database)
-* [https://github.com/austral-electronics/nodes_public esprit in/out] - '''node-red-contrib-austral-collection''' - Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
-* [https://github.com/austral-electronics/nodes_public gnss-ins] - '''node-red-contrib-austral-collection''' - Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
-* [https://github.com/austral-electronics/nodes_public latency] - '''node-red-contrib-austral-collection''' - A tools for measuring a latency.
-* [https://github.com/austral-electronics/nodes_public n0183 in/out] - '''node-red-contrib-austral-collection''' - NMEA0183 protocol (Including proprietary sentences : iXblue...).
-* [https://github.com/austral-electronics/nodes_public n2000 in/out] - '''node-red-contrib-austral-collection''' - NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
-* [https://github.com/austral-electronics/nodes_public replay] - '''node-red-contrib-austral-collection''' - Replay a CSV log file.
-* [https://github.com/austral-electronics/nodes_public select-gnss] - '''node-red-contrib-austral-collection''' - GNSS Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public select-ins] - '''node-red-contrib-austral-collection''' - INS Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public select-mast-ro] - '''node-red-contrib-austral-collection''' - Mast angle Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public select-sow] - '''node-red-contrib-austral-collection''' - Speed Over Water Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public status_led] - '''node-red-contrib-austral-collection''' - Manage the status led of the quantum calculator.
+* [https://github.com/austral-electronics/nodes_public Decim_log] - '''node-red-contrib-austral-collection''' - Decimate and ticks metrics (used before sending to the cloud or a database)
+* [https://github.com/austral-electronics/nodes_public Esprit in/out] - '''node-red-contrib-austral-collection''' - Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
+* [https://github.com/austral-electronics/nodes_public Gnss-ins] - '''node-red-contrib-austral-collection''' - Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
+* [https://github.com/austral-electronics/nodes_public Latency] - '''node-red-contrib-austral-collection''' - A tools for measuring a latency.
+* [https://github.com/austral-electronics/nodes_public N0183 in/out] - '''node-red-contrib-austral-collection''' - NMEA0183 protocol (Including proprietary sentences : iXblue...).
+* [https://github.com/austral-electronics/nodes_public N2000 in/out] - '''node-red-contrib-austral-collection''' - NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
+* [https://github.com/austral-electronics/nodes_public Replay] - '''node-red-contrib-austral-collection''' - Replay a CSV log file.
+* [https://github.com/austral-electronics/nodes_public Select-gnss] - '''node-red-contrib-austral-collection''' - GNSS Selection, Failsafe, Filtering...
+* [https://github.com/austral-electronics/nodes_public Select-ins] - '''node-red-contrib-austral-collection''' - INS Selection, Failsafe, Filtering...
+* [https://github.com/austral-electronics/nodes_public Select-mast-ro] - '''node-red-contrib-austral-collection''' - Mast angle Selection, Failsafe, Filtering...
+* [https://github.com/austral-electronics/nodes_public Select-sow] - '''node-red-contrib-austral-collection''' - Speed Over Water Selection, Failsafe, Filtering...
+* [https://github.com/austral-electronics/nodes_public Status_led] - '''node-red-contrib-austral-collection''' - Manage the status led of the quantum calculator.
 <!--
-* [https://github.com/austral-electronics/nodes_public watt_and_sea] - '''node-red-contrib-austral-collection''' - Watt & Sea Hydrogenerator interface.
+* [https://github.com/austral-electronics/nodes_public Watt_and_sea] - '''node-red-contrib-austral-collection''' - Watt & Sea Hydrogenerator interface.
 -->
-* [https://github.com/austral-electronics/nodes_public wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
+* [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
 
 Cloud
 * [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] node-red-contrib-stackhero-influxdb-v2
