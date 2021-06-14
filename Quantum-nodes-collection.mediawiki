@@ -43,7 +43,6 @@ Audio & Voice Interfaces
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] - '''node-red-node-ui-microphone''' - A Node-RED ui node to record audio or to recognize spoken text on a dashboard.
 
 Automate your boat (Work on Quantum lite & Ultima only)
-* [https://github.com/austral-electronics/nodes_public Esprit in/out] - '''node-red-contrib-austral-collection''' - Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
 * [https://github.com/austral-electronics/nodes_public Gnss-ins] - '''node-red-contrib-austral-collection''' - Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
 * [https://github.com/austral-electronics/nodes_public Latency] - '''node-red-contrib-austral-collection''' - A tools for measuring a latency.
 * [https://github.com/austral-electronics/nodes_public N0183 in/out] - '''node-red-contrib-austral-collection''' - NMEA0183 protocol (Including proprietary sentences : iXblue...).
@@ -72,6 +71,7 @@ Cloud
 
 Control
 * [https://github.com/austral-electronics/nodes_public Autopilot] - '''node-red-contrib-austral-collection''' - An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone). - Upon request, for Quantum Ultima Only.
+* [https://github.com/austral-electronics/nodes_public Esprit in/out] - '''node-red-contrib-austral-collection''' - Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
 * [https://github.com/austral-electronics/nodes_public FCS] - '''node-red-contrib-austral-collection''' - A 3D flight Control System for foilers. - Upon request, for Quantum Ultima Only.
 * [https://github.com/austral-electronics/nodes_public Nav3D] - '''node-red-contrib-austral-collection''' - A 3D navigation control for underwater drone (AUV). - Upon request, for Quantum Ultima Only.
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] - '''node-red-contrib-pid''' - A Node-RED node that provides a simple PID controller.
