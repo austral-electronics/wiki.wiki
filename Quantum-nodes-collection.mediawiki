@@ -26,7 +26,7 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 '''SORTED BY FUNCTION NODE-RED NODES'''
 
 Artificial intelligence
-* [https://flows.nodered.org/node/node-red-contrib-brain-js Neural Net Brain JS] node-red-contrib-brain-js - This node provides neural networks using brain.js
+* [https://flows.nodered.org/node/node-red-contrib-brain-js Neural Net Brain JS] node-red-contrib-brain-js / This node provides neural networks using brain.js
 * [https://flows.nodered.org/node/node-red-contrib-neuralnet Another Brain JS] npm install node-red-contrib-neuralnet
 * [https://flows.nodered.org/node/node-red-contrib-neuralnetwork Another Brain JS] npm install node-red-contrib-neuralnetwork
 * [https://flows.nodered.org/node/node-red-contrib-face-recognition Face recognition] A wrapper node for the epic face-api.js library
