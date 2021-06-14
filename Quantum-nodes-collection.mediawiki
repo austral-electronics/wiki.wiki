@@ -84,6 +84,12 @@ Database (Embedded)
 * [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript Warpscript Warp 10] - '''@senx/node-red-contrib-warpscript''' - Node-RED node for executing WarpScript™.
 * [https://www.npmjs.com/package/node-red-contrib-tdengine TDengine] - '''td2.0-connector''' - This is the Node.js library that lets you connect to TDengine 2.0 version.
 
+Earth modelisation
+* [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
+* [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
+* [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] npm install node-red-contrib-windy-upload
+* [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
+
 Energy & EV Charging protocols
 * [https://github.com/victronenergy/node-red-contrib-victron Victron] - '''@victronenergy/node-red-contrib-victron''' - Custom Victron Energy nodes for Node-RED.
 * [https://flows.nodered.org/node/node-red-contrib-ocpp Open Charge Point Protocol] - '''node-red-contrib-ocpp''' - A set of nodes to communicate via OCPP to a compatible charge box or central system.
@@ -98,8 +104,6 @@ Failsafe & sensor selection
 * [https://github.com/austral-electronics/nodes_public Select-ins] - '''node-red-contrib-austral-collection''' - INS Selection, Failsafe, Filtering...
 * [https://github.com/austral-electronics/nodes_public Select-mast-rot] - '''node-red-contrib-austral-collection''' - Mast angle Selection, Failsafe, Filtering...
 * [https://github.com/austral-electronics/nodes_public Select-sow] - '''node-red-contrib-austral-collection''' - Speed Over Water Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
-* [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
 
 Functions & Languages
 * [https://flows.nodered.org/node/node-red-contrib-func-exec Func exec] - '''node-red-contrib-func-exec''' - The executable context node which allows you to execute your functions in javascript block.
@@ -159,6 +163,8 @@ Messages & Flows management
 * [https://flows.nodered.org/node/smithtek-node-red-storenforward Storenforward] - '''smithtek-node-red-storenforward''' - A contributed Node-RED node, that queues undeliverable messages to file for later delivery.
 * [https://flows.nodered.org/node/node-red-contrib-wait-paths Wait paths] - '''node-red-contrib-wait-paths''' - Wait several branches to continue flow. Wait for incoming messages from diferent paths to generate only an output message. 
 * [https://flows.nodered.org/node/node-red-contrib-timeout Timeout] - '''node-red-contrib-timeout''' - A simple timeout node which can also be used as a toggle for testing.
+
+
 
 Package management & versioning
 * [https://flows.nodered.org/node/node-red-contrib-admin Admin nodes tab] - '''node-red-contrib-admin''' - An admin tab for Node-RED
@@ -221,6 +227,10 @@ Robotics
 * [https://github.com/tygoto/node-red-contrib-ros2 ROS2 Client binding rclnodejs] - '''node-red-contrib-ros2''' - ROS2 bridge
 * [https://github.com/RobotWebTools/rclnodejs node-js ROS2 Client Lib] - ROS2 Client Library for JavaScript
 
+Sailing Competition
+* [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
+* [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America's Cup grade). - Upon request, for Quantum Ultima Only.
+
 System
 * [https://flows.nodered.org/node/node-red-contrib-advance-logger Advance Logger] - '''node-red-contrib-advance-logger''' - Advance logger for Node-Red.
 * [https://flows.nodered.org/node/node-red-contrib-cpu CPU usage] - '''node-red-contrib-cpu''' - A Node Red node to monitor CPU usage
@@ -275,12 +285,6 @@ Visual Interface
 * [https://flows.nodered.org/node/node-red-node-ui-vega UI Vega visualization grammar] npm install node-red-node-ui-vega
 * [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] npm install node-red-node-ui-webcam
 * [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] npm install node-red-contrib-component-dashboard
-
-Wind & Forecast
-* [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
-* [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
-* [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] npm install node-red-contrib-windy-upload
-* [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America's Cup grade). - Upon request, for Quantum Ultima Only.
 
 <!--
 
