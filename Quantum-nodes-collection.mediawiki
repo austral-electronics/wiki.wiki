@@ -168,7 +168,7 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 * [https://flows.nodered.org/node/node-red-contrib-npm Expose npm] - '''node-red-contrib-npm''' - Node-RED node to dynamically expose NPM modules as nodes.
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] - '''node-red-contrib-git-nodes''' - Manage the flow in git repository.
 
-====Programmable logic controller Interfaces===
+===Programmable logic controller Interfaces===
 * [https://flows.nodered.org/node/plcindustry Siemens S7] - '''plcindustry''' - A Node-RED node to interact with Siemens S7 PLCs.
 * [https://flows.nodered.org/node/industrialcomm SIEMENS SIMATIC S7-300/1200/1500] - '''industrialcomm''' - A Node-RED node to communicate with Siemens S7 PLCs.
 * [https://flows.nodered.org/node/node-red-contrib-s7comm Siemens S7] - '''node-red-contrib-s7comm''' - A Node-RED node to communicate with Siemens S7 PLCs.
