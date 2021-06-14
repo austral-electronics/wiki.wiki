@@ -140,30 +140,30 @@ Math & Signal processing
 * [https://github.com/node-red/node-red-nodes/tree/master/function/random Random] - '''node-red-node-random''' - A Node-RED node that when triggered generates a random number between two values.
 * [https://github.com/node-red/node-red-nodes/tree/master/function/rbe report-by-exception (RBE) and deadband] - '''node-red-node-rbe''' - A Node-RED node that provides report-by-exception (RBE) and deadband capability.
 * [https://github.com/node-red/node-red-nodes/tree/master/function/smooth Smooth : Min,Max,Mean,LP/HP Filter] - '''node-red-node-smooth''' - A Node-RED node that provides several simple smoothing algorithms for incoming data values.
+* [https://flows.nodered.org/node/node-red-contrib-unit-converter Unit Converter] - '''node-red-contrib-unit-converter''' - A Node Red node for unit conversions.
 
 Messages & Flows management
-* [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows : loops and object oriented programming] npm install node-red-contrib-actionflows
-* [https://flows.nodered.org/node/node-red-node-daemon Deamon Exec] npm install node-red-node-daemon
-* [https://flows.nodered.org/node/node-red-contrib-configurable-interval Configurable interval] npm install node-red-contrib-configurable-interval
-* [https://flows.nodered.org/node/node-red-contrib-device-stats Device Stats] npm install node-red-contrib-device-stats
-* [https://flows.nodered.org/node/node-red-contrib-edge-trigger Edge Trigger] npm install node-red-contrib-edge-trigger
-* [https://flows.nodered.org/node/node-red-contrib-interval Interval] npm install node-red-contrib-interval
-* [https://flows.nodered.org/node/node-red-contrib-nostalgic Message Age] npm install node-red-contrib-nostalgic
-* [https://flows.nodered.org/node/node-red-contrib-combine Message Combine] npm install node-red-contrib-combine
-* [https://flows.nodered.org/node/node-red-contrib-message-counter Counter] npm install node-red-contrib-message-counter
-* [https://flows.nodered.org/node/node-red-contrib-interval-length Message Interval] npm install node-red-contrib-interval-length
-* [https://flows.nodered.org/node/node-red-contrib-join-wait Message Join wait] npm install node-red-contrib-join-wait
-* [https://flows.nodered.org/node/node-red-contrib-msg-queue Message Queue] npm install node-red-contrib-msg-queue
-* [https://flows.nodered.org/node/node-red-contrib-msg-speed Message Speed ] npm install node-red-contrib-msg-speed
-* [https://flows.nodered.org/node/node-red-contrib-splitter Message Splitter] npm install node-red-contrib-splitter
-* [https://flows.nodered.org/node/node-red-contrib-input-split Message Input Split] npm install node-red-contrib-input-split
-* [https://flows.nodered.org/node/node-red-contrib-stoptimer2 Message Stop Timer 2] npm install node-red-contrib-stoptimer2
-* [https://flows.nodered.org/node/node-red-contrib-persist Persist Data] npm install node-red-contrib-persist
-* [https://flows.nodered.org/node/node-red-contrib-queue-gate Queue Gate] npm install node-red-contrib-queue-gate
-* [https://flows.nodered.org/node/smithtek-node-red-storenforward Storenforward] npm install smithtek-node-red-storenforward
-* [https://flows.nodered.org/node/node-red-contrib-wait-paths Wait paths] npm install node-red-contrib-wait-paths
-* [https://flows.nodered.org/node/node-red-contrib-timeout Timeout] npm install node-red-contrib-timeout
-* [https://flows.nodered.org/node/node-red-contrib-unit-converter Unit Converter] npm install node-red-contrib-unit-converter
+* [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows] - '''node-red-contrib-actionflows''' - Create extendable, loopable, and reusable design patterns for flows.
+* [https://flows.nodered.org/node/node-red-node-daemon Deamon Exec] - '''node-red-node-daemon''' - A Node-RED node that runs and monitors a long running system command.
+* [https://flows.nodered.org/node/node-red-contrib-configurable-interval Configurable interval] - '''node-red-contrib-configurable-interval''' - A simple node-red node that sends a message at regular intervals.
+* [https://flows.nodered.org/node/node-red-contrib-device-stats Device Stats] - '''node-red-contrib-device-stats''' - Node-RED nodes for Device Statistics.
+* [https://flows.nodered.org/node/node-red-contrib-edge-trigger Edge Trigger] - '''node-red-contrib-edge-trigger''' - A set of nodes to trigger on rising or falling values.
+* [https://flows.nodered.org/node/node-red-contrib-interval Interval] - '''node-red-contrib-interval''' - A simple node-red node that sends a message at regular intervals.
+* [https://flows.nodered.org/node/node-red-contrib-nostalgic Message Age] - '''node-red-contrib-nostalgic''' - A node to tell you how long ago it received a message.
+* [https://flows.nodered.org/node/node-red-contrib-combine Message Combine] - '''node-red-contrib-combine''' - Node-RED Nodes that output combinations of consecutive incoming messages.
+* [https://flows.nodered.org/node/node-red-contrib-message-counter Counter] - '''node-red-contrib-message-counter''' - Message counting node for node-red.
+* [https://flows.nodered.org/node/node-red-contrib-interval-length Message Interval] - '''node-red-contrib-interval-length''' - A Node Red node to measure the interval length between successive messages.
+* [https://flows.nodered.org/node/node-red-contrib-join-wait Message Join wait] - '''node-red-contrib-join-wait''' - Waits for incoming messages from different input paths to arrive within a fixed time window.
+* [https://flows.nodered.org/node/node-red-contrib-msg-queue Message Queue] - '''node-red-contrib-msg-queue''' - A contributed Node-RED node, that queues undeliverable messages to file for later delivery.
+* [https://flows.nodered.org/node/node-red-contrib-msg-speed Message Speed ] - '''node-red-contrib-msg-speed''' - A Node Red node to measure the flow message speed, i.e. the rate at which messages arrive.
+* [https://flows.nodered.org/node/node-red-contrib-splitter Message Splitter] - '''node-red-contrib-splitter''' - A Node-RED node to split arrays into seperate messages, making it easy to loop over.
+* [https://flows.nodered.org/node/node-red-contrib-input-split Message Input Split] - '''node-red-contrib-input-split''' - Split an input on multiple outputs based on the provided configuration.
+* [https://flows.nodered.org/node/node-red-contrib-stoptimer2 Message Stop Timer 2] - '''node-red-contrib-stoptimer2''' - Sends the msg through the first output after the set timer duration.
+* [https://flows.nodered.org/node/node-red-contrib-persist Persist Data] - '''node-red-contrib-persist''' - A node-red node to persist data between Node Red deploys and restarts.
+* [https://flows.nodered.org/node/node-red-contrib-queue-gate Queue Gate] - '''node-red-contrib-queue-gate''' - A Node-RED node for controlling message flow, with queueing capability.
+* [https://flows.nodered.org/node/smithtek-node-red-storenforward Storenforward] - '''smithtek-node-red-storenforward''' - A contributed Node-RED node, that queues undeliverable messages to file for later delivery.
+* [https://flows.nodered.org/node/node-red-contrib-wait-paths Wait paths] - '''node-red-contrib-wait-paths''' - Wait several branches to continue flow. Wait for incoming messages from diferent paths to generate only an output message. 
+* [https://flows.nodered.org/node/node-red-contrib-timeout Timeout] - '''node-red-contrib-timeout''' - A simple timeout node which can also be used as a toggle for testing.
 
 Native
 * [https://github.com/phyunsj/node-red-native-addon Node-RED Native WebAssembly C/C++/Rust Addon]
