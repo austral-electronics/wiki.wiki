@@ -242,48 +242,48 @@ System
 * [https://flows.nodered.org/node/node-red-contrib-process-env Process-env] - '''node-red-contrib-process-env''' - Node-RED node for process.env
 * [https://flows.nodered.org/node/node-red-contrib-ip IP Address] - '''node-red-contrib-ip''' - This node provides the IP address (internal & public) of the machine hosting the Node-red.
 * [https://github.com/austral-electronics/nodes_public Status_led] - '''node-red-contrib-austral-collection''' - Manage the status led of the quantum calculator.
-* [https://www.npmjs.com/package/node-red-contrib-xterm XTERM a Linux terminal front-end]  - '''bartbutenaers/node-red-contrib-xterm''' - A Node-RED node terminal front-end, to execute backend CLI commands.
+* [https://www.npmjs.com/package/node-red-contrib-xterm XTerm]  - '''bartbutenaers/node-red-contrib-xterm''' - A Node-RED node terminal front-end, to execute backend CLI commands.
 
 Visual Interface
 * [https://github.com/austral-electronics/nodes_public Remote-pilot] - '''node-red-contrib-austral-collection''' - An autopilot remote in a browser (phone, tablet, HTML5 App MFD...). - Upon request, for Quantum Ultima Only.
-* [https://github.com/dceejay/node-red-arjs ar.js augmented reality]
-* [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] npm install node-red-contrib-dashboard-bar-chart-data
-* [https://flows.nodered.org/node/node-red-contrib-browser-utils Browser Utils] npm install node-red-contrib-browser-utils
-* [https://flows.nodered.org/node/node-red-contrib-chartjs Chartjs] npm install node-red-contrib-chartjs
-* [https://flows.nodered.org/node/node-red-dashboard '''Dashboard'''] npm install node-red-dashboard
-* [https://flows.nodered.org/node/node-red-contrib-mdashboard Dashboard Multiple Users] npm install node-red-contrib-mdashboard
-* [https://flows.nodered.org/node/node-red-contrib-dashboard-sum-bars Dashboard Sum bars]
-* [https://github.com/bartbutenaers/node-red-contrib-drawsvg#DrawSvg-drawing-editor Host a local DrawSvg service]
-* [https://flows.nodered.org/node/node-red-contrib-freeboard Freeboard Dashboard] npm install node-red-contrib-freeboard
-* [https://flows.nodered.org/node/node-red-contrib-graphs Graphs] npm install node-red-contrib-dashboard-sum-bars
-* [https://flows.nodered.org/node/node-red-contrib-ui_j ui j] npm install node-red-contrib-ui_j
-* [https://flows.nodered.org/node/node-red-contrib-pushover Pushover] npm install node-red-contrib-pushover
-* [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] npm install node-red-contrib-web-worldmap
-* [https://flows.nodered.org/node/node-red-contrib-ui-artless-gauge UI artless gauge] npm install node-red-contrib-ui-artless-gauge
-* [https://flows.nodered.org/node/node-red-contrib-dashboard-average-bars UI Average bars] npm install node-red-contrib-dashboard-average-bars
-* [https://flows.nodered.org/node/node-red-contrib-ui-clock UI Clock] npm install node-red-contrib-ui-clock
-* [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] npm install node-red-contrib-ui-contextmenu
-* [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] npm install node-red-node-ui-etable
-* [https://flows.nodered.org/node/node-red-node-ui-iframe UI Iframe] node-red-node-ui-iframe / A Node-RED widget node for embedding a Web page.
-* [https://flows.nodered.org/node/node-red-contrib-ui-heatmap UI Heatmap] npm install node-red-contrib-ui-heatmap
-* [https://flows.nodered.org/node/node-red-contrib-ui-joystick UI Joystick] npm install node-red-contrib-ui-joystick
-* [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] npm install node-red-contrib-ui-led
-* [https://flows.nodered.org/node/node-red-contrib-ui-multistate-switch UI multistate switch] npm install node-red-contrib-ui-multistate-switch
-* [https://flows.nodered.org/node/node-red-contrib-ui-led-fork UI LED fork] npm install node-red-contrib-ui-led-fork
-* [https://flows.nodered.org/node/node-red-contrib-ui-level UI Level] npm install node-red-contrib-ui-level
-* [https://flows.nodered.org/node/node-red-node-ui-lineargauge UI Linear Gauge] npm install node-red-node-ui-lineargauge
-* [https://flows.nodered.org/node/node-red-node-ui-list UI list] npm install node-red-node-ui-list
-* [https://flows.nodered.org/node/node-red-contrib-ui-media UI Media] npm install node-red-contrib-ui-media
-* [https://github.com/node-red/node-red-ui-nodes/tree/master/node-red-node-ui-mylittleuinode UI mylittleuinode] A Node-RED dashboard ui node to help you create your own ui node
-* [https://flows.nodered.org/node/node-red-contrib-ui-statechart UI State Chart] npm install node-red-contrib-ui-statechart
-* [https://flows.nodered.org/node/node-red-contrib-ui-state-trail UI State Trail] npm install node-red-contrib-ui-state-trail
-* [https://flows.nodered.org/node/node-red-node-ui-table UI table] npm install node-red-node-ui-table
-* [https://flows.nodered.org/node/node-red-contrib-ui-svg UI SVG] npm install node-red-contrib-ui-svg
-* [https://flows.nodered.org/node/node-red-contrib-ui-upload UI Upload] npm install node-red-contrib-ui-upload
-* [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] npm install node-red-contrib-ui-value-trail
-* [https://flows.nodered.org/node/node-red-node-ui-vega UI Vega visualization grammar] npm install node-red-node-ui-vega
-* [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] npm install node-red-node-ui-webcam
-* [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] npm install node-red-contrib-component-dashboard
+* [https://github.com/dceejay/node-red-arjs ar.js augmented reality] - '''node-red-contrib-arnr''' -  A Node-RED node to add data to an augmented reality web page. Uses the AR.js library.
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] - '''node-red-contrib-dashboard-bar-chart-data''' - 
+* [https://flows.nodered.org/node/node-red-contrib-browser-utils Browser Utils] - '''node-red-contrib-browser-utils''' - 
+* [https://flows.nodered.org/node/node-red-contrib-chartjs Chartjs] - '''node-red-contrib-chartjs''' - 
+* [https://flows.nodered.org/node/node-red-dashboard Dashboard] - '''node-red-dashboard''' - 
+* [https://flows.nodered.org/node/node-red-contrib-mdashboard Dashboard Multiple Users] - '''node-red-contrib-mdashboard''' - 
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-sum-bars Dashboard Sum bars] - '''''' - 
+* [https://github.com/bartbutenaers/node-red-contrib-drawsvg#DrawSvg-drawing-editor Host a local DrawSvg service] - '''''' - 
+* [https://flows.nodered.org/node/node-red-contrib-freeboard Freeboard Dashboard] - '''node-red-contrib-freeboard''' - 
+* [https://flows.nodered.org/node/node-red-contrib-graphs Graphs] - '''node-red-contrib-dashboard-sum-bars''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui_j ui j] - '''node-red-contrib-ui_j''' - 
+* [https://flows.nodered.org/node/node-red-contrib-pushover Pushover] - '''node-red-contrib-pushover''' - 
+* [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] - '''node-red-contrib-web-worldmap''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-artless-gauge UI artless gauge] - '''node-red-contrib-ui-artless-gauge''' - 
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-average-bars UI Average bars] - '''node-red-contrib-dashboard-average-bars''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-clock UI Clock] - '''node-red-contrib-ui-clock''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] - '''node-red-contrib-ui-contextmenu''' - 
+* [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] - '''node-red-node-ui-etable''' - 
+* [https://flows.nodered.org/node/node-red-node-ui-iframe UI Iframe]  - '''node-red-node-ui-iframe''' - A Node-RED widget node for embedding a Web page.
+* [https://flows.nodered.org/node/node-red-contrib-ui-heatmap UI Heatmap] - '''node-red-contrib-ui-heatmap''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-joystick UI Joystick] - '''node-red-contrib-ui-joystick''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] - '''node-red-contrib-ui-led''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-multistate-switch UI multistate switch] - '''node-red-contrib-ui-multistate-switch''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-led-fork UI LED fork] - '''node-red-contrib-ui-led-fork''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-level UI Level] - '''node-red-contrib-ui-level''' - 
+* [https://flows.nodered.org/node/node-red-node-ui-lineargauge UI Linear Gauge] - '''node-red-node-ui-lineargauge''' - 
+* [https://flows.nodered.org/node/node-red-node-ui-list UI list] - '''node-red-node-ui-list''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-media UI Media] - '''node-red-contrib-ui-media''' - 
+* [https://github.com/node-red/node-red-ui-nodes/tree/master/node-red-node-ui-mylittleuinode UI mylittleuinode] - '''''' -  A Node-RED dashboard ui node to help you create your own ui node
+* [https://flows.nodered.org/node/node-red-contrib-ui-statechart UI State Chart] - '''node-red-contrib-ui-statechart''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-state-trail UI State Trail] - '''node-red-contrib-ui-state-trail''' - 
+* [https://flows.nodered.org/node/node-red-node-ui-table UI table] - '''node-red-node-ui-table''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-svg UI SVG] - '''node-red-contrib-ui-svg''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-upload UI Upload] - '''node-red-contrib-ui-upload''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] - '''node-red-contrib-ui-value-trail''' - 
+* [https://flows.nodered.org/node/node-red-node-ui-vega UI Vega visualization grammar] - '''node-red-node-ui-vega''' - 
+* [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] - '''node-red-node-ui-webcam''' - 
+* [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] - '''node-red-contrib-component-dashboard''' - 
 
 <!--
 
