@@ -43,7 +43,7 @@ Audio & Voice Interfaces
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] - '''node-red-node-ui-microphone''' - A Node-RED ui node to record audio or to recognize spoken text on a dashboard.
 
 Automate your boat (Work on Quantum lite & Ultima only)
-* [https://github.com/austral-electronics/nodes_public decim_log] - '''node-red-contrib-austral-collection''' - Decimate and ticks metrics (used before sending to the cloud or a database).
+* [https://github.com/austral-electronics/nodes_public decim_log] - '''node-red-contrib-austral-collection''' - Decimate and ticks metrics (used before sending to the cloud or a database) - Provided by Austral Electronics
 * '''esprit in/out''' : Interface to the marine grade motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
 * '''gnss-ins''' :  Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
 * '''latency''' : A tools for measuring a latency.
