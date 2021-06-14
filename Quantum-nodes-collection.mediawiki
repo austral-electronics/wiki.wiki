@@ -122,12 +122,12 @@ Hardware interfaces
 * [https://flows.nodered.org/node/node-red-contrib-socketcan Socketcan] - '''node-red-contrib-socketcan''' - node-red nodes for CANbus socketcan.
 * [https://flows.nodered.org/node/node-red-contrib-i2c I2C] - '''node-red-contrib-i2c''' - A Node-RED node to talk an I2C port.
 
-Home Automation
-* [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] npm install node-red-contrib-enocean
-* [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] npm install node-red-contrib-flic-buttons
-* [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota]
-* [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] npm install node-red-contrib-usb-hid-relay
-* [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] npm install node-red-contrib-netatmo
+Home Automation Protocols
+* [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] - '''node-red-contrib-enocean''' - An enocean node for node-red.
+* [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] - '''node-red-contrib-flic-buttons''' - A Node-RED node to inject events from flic buttons.
+* [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota] - '''node-red-contrib-tasmota''' - Node-RED integration for Tasmota flashed devices.
+* [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] - '''node-red-contrib-usb-hid-relay''' - Allows for control of USB HID relays in node red.
+* [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] - '''node-red-contrib-netatmo''' - Provides a few nodes to connect to Netatmo devices.
 
 Math & Signal processing
 * [https://flows.nodered.org/node/node-red-contrib-aggregator Aggregator] npm install node-red-contrib-aggregator
