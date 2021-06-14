@@ -1,4 +1,4 @@
-Quantum is an open, fast, agile and intuitive integration solution for marine systems integration, Marine IoT gateway & Robotics
+Quantum is a Node-Red based, open, fast, agile and intuitive integration solution for marine systems integration, Marine IoT gateway & Robotics
 
 * [http://austral-eng.com/en/quantum-the-reinvented-computer Description]
 * [[Quantum hardware specifications and Installation]]
