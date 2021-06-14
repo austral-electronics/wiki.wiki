@@ -282,7 +282,7 @@ Wind & Forecast
 * [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
 * [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
 * [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] npm install node-red-contrib-windy-upload
-* [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America Cup grade). - Upon request, for Quantum Ultima Only.
+* [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America's Cup grade). - Upon request, for Quantum Ultima Only.
 
 <!--
 
