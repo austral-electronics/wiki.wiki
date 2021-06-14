@@ -102,11 +102,14 @@ Energy
 * [https://github.com/smappee/node-red-contrib-smappee EV charging : Smappee Protocol] - A collection of Smappee nodes for Node-RED.
 * [https://flows.nodered.org/node/node-red-contrib-smartmeter Smartmeter Energy] - '''node-red-contrib-smartmeter''' - Node, that reads and parses values from smartmeter devices.
 
-Functions
+Functions & Languages
 * [https://flows.nodered.org/node/node-red-contrib-func-exec Func exec] - '''node-red-contrib-func-exec''' - The executable context node which allows you to execute your functions in javascript block.
 * [https://flows.nodered.org/node/node-red-contrib-unsafe-function Unsafe Faster JS function] - '''node-red-contrib-unsafe-function''' - The fast and furious version of function nodes. 
 * [https://flows.nodered.org/node/node-red-contrib-file-function-ext File Function Ext] - '''node-red-contrib-file-function-ext''' - Read function javascript from file. This way you can use your favorite editor/IDE to develop Node-RED functions.
 * [https://flows.nodered.org/node/node-red-contrib-function-npm A function node with npm load capabilities] - '''node-red-contrib-function-npm''' - A function node for Node-RED with npm load capabilities.
+* [https://flows.nodered.org/node/node-red-contrib-python-function Python function]
+* [https://flows.nodered.org/node/node-red-contrib-java-function Java function]
+* [https://github.com/phyunsj/node-red-native-addon WebAssembly function (C++, Qt, Rust...)
 
 Git
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] npm install node-red-contrib-git-nodes
@@ -123,13 +126,6 @@ Home Automation
 * [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota]
 * [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] npm install node-red-contrib-usb-hid-relay
 * [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] npm install node-red-contrib-netatmo
-
-Languages
-* [https://flows.nodered.org/node/node-red-contrib-python-function Python function]
-* [https://flows.nodered.org/node/node-red-contrib-java-function Java function]
-* [https://github.com/phyunsj/node-red-native-addon WebAssembly function (C++, Qt, Rust...)
-
-
 
 Math & Signal processing
 * [https://flows.nodered.org/node/node-red-contrib-aggregator Aggregator] npm install node-red-contrib-aggregator
