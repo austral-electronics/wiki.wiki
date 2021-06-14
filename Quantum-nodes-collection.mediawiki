@@ -198,7 +198,7 @@ Protocols
 * [https://github.com/austral-electronics/nodes_public N2000 in/out] - '''node-red-contrib-austral-collection''' - NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
 * [https://flows.nodered.org/node/node-red-contrib-nmea NMEA0183] - '''node-red-contrib-nmea''' - Node-RED node for parsing NMEA 0183 sentences.
 * [https://github.com/MomentFactory/node-red-contrib-mf-mavlink Mavlink] - '''node-red-contrib-mf-mavlink''' - A node-red node that wraps the node.js MAVlink library to control drones.
-* [https://github.com/ifrunistuttgart/node-mavlink Mavlink2] - '''node-mavlink''' - node-mavlink is a library for parsing and packing MAVLink 2 messages using TypeScript or, when transpiled, using JavaScript in NodeJS.
+* [https://github.com/ifrunistuttgart/node-mavlink Mavlink2] - '''node-mavlink''' - node-mavlink is a library for parsing and packing MAVLink2 messages.
 * [https://flows.nodered.org/node/node-red-contrib-mqtt-broker MQTT Mosquitto broker] - '''node-red-contrib-mqtt-broker''' - MQTT Broker server on Node-RED.
 * [https://flows.nodered.org/node/node-red-contrib-serial-modbus ModBus Serial] - '''node-red-contrib-serial-modbus''' - Node to read values from a Modbus slave via RS485.
 * [https://flows.nodered.org/node/node-red-contrib-modbus ModBus TCP] - '''node-red-contrib-modbus''' - The all in one Modbus TCP and Serial contribution package for Node-RED.
