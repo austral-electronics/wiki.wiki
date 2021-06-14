@@ -50,10 +50,6 @@ Automate your boat (Work on Quantum lite & Ultima only)
 * [https://github.com/austral-electronics/nodes_public Select-ins] - '''node-red-contrib-austral-collection''' - INS Selection, Failsafe, Filtering...
 * [https://github.com/austral-electronics/nodes_public Select-mast-rot] - '''node-red-contrib-austral-collection''' - Mast angle Selection, Failsafe, Filtering...
 * [https://github.com/austral-electronics/nodes_public Select-sow] - '''node-red-contrib-austral-collection''' - Speed Over Water Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public Status_led] - '''node-red-contrib-austral-collection''' - Manage the status led of the quantum calculator.
-<!--
-* [https://github.com/austral-electronics/nodes_public Watt_and_sea] - '''node-red-contrib-austral-collection''' - Watt & Sea Hydrogenerator interface.
--->
 * [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
 * [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
 
@@ -101,6 +97,9 @@ Energy & EV Charging protocols
 * [https://flows.nodered.org/node/node-red-contrib-ocpp Open Charge Point Protocol] - '''node-red-contrib-ocpp''' - A set of nodes to communicate via OCPP to a compatible charge box or central system.
 * [https://github.com/smappee/node-red-contrib-smappee Smappee Protocol] - ''' @smappee/node-red-contrib-smappee''' - A collection of Smappee nodes for Node-RED.
 * [https://flows.nodered.org/node/node-red-contrib-smartmeter Smartmeter Energy] - '''node-red-contrib-smartmeter''' - Node, that reads and parses values from smartmeter devices.
+<!--
+* [https://github.com/austral-electronics/nodes_public Watt_and_sea] - '''node-red-contrib-austral-collection''' - Watt & Sea Hydrogenerator interface.
+-->
 
 Functions & Languages
 * [https://flows.nodered.org/node/node-red-contrib-func-exec Func exec] - '''node-red-contrib-func-exec''' - The executable context node which allows you to execute your functions in javascript block.
@@ -233,6 +232,7 @@ System
 * [https://flows.nodered.org/node/node-red-contrib-linux-memory Memory Usage] - '''node-red-contrib-linux-memory''' - Collect linux system memory stats.
 * [https://flows.nodered.org/node/node-red-contrib-process-env Process-env] - '''node-red-contrib-process-env''' - Node-RED node for process.env
 * [https://flows.nodered.org/node/node-red-contrib-ip IP Address] - '''node-red-contrib-ip''' - This node provides the IP address (internal & public) of the machine hosting the Node-red.
+* [https://github.com/austral-electronics/nodes_public Status_led] - '''node-red-contrib-austral-collection''' - Manage the status led of the quantum calculator.
 * [https://www.npmjs.com/package/node-red-contrib-xterm XTERM a Linux terminal front-end]  - '''bartbutenaers/node-red-contrib-xterm''' - A Node-RED node terminal front-end, to execute backend CLI commands.
 
 Visual Interface
