@@ -65,11 +65,11 @@ Cloud
 * [https://flows.nodered.org/node/node-red-contrib-aws AWS collection] - '''node-red-contrib-aws''' - A collection of Node-RED nodes for AWS. Includes nodes for DynamoDB, EC2, IoT, Kinesis, Lambda, SNS, SQS and S3.
 * [https://flows.nodered.org/node/node-red-contrib-aws-iot-hub AWS IOT Hub] - '''node-red-contrib-aws-iot-hub''' - An aws-iot-hub node for Node-RED
 * [https://flows.nodered.org/node/node-red-node-aws AWS Amazon S3] - '''node-red-node-aws''' - A Node-RED node to watch, save and retreive files from an Amazon S3 bucket
-* [https://flows.nodered.org/node/node-red-contrib-azure-data-lake-storage Azure Data Lake Storage] npm install node-red-contrib-azure-data-lake-storage
-* [https://flows.nodered.org/node/node-red-contrib-azureiothubnode Azure IOT Hub] npm install node-red-contrib-azureiothubnode
-* [https://flows.nodered.org/node/node-red-contrib-elasticsearch7 Elastisearch] npm install node-red-contrib-elasticsearch7
-* [https://flows.nodered.org/node/node-red-contrib-elasticsearch-jupalcf All in one Elastisearch] npm install node-red-contrib-elasticsearch-jupalcf
-* [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] npm install node-red-contrib-google-cloud
+* [https://flows.nodered.org/node/node-red-contrib-azure-data-lake-storage Azure Data Lake Storage] - '''node-red-contrib-azure-data-lake-storage''' - A Node-RED node library to connect to your Azure Data Lake Storage Gen2
+* [https://flows.nodered.org/node/node-red-contrib-azureiothubnode Azure IOT Hub] - '''node-red-contrib-azureiothubnode''' - An Azure IoT Hub node for node-red.
+* [https://flows.nodered.org/node/node-red-contrib-elasticsearch7 Elastisearch] - '''node-red-contrib-elasticsearch7''' - A set of Node-RED nodes for Elasticsearch including search, get, exists, create, update and delete.
+* [https://flows.nodered.org/node/node-red-contrib-elasticsearch-jupalcf All in one Elastisearch] - '''node-red-contrib-elasticsearch-jupalcf''' - Elasticsearch Wrapper for NodeRed.
+* [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] - '''node-red-contrib-google-cloud''' - Node-RED nodes for Google Cloud Platform.
 
 Control
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
