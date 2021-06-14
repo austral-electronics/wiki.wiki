@@ -33,6 +33,7 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 * [https://flows.nodered.org/node/node-red-contrib-machine-learning-v2 Machine Learning V2] -'''node-red-contrib-machine-learning-v2''' - Machine learning package for node-red.
 * [https://flows.nodered.org/node/bigml-nodered Machine Learning BigML] '''bigml-nodered''' - BigML bindings for Nodered
 * [https://flows.nodered.org/node/node-red-contrib-giant Machine Learning Giant] '''node-red-contrib-giant''' - Simple Machine Learning Example
+* [https://flows.nodered.org/node/node-red-contrib-opencv OpenCV] - '''node-red-contrib-opencv'''  - Node-RED node for OpenCV. This node can detect face, eye, eyeglasses, full body and car from image.
 * [https://flows.nodered.org/node/node-red-contrib-tf-model Tensor Flow JS] - '''node-red-contrib-tf-model''' - A custom Node-RED node to retrieve/execute a Tensorflow model
 * [https://flows.nodered.org/node/node-red-contrib-tfjs-coco-ssd Tensor Flow JS Object Detection] - '''node-red-contrib-tfjs-coco-ssd''' - A Node-RED node that uses tensorflowjs for object detection.
 
