@@ -102,10 +102,7 @@ Energy
 * [https://github.com/smappee/node-red-contrib-smappee EV charging : Smappee Protocol]
 * [https://flows.nodered.org/node/node-red-contrib-smartmeter Smartmeter Energy] npm install node-red-contrib-smartmeter
 
-Forecast
-* [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
-* [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
-* [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] npm install node-red-contrib-windy-upload
+
 
 Functions
 * [https://flows.nodered.org/node/node-red-contrib-func-exec Func exec] npm install node-red-contrib-func-exec
@@ -235,7 +232,7 @@ Robotics
 Sailing competition
 * [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
 * [https://github.com/austral-electronics/nodes_public Remote-pilot] - '''node-red-contrib-austral-collection''' - An autopilot remote in a browser (phone, tablet, HTML5 App MFD...). - Upon request, for Quantum Ultima Only.
-* [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America Cup grade). - Upon request, for Quantum Ultima Only.
+
 
 System
 * [https://flows.nodered.org/node/node-red-contrib-advance-logger Advance Logger] npm install node-red-contrib-advance-logger
@@ -289,6 +286,12 @@ Visual Interface
 * [https://flows.nodered.org/node/node-red-node-ui-vega UI Vega visualization grammar] npm install node-red-node-ui-vega
 * [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] npm install node-red-node-ui-webcam
 * [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] npm install node-red-contrib-component-dashboard
+
+Wind & Forecast
+* [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
+* [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
+* [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] npm install node-red-contrib-windy-upload
+* [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America Cup grade). - Upon request, for Quantum Ultima Only.
 
 <!--
 
