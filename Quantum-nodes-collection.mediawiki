@@ -23,9 +23,9 @@ Update the AUSTRAL ELECTRONICS nodes collection :
  Download the last .tgz package from github
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-xxx.tgz
 
-'''SORTED BY FUNCTION NODE-RED NODES'''
+==SORTED BY FUNCTION NODE-RED NODES==
 
-Artificial intelligence
+===Artificial intelligence===
 * [https://flows.nodered.org/node/node-red-contrib-brain-js Brain JS] - '''node-red-contrib-brain-js''' - This node provides neural networks using brain.js
 * [https://flows.nodered.org/node/node-red-contrib-neuralnet Another Brain JS] - '''node-red-contrib-neuralnet''' - This node provides neural networks using brain.js
 * [https://flows.nodered.org/node/node-red-contrib-neuralnetwork Another Brain JS] - '''node-red-contrib-neuralnetwork''' - SmartNode node package.
@@ -37,14 +37,14 @@ Artificial intelligence
 * [https://flows.nodered.org/node/node-red-contrib-tf-model Tensor Flow JS] - '''node-red-contrib-tf-model''' - A custom Node-RED node to retrieve/execute a Tensorflow model
 * [https://flows.nodered.org/node/node-red-contrib-tfjs-coco-ssd Tensor Flow JS Object Detection] - '''node-red-contrib-tfjs-coco-ssd''' - A Node-RED node that uses tensorflowjs for object detection.
 
-Audio & voice assistants
+===Audio & voice assistants===
 * [https://flows.nodered.org/node/node-red-contrib-virtual-smart-home Amazon Alexa] - '''node-red-contrib-virtual-smart-home''' - A Node-RED node that represents a 'virtual device' which can be controlled via Alexa.
 * [https://flows.nodered.org/node/node-red-contrib-google-smarthome Google Assistant] - '''node-red-contrib-google-smarthome''' - Lets you control Node-Red via Google Assistant or the Google Home App.
 * [https://flows.nodered.org/node/node-red-contrib-audio Play Audio file] - '''node-red-contrib-audio''' - This node plays an audio file, either locally or streamed over http
 * [https://flows.nodered.org/node/node-red-contrib-play-audio Play Audio] - '''node-red-contrib-play-audio''' - A node-red node for playing audio in the browser.
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] - '''node-red-node-ui-microphone''' - A Node-RED ui node to record audio or to recognize spoken text on a dashboard.
 
-Cloud
+===Cloud===
 * [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] - '''node-red-contrib-stackhero-influxdb-v2''' - A Node-RED node to connect to an InfluxDB v2 database on the cloud.
 * [https://flows.nodered.org/node/node-red-contrib-aws AWS collection] - '''node-red-contrib-aws''' - A collection of Node-RED nodes for AWS. Includes nodes for DynamoDB, EC2, IoT, Kinesis, Lambda, SNS, SQS and S3.
 * [https://flows.nodered.org/node/node-red-contrib-aws-iot-hub AWS IOT Hub] - '''node-red-contrib-aws-iot-hub''' - An aws-iot-hub node for Node-RED
@@ -55,7 +55,7 @@ Cloud
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch-jupalcf All in one Elastisearch] - '''node-red-contrib-elasticsearch-jupalcf''' - Elasticsearch Wrapper for NodeRed.
 * [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] - '''node-red-contrib-google-cloud''' - Node-RED nodes for Google Cloud Platform.
 
-Control
+===Control===
 * [https://github.com/austral-electronics/nodes_public Autopilot] - '''node-red-contrib-austral-collection''' - An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone). - Upon request, for Quantum Ultima Only.
 * [https://github.com/austral-electronics/nodes_public Esprit in/out] - '''node-red-contrib-austral-collection''' - Interface to the marine grade, universal [http://austral-eng.com/en/motion-controller-esprit motion controller Esprit]
 * [https://github.com/austral-electronics/nodes_public FCS] - '''node-red-contrib-austral-collection''' - A 3D flight Control System for foilers. - Upon request, for Quantum Ultima Only.
@@ -63,7 +63,7 @@ Control
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] - '''node-red-contrib-pid''' - A Node-RED node that provides a simple PID controller.
 * [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] - '''node-red-contrib-pid-autotune''' - A node-red node example to perform an autotune PID.
 
-Data files
+===Data files===
 * [https://flows.nodered.org/node/node-red-contrib-csvtojson CSV to JSON] - '''node-red-contrib-csvtojson''' - Node-RED node to parse csv to json.
 * [https://flows.nodered.org/node/node-red-contrib-cheerio Cheerio Xml/html to JS] - '''node-red-contrib-cheerio''' - Node Red node to parse xml/html and map to javascript object.
 * [https://flows.nodered.org/node/node-red-node-dropbox Dropbox] - '''node-red-node-dropbox''' - Node-RED nodes to watch and download files from Dropbox.
@@ -75,7 +75,7 @@ Data files
 * [https://flows.nodered.org/node/node-red-contrib-spreadsheet-in Speadsheet In] - '''node-red-contrib-spreadsheet-in''' - This package provides Node-RED nodes to read data from spreadsheet (Excel, ODS, etc.) file.
 * [https://flows.nodered.org/node/node-red-node-tail Tail a file] - '''node-red-node-tail''' - A node to tail files for Node-RED.
 
-Database (Embedded)
+===Database (Embedded)===
 * [https://github.com/austral-electronics/nodes_public Decim_log] - '''node-red-contrib-austral-collection''' - Decimate and ticks metrics (used before sending to the cloud or a database)
 * [https://flows.nodered.org/node/node-red-contrib-influxdb Influxdb] - '''node-red-contrib-influxdb''' - Node-RED nodes to save and query data from an influxdb time series database.
 * [https://flows.nodered.org/node/node-red-contrib-influxdb-backup Influxdb backup] - '''node-red-contrib-influxdb-backup''' - A node for backing up influx database using influxd backup.
@@ -83,13 +83,13 @@ Database (Embedded)
 * [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript Warpscript Warp 10] - '''@senx/node-red-contrib-warpscript''' - Node-RED node for executing WarpScript™.
 * [https://www.npmjs.com/package/node-red-contrib-tdengine TDengine] - '''td2.0-connector''' - This is the Node.js library that lets you connect to TDengine 2.0 version.
 
-Earth modelisation
+===Earth modelisation===
 * [https://flows.nodered.org/node/node-red-node-darksky Darksky] - '''node-red-node-darksky''' - A Node-RED node that gets the weather forecast from the DarkSky API.
 * [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] - '''node-red-node-openweathermap''' - A Node-RED node that gets the weather report from openweathermap.
 * [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] - '''node-red-contrib-windy-upload''' - Node red node to upload weather data to windy.com.
 * [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
 
-Energy & EV Charging protocols
+===Energy & EV Charging protocols===
 * [https://github.com/victronenergy/node-red-contrib-victron Victron] - '''@victronenergy/node-red-contrib-victron''' - Custom Victron Energy nodes for Node-RED.
 * [https://flows.nodered.org/node/node-red-contrib-ocpp Open Charge Point Protocol] - '''node-red-contrib-ocpp''' - A set of nodes to communicate via OCPP to a compatible charge box or central system.
 * [https://github.com/smappee/node-red-contrib-smappee Smappee Protocol] - ''' @smappee/node-red-contrib-smappee''' - A collection of Smappee nodes for Node-RED.
@@ -98,13 +98,13 @@ Energy & EV Charging protocols
 * [https://github.com/austral-electronics/nodes_public Watt_and_sea] - '''node-red-contrib-austral-collection''' - Watt & Sea Hydrogenerator interface.
 -->
 
-Failsafe & sensors selections
+===Failsafe & sensors selections===
 * [https://github.com/austral-electronics/nodes_public Select-gnss] - '''node-red-contrib-austral-collection''' - GNSS Selection, Failsafe, Filtering...
 * [https://github.com/austral-electronics/nodes_public Select-ins] - '''node-red-contrib-austral-collection''' - INS Selection, Failsafe, Filtering...
 * [https://github.com/austral-electronics/nodes_public Select-mast-rot] - '''node-red-contrib-austral-collection''' - Mast angle Selection, Failsafe, Filtering...
 * [https://github.com/austral-electronics/nodes_public Select-sow] - '''node-red-contrib-austral-collection''' - Speed Over Water Selection, Failsafe, Filtering...
 
-Functions & Languages
+===Functions & Languages===
 * [https://flows.nodered.org/node/node-red-contrib-func-exec Func exec] - '''node-red-contrib-func-exec''' - The executable context node which allows you to execute your functions in javascript block.
 * [https://flows.nodered.org/node/node-red-contrib-unsafe-function Unsafe Faster JS function] - '''node-red-contrib-unsafe-function''' - The fast and furious version of function nodes. 
 * [https://flows.nodered.org/node/node-red-contrib-file-function-ext File Function Ext] - '''node-red-contrib-file-function-ext''' - Read function javascript from file. This way you can use your favorite editor/IDE to develop Node-RED functions.
@@ -113,20 +113,20 @@ Functions & Languages
 * [https://flows.nodered.org/node/node-red-contrib-java-function Java function] - '''node-red-contrib-java-function''' - Node-RED node to run Java code like function node
 * [https://github.com/phyunsj/node-red-native-addon WebAssembly function in C++, Qt, Rust...] - '''node-red-native-addon''' - Node-RED Native (WebAssembly) Addon.
 
-Hardware interfaces
+===Hardware interfaces===
 * [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] - '''node-red-contrib-generic-ble''' - Node-RED nodes for generic BLE devices.
 * [https://flows.nodered.org/node/node-red-node-serialport Serial Port] - '''node-red-node-serialport''' - Node-RED nodes to talk to serial ports.
 * [https://flows.nodered.org/node/node-red-contrib-socketcan Socketcan] - '''node-red-contrib-socketcan''' - node-red nodes for CANbus socketcan.
 * [https://flows.nodered.org/node/node-red-contrib-i2c I2C] - '''node-red-contrib-i2c''' - A Node-RED node to talk an I2C port.
 
-Home Automation Protocols
+===Home Automation Protocols===
 * [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] - '''node-red-contrib-enocean''' - An enocean node for node-red.
 * [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] - '''node-red-contrib-flic-buttons''' - A Node-RED node to inject events from flic buttons.
 * [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota] - '''node-red-contrib-tasmota''' - Node-RED integration for Tasmota flashed devices.
 * [https://flows.nodered.org/node/node-red-contrib-usb-hid-relay USB HID Relays] - '''node-red-contrib-usb-hid-relay''' - Allows for control of USB HID relays in node red.
 * [https://flows.nodered.org/node/node-red-contrib-netatmo Netatmo] - '''node-red-contrib-netatmo''' - Provides a few nodes to connect to Netatmo devices.
 
-Math & Signal processing
+===Math & Signal processing===
 * [https://flows.nodered.org/node/node-red-contrib-aggregator Aggregator] - '''node-red-contrib-aggregator''' - A Node-Red node that can be used to aggregate numeric values over a specific time span.
 * [https://flows.nodered.org/node/node-red-contrib-average Average] - '''node-red-contrib-average''' - A Node-RED node to calculate average.
 * [https://flows.nodered.org/node/node-red-contrib-calc Calc : Basic math] - '''node-red-contrib-calc''' - A Node-Red node to perform basic mathematical calculations.
@@ -139,7 +139,7 @@ Math & Signal processing
 * [https://github.com/node-red/node-red-nodes/tree/master/function/smooth Smooth : Min,Max,Mean,LP/HP Filter] - '''node-red-node-smooth''' - A Node-RED node that provides several simple smoothing algorithms for incoming data values.
 * [https://flows.nodered.org/node/node-red-contrib-unit-converter Unit Converter] - '''node-red-contrib-unit-converter''' - A Node Red node for unit conversions.
 
-Messages & Flows management
+===Messages & Flows management===
 * [https://flows.nodered.org/node/node-red-contrib-actionflows Action Flows] - '''node-red-contrib-actionflows''' - Create extendable, loopable, and reusable design patterns for flows.
 * [https://flows.nodered.org/node/node-red-node-daemon Deamon Exec] - '''node-red-node-daemon''' - A Node-RED node that runs and monitors a long running system command.
 * [https://flows.nodered.org/node/node-red-contrib-configurable-interval Configurable interval] - '''node-red-contrib-configurable-interval''' - A simple node-red node that sends a message at regular intervals.
@@ -163,14 +163,12 @@ Messages & Flows management
 * [https://flows.nodered.org/node/node-red-contrib-wait-paths Wait paths] - '''node-red-contrib-wait-paths''' - Wait several branches to continue flow. Wait for incoming messages from diferent paths to generate only an output message. 
 * [https://flows.nodered.org/node/node-red-contrib-timeout Timeout] - '''node-red-contrib-timeout''' - A simple timeout node which can also be used as a toggle for testing.
 
-
-
-Package management & versioning
+===Package management & versioning===
 * [https://flows.nodered.org/node/node-red-contrib-admin Admin nodes tab] - '''node-red-contrib-admin''' - An admin tab for Node-RED
 * [https://flows.nodered.org/node/node-red-contrib-npm Expose npm] - '''node-red-contrib-npm''' - Node-RED node to dynamically expose NPM modules as nodes.
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] - '''node-red-contrib-git-nodes''' - Manage the flow in git repository.
 
-Programmable logic controller Interfaces
+====Programmable logic controller Interfaces===
 * [https://flows.nodered.org/node/plcindustry Siemens S7] - '''plcindustry''' - A Node-RED node to interact with Siemens S7 PLCs.
 * [https://flows.nodered.org/node/industrialcomm SIEMENS SIMATIC S7-300/1200/1500] - '''industrialcomm''' - A Node-RED node to communicate with Siemens S7 PLCs.
 * [https://flows.nodered.org/node/node-red-contrib-s7comm Siemens S7] - '''node-red-contrib-s7comm''' - A Node-RED node to communicate with Siemens S7 PLCs.
@@ -187,7 +185,7 @@ Programmable logic controller Interfaces
 * [https://flows.nodered.org/node/node-red-contrib-mcprotocol MITSUBISHI using MC Protocol] - '''node-red-contrib-mcprotocol''' - Mode-red nodes to Read from & Write to MITSUBISHI PLC over Ethernet using MC Protocol.
 * [https://flows.nodered.org/node/node-red-contrib-ctr700-io SYS TEC sysWORXX CTR-700 series] - '''node-red-contrib-ctr700-io''' - Node-RED nodes for SYS TEC sysWORXX CTR-700 series.
 
-Protocols
+===Protocols===
 * [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] - '''node-red-contrib-ais''' - A node to decode AIS (AIMVD) messages into a readable and understandable JSON format.
 * [https://flows.nodered.org/node/node-red-contrib-binary Binary] - '''node-red-contrib-binary''' - A Node-RED node to parse and serialize binary data.
 * [https://flows.nodered.org/node/node-red-contrib-buffer-parser Buffer parser] - '''node-red-contrib-buffer-parser''' - Node-red nodes to convert values to and from buffer/array. Supports Big/Little Endian, BCD, byte swapping and much more.
@@ -214,11 +212,11 @@ Protocols
 * [https://flows.nodered.org/node/node-red-contrib-socketio SocketIO] - '''node-red-contrib-socketio''' - Implementation for Node-RED of a SocketIO Server (Unity...).
 * [https://flows.nodered.org/node/node-red-contrib-zeromq ZMQ] - '''node-red-contrib-zeromq''' - Node-RED nodes that provides ZeroMQ in, out and 2-way capability.
 
-Remote acces
+===Remote acces===
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] - '''node-red-contrib-remote''' - Remote services for Node-RED including remote access, push notifications and questions through push notifications.
 * [https://www.remote-red.com/en/home-en/ Remode red Android/iOS app] - Via a tunnel between your local Node-RED installation in your private network and your smartphone you can easily control your UI Dashboard.
 
-Robotics
+===Robotics===
 * [https://flows.nodered.org/node/node-red-contrib-ros ROS Bridge] - '''node-red-contrib-ros''' - Node-RED nodes for connecting to ROS bridge.
 * [https://flows.nodered.org/node/node-red-contrib-ros-wnm ROS WNM] - '''node-red-contrib-ros-wnm''' - Node-RED nodes for connecting to ROS bridge.
 * [https://flows.nodered.org/node/snappy-ros Snappy ROS] - '''snappy-ros''' - A collection of Node-red nodes for connecting with ROS.
@@ -226,11 +224,11 @@ Robotics
 * [https://github.com/tygoto/node-red-contrib-ros2 ROS2 Client binding rclnodejs] - '''node-red-contrib-ros2''' - ROS2 bridge
 * [https://github.com/RobotWebTools/rclnodejs node-js ROS2 Client Lib] - ROS2 Client Library for JavaScript
 
-Sailing Competition
+===Sailing Competition===
 * [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
 * [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America's Cup grade). - Upon request, for Quantum Ultima Only.
 
-System
+===System===
 * [https://flows.nodered.org/node/node-red-contrib-advance-logger Advance Logger] - '''node-red-contrib-advance-logger''' - Advance logger for Node-Red.
 * [https://flows.nodered.org/node/node-red-contrib-cpu CPU usage] - '''node-red-contrib-cpu''' - A Node Red node to monitor CPU usage
 * [https://flows.nodered.org/node/node-red-contrib-exit Exit] - '''node-red-contrib-exit''' - Terminate Node-RED by setting exit code.
@@ -244,8 +242,7 @@ System
 * [https://github.com/austral-electronics/nodes_public Status_led] - '''node-red-contrib-austral-collection''' - Manage the status led of the quantum calculator.
 * [https://www.npmjs.com/package/node-red-contrib-xterm XTerm]  - '''bartbutenaers/node-red-contrib-xterm''' - A Node-RED node terminal front-end, to execute backend CLI commands.
 
-Visual User Interface (HTML5)
-
+===Visual User Interface (HTML5)===
 * [https://github.com/dceejay/node-red-arjs Augmented reality] - '''node-red-contrib-arnr''' -  A Node-RED node to add data to an augmented reality web page. Uses the AR.js library.
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] - '''node-red-contrib-dashboard-bar-chart-data''' - Transforms sensor measurements or meter readings to be displayed in dashboard-chart as bar-chart.
 * [https://flows.nodered.org/node/node-red-contrib-browser-utils Browser Utils] - '''node-red-contrib-browser-utils''' - A collection of Node-RED nodes for browser interaction.
@@ -285,7 +282,5 @@ Visual User Interface (HTML5)
 * [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] - '''node-red-node-ui-webcam''' - A Node-RED ui node to capture images from a webcam.
 * [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] - '''node-red-contrib-component-dashboard''' - It allows you to create dashboard widgets as web-components that are accompanied by there own Node-RED node.
 * [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] - '''node-red-contrib-web-worldmap''' - A Node-RED node to provide a web page of a world map for plotting things on.
-
-
 <!--
 
