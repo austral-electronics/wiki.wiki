@@ -44,14 +44,6 @@ Audio & voice assistants
 * [https://flows.nodered.org/node/node-red-contrib-play-audio Play Audio] - '''node-red-contrib-play-audio''' - A node-red node for playing audio in the browser.
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] - '''node-red-node-ui-microphone''' - A Node-RED ui node to record audio or to recognize spoken text on a dashboard.
 
-Automate your boat (Work on Quantum lite & Ultima only)
-
-* [https://github.com/austral-electronics/nodes_public Select-gnss] - '''node-red-contrib-austral-collection''' - GNSS Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public Select-ins] - '''node-red-contrib-austral-collection''' - INS Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public Select-mast-rot] - '''node-red-contrib-austral-collection''' - Mast angle Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public Select-sow] - '''node-red-contrib-austral-collection''' - Speed Over Water Selection, Failsafe, Filtering...
-* [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
-* [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
 
 Cloud
 * [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] - '''node-red-contrib-stackhero-influxdb-v2''' - A Node-RED node to connect to an InfluxDB v2 database on the cloud.
@@ -100,6 +92,14 @@ Energy & EV Charging protocols
 <!--
 * [https://github.com/austral-electronics/nodes_public Watt_and_sea] - '''node-red-contrib-austral-collection''' - Watt & Sea Hydrogenerator interface.
 -->
+
+Failsafe & sensor selection
+* [https://github.com/austral-electronics/nodes_public Select-gnss] - '''node-red-contrib-austral-collection''' - GNSS Selection, Failsafe, Filtering...
+* [https://github.com/austral-electronics/nodes_public Select-ins] - '''node-red-contrib-austral-collection''' - INS Selection, Failsafe, Filtering...
+* [https://github.com/austral-electronics/nodes_public Select-mast-rot] - '''node-red-contrib-austral-collection''' - Mast angle Selection, Failsafe, Filtering...
+* [https://github.com/austral-electronics/nodes_public Select-sow] - '''node-red-contrib-austral-collection''' - Speed Over Water Selection, Failsafe, Filtering...
+* [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
+* [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
 
 Functions & Languages
 * [https://flows.nodered.org/node/node-red-contrib-func-exec Func exec] - '''node-red-contrib-func-exec''' - The executable context node which allows you to execute your functions in javascript block.
