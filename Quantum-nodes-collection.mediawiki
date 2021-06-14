@@ -44,7 +44,6 @@ Audio & voice assistants
 * [https://flows.nodered.org/node/node-red-contrib-play-audio Play Audio] - '''node-red-contrib-play-audio''' - A node-red node for playing audio in the browser.
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] - '''node-red-node-ui-microphone''' - A Node-RED ui node to record audio or to recognize spoken text on a dashboard.
 
-
 Cloud
 * [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] - '''node-red-contrib-stackhero-influxdb-v2''' - A Node-RED node to connect to an InfluxDB v2 database on the cloud.
 * [https://flows.nodered.org/node/node-red-contrib-aws AWS collection] - '''node-red-contrib-aws''' - A collection of Node-RED nodes for AWS. Includes nodes for DynamoDB, EC2, IoT, Kinesis, Lambda, SNS, SQS and S3.
@@ -85,9 +84,9 @@ Database (Embedded)
 * [https://www.npmjs.com/package/node-red-contrib-tdengine TDengine] - '''td2.0-connector''' - This is the Node.js library that lets you connect to TDengine 2.0 version.
 
 Earth modelisation
-* [https://flows.nodered.org/node/node-red-node-darksky Darksky] npm install node-red-node-darksky
-* [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] npm install node-red-node-openweathermap
-* [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] npm install node-red-contrib-windy-upload
+* [https://flows.nodered.org/node/node-red-node-darksky Darksky] - '''node-red-node-darksky''' - A Node-RED node that gets the weather forecast from the DarkSky API.
+* [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] - '''node-red-node-openweathermap''' - A Node-RED node that gets the weather report from openweathermap.
+* [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] - '''node-red-contrib-windy-upload''' - Node red node to upload weather data to windy.com.
 * [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
 
 Energy & EV Charging protocols
