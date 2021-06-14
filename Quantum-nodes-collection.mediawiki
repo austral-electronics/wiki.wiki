@@ -55,6 +55,7 @@ Automate your boat (Work on Quantum lite & Ultima only)
 * [https://github.com/austral-electronics/nodes_public Watt_and_sea] - '''node-red-contrib-austral-collection''' - Watt & Sea Hydrogenerator interface.
 -->
 * [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
+* [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
 
 Cloud
 * [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] - '''node-red-contrib-stackhero-influxdb-v2''' - A Node-RED node to connect to an InfluxDB v2 database on the cloud.
@@ -206,40 +207,36 @@ Protocols
 * [https://flows.nodered.org/node/node-red-contrib-protobuf Protobuf] - '''node-red-contrib-protobuf''' - Protocol buffer encode/decode nodes.
 * [https://flows.nodered.org/node/@signalk/node-red-embedded SignalK] - '''@signalk/node-red-embedded''' - Node red nodes for use with the signalk-node-red plugin.
 * [https://flows.nodered.org/node/node-red-node-twilio Send SMS using Twilio] - '''node-red-node-twilio''' - A Node-RED node to send SMS messages via the Twilio service.
-* [https://flows.nodered.org/node/node-red-contrib-socketio SocketIO (Unity interface)] - '''node-red-contrib-socketio''' - Implementation for Node-RED of a SocketIO Sever.
+* [https://flows.nodered.org/node/node-red-contrib-socketio SocketIO] - '''node-red-contrib-socketio''' - Implementation for Node-RED of a SocketIO Server (Unity...).
 * [https://flows.nodered.org/node/node-red-contrib-zeromq ZMQ] - '''node-red-contrib-zeromq''' - Node-RED nodes that provides ZeroMQ in, out and 2-way capability.
 
 Remote acces
-* [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] npm install node-red-contrib-remote
-* [https://www.remote-red.com/en/home-en/ Remode red Android/iOS app]
+* [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] - '''node-red-contrib-remote''' - Remote services for Node-RED including remote access, push notifications and questions through push notifications.
+* [https://www.remote-red.com/en/home-en/ Remode red Android/iOS app] - Via a tunnel between your local Node-RED installation in your private network and your smartphone you can easily control your UI Dashboard.
 
 Robotics
-* [https://flows.nodered.org/node/node-red-contrib-ros ROS Bridge] npm install node-red-contrib-ros
-* [https://flows.nodered.org/node/node-red-contrib-ros-wnm ROS WNM] npm install node-red-contrib-ros-wnm
-* [https://flows.nodered.org/node/snappy-ros Snappy ROS] npm install snappy-ros
-* [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex for ROS2] npm install node-red-contrib-vortex
-* [https://github.com/tygoto/node-red-contrib-ros2 ROS2 Client binding rclnodejs]
-* [https://github.com/RobotWebTools/rclnodejs node-js ROS2 Client Lib]
-
-Sailing competition
-* [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
-* [https://github.com/austral-electronics/nodes_public Remote-pilot] - '''node-red-contrib-austral-collection''' - An autopilot remote in a browser (phone, tablet, HTML5 App MFD...). - Upon request, for Quantum Ultima Only.
-
+* [https://flows.nodered.org/node/node-red-contrib-ros ROS Bridge] - '''node-red-contrib-ros''' - Node-RED nodes for connecting to ROS bridge.
+* [https://flows.nodered.org/node/node-red-contrib-ros-wnm ROS WNM] - '''node-red-contrib-ros-wnm''' - Node-RED nodes for connecting to ROS bridge.
+* [https://flows.nodered.org/node/snappy-ros Snappy ROS] - '''snappy-ros''' - A collection of Node-red nodes for connecting with ROS.
+* [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex for ROS2] - '''node-red-contrib-vortex''' - Node-RED for using data from PrismTechs' Vortex Global Data Space.
+* [https://github.com/tygoto/node-red-contrib-ros2 ROS2 Client binding rclnodejs] - '''node-red-contrib-ros2''' - ROS2 bridge
+* [https://github.com/RobotWebTools/rclnodejs node-js ROS2 Client Lib] - ROS2 Client Library for JavaScript
 
 System
-* [https://flows.nodered.org/node/node-red-contrib-advance-logger Advance Logger] npm install node-red-contrib-advance-logger
-* [https://flows.nodered.org/node/node-red-contrib-cpu CPU usage] npm install node-red-contrib-cpu
-* [https://flows.nodered.org/node/node-red-contrib-exit Exit] npm install node-red-contrib-exit
-* [https://flows.nodered.org/node/node-red-contrib-epi-bluetooth EPI Bluetooth] npm install node-red-contrib-epi-bluetooth
-* [https://flows.nodered.org/node/node-red-contrib-filebrowser File Browser] npm install node-red-contrib-filebrowser
-* [https://flows.nodered.org/node/node-red-contrib-isonline Is Online] npm install node-red-contrib-isonline
-* [https://flows.nodered.org/node/node-red-contrib-os OS] npm install node-red-contrib-os
-* [https://flows.nodered.org/node/node-red-contrib-linux-memory Memory Usage] npm install node-red-contrib-linux-memory
-* [https://flows.nodered.org/node/node-red-contrib-process-env Process-env] npm install node-red-contrib-process-env
-* [https://flows.nodered.org/node/node-red-contrib-ip IP Address] npm install node-red-contrib-ip
-* [https://www.npmjs.com/package/node-red-contrib-xterm XTERM a Linux terminal front-end] npm install bartbutenaers/node-red-contrib-xterm
+* [https://flows.nodered.org/node/node-red-contrib-advance-logger Advance Logger] - '''node-red-contrib-advance-logger''' - Advance logger for Node-Red.
+* [https://flows.nodered.org/node/node-red-contrib-cpu CPU usage] - '''node-red-contrib-cpu''' - A Node Red node to monitor CPU usage
+* [https://flows.nodered.org/node/node-red-contrib-exit Exit] - '''node-red-contrib-exit''' - Terminate Node-RED by setting exit code.
+* [https://flows.nodered.org/node/node-red-contrib-epi-bluetooth EPI Bluetooth] - '''node-red-contrib-epi-bluetooth''' - A Node-RED node to set up a Bluetooth LE peripheral.
+* [https://flows.nodered.org/node/node-red-contrib-filebrowser File Browser] - '''node-red-contrib-filebrowser''' - node-red module to access network shares.
+* [https://flows.nodered.org/node/node-red-contrib-isonline Is Online] - '''node-red-contrib-isonline''' - Node-Red node that checks if the Internet connection or URL is online.
+* [https://flows.nodered.org/node/node-red-contrib-os OS] - '''node-red-contrib-os''' - Node-Red nodes for obtaining cpu system information.
+* [https://flows.nodered.org/node/node-red-contrib-linux-memory Memory Usage] - '''node-red-contrib-linux-memory''' - Collect linux system memory stats.
+* [https://flows.nodered.org/node/node-red-contrib-process-env Process-env] - '''node-red-contrib-process-env''' - Node-RED node for process.env
+* [https://flows.nodered.org/node/node-red-contrib-ip IP Address] - '''node-red-contrib-ip''' - This node provides the IP address (internal & public) of the machine hosting the Node-red.
+* [https://www.npmjs.com/package/node-red-contrib-xterm XTERM a Linux terminal front-end]  - '''bartbutenaers/node-red-contrib-xterm''' - A Node-RED node terminal front-end, to execute backend CLI commands.
 
 Visual Interface
+* [https://github.com/austral-electronics/nodes_public Remote-pilot] - '''node-red-contrib-austral-collection''' - An autopilot remote in a browser (phone, tablet, HTML5 App MFD...). - Upon request, for Quantum Ultima Only.
 * [https://github.com/dceejay/node-red-arjs ar.js augmented reality]
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] npm install node-red-contrib-dashboard-bar-chart-data
 * [https://flows.nodered.org/node/node-red-contrib-browser-utils Browser Utils] npm install node-red-contrib-browser-utils
