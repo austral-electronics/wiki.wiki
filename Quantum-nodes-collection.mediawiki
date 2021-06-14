@@ -244,7 +244,7 @@ System
 * [https://github.com/austral-electronics/nodes_public Status_led] - '''node-red-contrib-austral-collection''' - Manage the status led of the quantum calculator.
 * [https://www.npmjs.com/package/node-red-contrib-xterm XTerm]  - '''bartbutenaers/node-red-contrib-xterm''' - A Node-RED node terminal front-end, to execute backend CLI commands.
 
-Visual Interface
+Visual User Interface (HTML5)
 * [https://github.com/austral-electronics/nodes_public Remote-pilot] - '''node-red-contrib-austral-collection''' - An autopilot remote in a browser (phone, tablet, HTML5 App MFD...). - Upon request, for Quantum Ultima Only.
 * [https://github.com/dceejay/node-red-arjs ar.js augmented reality] - '''node-red-contrib-arnr''' -  A Node-RED node to add data to an augmented reality web page. Uses the AR.js library.
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] - '''node-red-contrib-dashboard-bar-chart-data''' - Transforms sensor measurements or meter readings to be displayed in dashboard-chart as bar-chart.
