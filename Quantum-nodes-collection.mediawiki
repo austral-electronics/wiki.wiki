@@ -185,28 +185,28 @@ Programmable logic controller Interfaces
 * [https://flows.nodered.org/node/node-red-contrib-ctr700-io SYS TEC sysWORXX CTR-700 series] - '''node-red-contrib-ctr700-io''' - Node-RED nodes for SYS TEC sysWORXX CTR-700 series.
 
 Protocols
-* [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] npm install node-red-contrib-ais
-* [https://flows.nodered.org/node/node-red-contrib-binary Binary] npm install node-red-contrib-binary
-* [https://flows.nodered.org/node/node-red-contrib-buffer-parser Buffer parser] npm install node-red-contrib-buffer-parser
-* [https://flows.nodered.org/node/node-red-node-email Email] npm install node-red-node-email
-* [https://flows.nodered.org/node/node-red-contrib-sendgrid Email using Sendgrid] npm install node-red-contrib-sendgrid
-* [https://flows.nodered.org/node/node-red-contrib-ftp FTP] npm install node-red-contrib-ftp
-* [https://flows.nodered.org/node/node-red-contrib-advanced-ftp Advanced FTP] npm install node-red-contrib-advanced-ftp
-* [https://flows.nodered.org/node/node-red-contrib-ftp-sftp FTP SFTP] npm install node-red-contrib-ftp-sftp
-* [https://flows.nodered.org/node/node-red-contrib-better-sftp SFTP] npm install node-red-contrib-better-sftp
-* [https://flows.nodered.org/node/node-red-contrib-gpsd GPSD] npm install node-red-contrib-gpsd
-* [https://flows.nodered.org/node/node-red-contrib-nmea NMEA0183] npm install node-red-contrib-nmea
+* [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] - '''node-red-contrib-ais''' - 
+* [https://flows.nodered.org/node/node-red-contrib-binary Binary] - '''node-red-contrib-binary''' - 
+* [https://flows.nodered.org/node/node-red-contrib-buffer-parser Buffer parser] - '''node-red-contrib-buffer-parser''' - 
+* [https://flows.nodered.org/node/node-red-node-email Email] - '''node-red-node-email''' - 
+* [https://flows.nodered.org/node/node-red-contrib-sendgrid Email using Sendgrid] - '''node-red-contrib-sendgrid''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ftp FTP] - '''node-red-contrib-ftp''' - 
+* [https://flows.nodered.org/node/node-red-contrib-advanced-ftp Advanced FTP] - '''node-red-contrib-advanced-ftp''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ftp-sftp FTP SFTP] - '''node-red-contrib-ftp-sftp''' - 
+* [https://flows.nodered.org/node/node-red-contrib-better-sftp SFTP] - '''node-red-contrib-better-sftp''' - 
+* [https://flows.nodered.org/node/node-red-contrib-gpsd GPSD] - '''node-red-contrib-gpsd''' - 
+* [https://flows.nodered.org/node/node-red-contrib-nmea NMEA0183] - '''node-red-contrib-nmea''' - 
 * [https://github.com/MomentFactory/node-red-contrib-mf-mavlink Mavlink] github mavlink
 * [https://github.com/ifrunistuttgart/node-mavlink Mavlink2] node-mavlink
 * [https://flows.nodered.org/node/node-red-contrib-mqtt-broker MQTT Mosquitto broker]
-* [https://flows.nodered.org/node/node-red-contrib-serial-modbus ModBus Serial] npm install node-red-contrib-serial-modbus
-* [https://flows.nodered.org/node/node-red-contrib-modbus ModBus TCP] npm install node-red-contrib-modbus 
-* [https://flows.nodered.org/node/node-red-node-ping Ping] npm install node-red-node-ping
-* [https://flows.nodered.org/node/node-red-contrib-protobuf Protobuf] npm install node-red-contrib-protobuf --production
-* [https://flows.nodered.org/node/@signalk/node-red-embedded SignalK] npm install @signalk/node-red-embedded
-* [https://flows.nodered.org/node/node-red-node-twilio Send SMS using Twilio] npm install node-red-node-twilio
-* [https://flows.nodered.org/node/node-red-contrib-socketio SocketIO (Unity interface)] npm install node-red-contrib-socketio
-* [https://flows.nodered.org/node/node-red-contrib-zeromq ZMQ] npm install node-red-contrib-zeromq
+* [https://flows.nodered.org/node/node-red-contrib-serial-modbus ModBus Serial] - '''node-red-contrib-serial-modbus''' - 
+* [https://flows.nodered.org/node/node-red-contrib-modbus ModBus TCP] - '''node-red-contrib-modbus''' - 
+* [https://flows.nodered.org/node/node-red-node-ping Ping] - '''node-red-node-ping''' - 
+* [https://flows.nodered.org/node/node-red-contrib-protobuf Protobuf] - '''node-red-contrib-protobuf''' - 
+* [https://flows.nodered.org/node/@signalk/node-red-embedded SignalK] - '''@signalk/node-red-embedded''' - 
+* [https://flows.nodered.org/node/node-red-node-twilio Send SMS using Twilio] - '''node-red-node-twilio''' - 
+* [https://flows.nodered.org/node/node-red-contrib-socketio SocketIO (Unity interface)] - '''node-red-contrib-socketio''' - 
+* [https://flows.nodered.org/node/node-red-contrib-zeromq ZMQ] - '''node-red-contrib-zeromq''' - 
 
 Remote acces
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] npm install node-red-contrib-remote
