@@ -2,6 +2,7 @@ Quantum is an open, fast, agile and intuitive Node-Red based integration solutio
 * [http://austral-eng.com/en/quantum-the-reinvented-computer Description]
 * [[Quantum hardware specifications and Installation]]
 * [[Quantum configuration and wiring test]]
+* [[Quantum nodes collection]]
 * [[Node-Red]]
 * [[Signal K]]
 * [[InfluxDB]]
