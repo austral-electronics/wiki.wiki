@@ -2,7 +2,7 @@
 
 '''SEARCH AND INSTALL A NODE'''
 
-You did not find a protocol or function in the sorted list below, search in more than '''3300 nodes''' :
+If you did not find a protocol or function in the sorted list below, search over '''3300 nodes''' :
 * [https://flows.nodered.org/ Official node-RED Library]
 
 Still haven't found, search over '''1.3 million packages''', you can install it and call it easely from a function node :
