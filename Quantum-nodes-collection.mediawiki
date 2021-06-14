@@ -28,7 +28,6 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 ===Artificial intelligence===
 * [https://flows.nodered.org/node/node-red-contrib-brain-js Brain JS] - '''node-red-contrib-brain-js''' - This node provides neural networks using brain.js
 * [https://flows.nodered.org/node/node-red-contrib-neuralnet Another Brain JS] - '''node-red-contrib-neuralnet''' - This node provides neural networks using brain.js
-* [https://flows.nodered.org/node/node-red-contrib-neuralnetwork Another Brain JS] - '''node-red-contrib-neuralnetwork''' - SmartNode node package.
 * [https://flows.nodered.org/node/node-red-contrib-face-recognition Face recognition] - '''node-red-contrib-face-recognition''' - A wrapper node for the epic face-api.js library
 * [https://flows.nodered.org/node/node-red-contrib-machine-learning Machine Learning] - '''node-red-contrib-machine-learning''' - Machine learning package for node-red.
 * [https://flows.nodered.org/node/node-red-contrib-machine-learning-v2 Machine Learning V2] -'''node-red-contrib-machine-learning-v2''' - Machine learning package for node-red.
