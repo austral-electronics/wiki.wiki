@@ -261,7 +261,6 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 * [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] - '''node-red-node-ui-etable''' - A Node-RED UI Node to create an editable table based on the Tabulator libraries.
 * [https://flows.nodered.org/node/node-red-node-ui-iframe UI Iframe]  - '''node-red-node-ui-iframe''' - A Node-RED widget node for embedding a Web page.
 * [https://flows.nodered.org/node/node-red-contrib-ui-heatmap UI Heatmap] - '''node-red-contrib-ui-heatmap''' - A Node Red node to show a heat map (based on the heatmap.js library).
-* [https://flows.nodered.org/node/node-red-contrib-ui_j ui j] - '''node-red-contrib-ui_j''' - UI nodes for node-red (Butto, switch, slider, text, gauge, chart...).
 * [https://flows.nodered.org/node/node-red-contrib-ui-joystick UI Joystick] - '''node-red-contrib-ui-joystick''' - A Node-RED widget node to show a (virtual) joystick in the Node-RED dashboard.
 * [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] - '''node-red-contrib-ui-led''' - A simple LED status indicator for the Node-RED Dashboard.
 * [https://flows.nodered.org/node/node-red-contrib-ui-multistate-switch UI multistate switch] - '''node-red-contrib-ui-multistate-switch''' - A Node Red node to show a switch with multiple states in the Node-RED dashboard. 
