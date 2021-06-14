@@ -247,43 +247,43 @@ System
 Visual Interface
 * [https://github.com/austral-electronics/nodes_public Remote-pilot] - '''node-red-contrib-austral-collection''' - An autopilot remote in a browser (phone, tablet, HTML5 App MFD...). - Upon request, for Quantum Ultima Only.
 * [https://github.com/dceejay/node-red-arjs ar.js augmented reality] - '''node-red-contrib-arnr''' -  A Node-RED node to add data to an augmented reality web page. Uses the AR.js library.
-* [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] - '''node-red-contrib-dashboard-bar-chart-data''' - 
-* [https://flows.nodered.org/node/node-red-contrib-browser-utils Browser Utils] - '''node-red-contrib-browser-utils''' - 
-* [https://flows.nodered.org/node/node-red-contrib-chartjs Chartjs] - '''node-red-contrib-chartjs''' - 
-* [https://flows.nodered.org/node/node-red-dashboard Dashboard] - '''node-red-dashboard''' - 
-* [https://flows.nodered.org/node/node-red-contrib-mdashboard Dashboard Multiple Users] - '''node-red-contrib-mdashboard''' - 
-* [https://flows.nodered.org/node/node-red-contrib-dashboard-sum-bars Dashboard Sum bars] - '''''' - 
-* [https://github.com/bartbutenaers/node-red-contrib-drawsvg#DrawSvg-drawing-editor Host a local DrawSvg service] - '''''' - 
-* [https://flows.nodered.org/node/node-red-contrib-freeboard Freeboard Dashboard] - '''node-red-contrib-freeboard''' - 
-* [https://flows.nodered.org/node/node-red-contrib-graphs Graphs] - '''node-red-contrib-dashboard-sum-bars''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui_j ui j] - '''node-red-contrib-ui_j''' - 
-* [https://flows.nodered.org/node/node-red-contrib-pushover Pushover] - '''node-red-contrib-pushover''' - 
-* [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] - '''node-red-contrib-web-worldmap''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-artless-gauge UI artless gauge] - '''node-red-contrib-ui-artless-gauge''' - 
-* [https://flows.nodered.org/node/node-red-contrib-dashboard-average-bars UI Average bars] - '''node-red-contrib-dashboard-average-bars''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-clock UI Clock] - '''node-red-contrib-ui-clock''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] - '''node-red-contrib-ui-contextmenu''' - 
-* [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] - '''node-red-node-ui-etable''' - 
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-bar-chart-data Bar Chart Data] - '''node-red-contrib-dashboard-bar-chart-data''' - Transforms sensor measurements or meter readings to be displayed in dashboard-chart as bar-chart.
+* [https://flows.nodered.org/node/node-red-contrib-browser-utils Browser Utils] - '''node-red-contrib-browser-utils''' - A collection of Node-RED nodes for browser interaction.
+* [https://flows.nodered.org/node/node-red-contrib-chartjs Chartjs] - '''node-red-contrib-chartjs''' - A Node-RED node to provide charts for plotting things on. Implemented by Chart.js
+* [https://flows.nodered.org/node/node-red-dashboard Dashboard] - '''node-red-dashboard''' - A set of dashboard nodes for Node-RED.
+* [https://flows.nodered.org/node/node-red-contrib-mdashboard Dashboard Multiple Users] - '''node-red-contrib-mdashboard''' - A fork of node-red-dashboard project that lets multiple users input data without updating other screens.
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-sum-bars Dashboard Sum bars] - '''node-red-contrib-dashboard-sum-bars''' - Calculate and display the sum of msg.payload in a bar chart.
+* [https://github.com/bartbutenaers/node-red-contrib-drawsvg#DrawSvg-drawing-editor Host a local DrawSvg service] - '''node-red-contrib-drawsvg''' - A Node-RED node to host a local DrawSvg service (SVG integration usign DrawSvg editor).
+* [https://flows.nodered.org/node/node-red-contrib-freeboard Freeboard Dashboard] - '''node-red-contrib-freeboard''' - Freeboard Dashboard Node for Node-RED.
+* [https://flows.nodered.org/node/node-red-contrib-graphs Graphs] - '''node-red-contrib-graphs''' - A Node-RED graphing package. Contains a datasource node which handles historical data and live data streams, and a hackable visualization application designed to connect to the datasource nodes.
+* [https://flows.nodered.org/node/node-red-contrib-ui_j ui j] - '''node-red-contrib-ui_j''' - UI nodes for node-red (Butto, switch, slider, text, gauge, chart...).
+* [https://flows.nodered.org/node/node-red-contrib-pushover Pushover] - '''node-red-contrib-pushover''' - A Pushover API wrapper for Node-RED (real-time notifications on your phone and Desktop).
+* [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] - '''node-red-contrib-web-worldmap''' - A Node-RED node to provide a web page of a world map for plotting things on.
+* [https://flows.nodered.org/node/node-red-contrib-ui-artless-gauge UI artless gauge] - '''node-red-contrib-ui-artless-gauge''' - A Node-RED dashboard ui node. Gauge with minimal design.
+* [https://flows.nodered.org/node/node-red-contrib-dashboard-average-bars UI Average bars] - '''node-red-contrib-dashboard-average-bars''' - Calculate and display the average values of msg.payload in a bar chart.
+* [https://flows.nodered.org/node/node-red-contrib-ui-clock UI Clock] - '''node-red-contrib-ui-clock''' - An analog clock for the Node-RED Dashboard.
+* [https://flows.nodered.org/node/node-red-contrib-ui-contextmenu UI Context Menu] - '''node-red-contrib-ui-contextmenu''' - A Node-RED widget to show a popup contextmenu in a Node-RED dashboard.
+* [https://flows.nodered.org/node/node-red-node-ui-etable UI eTable] - '''node-red-node-ui-etable''' - A Node-RED UI Node to create an editable table based on the Tabulator libraries.
 * [https://flows.nodered.org/node/node-red-node-ui-iframe UI Iframe]  - '''node-red-node-ui-iframe''' - A Node-RED widget node for embedding a Web page.
-* [https://flows.nodered.org/node/node-red-contrib-ui-heatmap UI Heatmap] - '''node-red-contrib-ui-heatmap''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-joystick UI Joystick] - '''node-red-contrib-ui-joystick''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] - '''node-red-contrib-ui-led''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-multistate-switch UI multistate switch] - '''node-red-contrib-ui-multistate-switch''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-led-fork UI LED fork] - '''node-red-contrib-ui-led-fork''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-level UI Level] - '''node-red-contrib-ui-level''' - 
-* [https://flows.nodered.org/node/node-red-node-ui-lineargauge UI Linear Gauge] - '''node-red-node-ui-lineargauge''' - 
-* [https://flows.nodered.org/node/node-red-node-ui-list UI list] - '''node-red-node-ui-list''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-media UI Media] - '''node-red-contrib-ui-media''' - 
-* [https://github.com/node-red/node-red-ui-nodes/tree/master/node-red-node-ui-mylittleuinode UI mylittleuinode] - '''''' -  A Node-RED dashboard ui node to help you create your own ui node
-* [https://flows.nodered.org/node/node-red-contrib-ui-statechart UI State Chart] - '''node-red-contrib-ui-statechart''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-state-trail UI State Trail] - '''node-red-contrib-ui-state-trail''' - 
-* [https://flows.nodered.org/node/node-red-node-ui-table UI table] - '''node-red-node-ui-table''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-svg UI SVG] - '''node-red-contrib-ui-svg''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-upload UI Upload] - '''node-red-contrib-ui-upload''' - 
-* [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] - '''node-red-contrib-ui-value-trail''' - 
-* [https://flows.nodered.org/node/node-red-node-ui-vega UI Vega visualization grammar] - '''node-red-node-ui-vega''' - 
-* [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] - '''node-red-node-ui-webcam''' - 
-* [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] - '''node-red-contrib-component-dashboard''' - 
+* [https://flows.nodered.org/node/node-red-contrib-ui-heatmap UI Heatmap] - '''node-red-contrib-ui-heatmap''' - A Node Red node to show a heat map (based on the heatmap.js library).
+* [https://flows.nodered.org/node/node-red-contrib-ui-joystick UI Joystick] - '''node-red-contrib-ui-joystick''' - A Node-RED widget node to show a (virtual) joystick in the Node-RED dashboard.
+* [https://flows.nodered.org/node/node-red-contrib-ui-led UI LED] - '''node-red-contrib-ui-led''' - A simple LED status indicator for the Node-RED Dashboard.
+* [https://flows.nodered.org/node/node-red-contrib-ui-multistate-switch UI multistate switch] - '''node-red-contrib-ui-multistate-switch''' - A Node Red node to show a switch with multiple states in the Node-RED dashboard. 
+* [https://flows.nodered.org/node/node-red-contrib-ui-led-fork UI LED fork] - '''node-red-contrib-ui-led-fork''' - A simple LED status indicator for the Node-RED Dashboard.
+* [https://flows.nodered.org/node/node-red-contrib-ui-level UI Level] - '''node-red-contrib-ui-level''' - A Node Red dashboard ui node. Linear level indicator.
+* [https://flows.nodered.org/node/node-red-node-ui-lineargauge UI Linear Gauge] - '''node-red-node-ui-lineargauge''' - A Node-RED ui node to display a linear gauge on the dashboard.
+* [https://flows.nodered.org/node/node-red-node-ui-list UI list] - '''node-red-node-ui-list''' - Node-RED Dashboard UI widget node for simple list.
+* [https://flows.nodered.org/node/node-red-contrib-ui-media UI Media] - '''node-red-contrib-ui-media''' - A simple NODE to allow images and videos on the dashboard.
+* [https://github.com/node-red/node-red-ui-nodes/tree/master/node-red-node-ui-mylittleuinode UI mylittleuinode] - '''''' - A Node-RED dashboard ui node to help you create your own ui node
+* [https://flows.nodered.org/node/node-red-contrib-ui-statechart UI State Chart] - '''node-red-contrib-ui-statechart''' - Node-RED dashboard widget. Bar chart to visualize numeric values in relation, together with state represented by color.
+* [https://flows.nodered.org/node/node-red-contrib-ui-state-trail UI State Trail] - '''node-red-contrib-ui-state-trail''' - A Node-RED dashboard ui node. Trail of state changes over time.
+* [https://flows.nodered.org/node/node-red-node-ui-table UI table] - '''node-red-node-ui-table''' - A Node-RED UI widget node which displays data as a table.
+* [https://flows.nodered.org/node/node-red-contrib-ui-svg UI SVG] - '''node-red-contrib-ui-svg''' - A Node-RED widget node to show interactive SVG (vector graphics) in the dashboard.
+* [https://flows.nodered.org/node/node-red-contrib-ui-upload UI Upload] - '''node-red-contrib-ui-upload''' - Node-RED Dashboard UI widget node for uploading a file content by Socket.io streaming.
+* [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] - '''node-red-contrib-ui-value-trail''' - Node-RED dashboard widget to show small trail of value history near some numeric value.
+* [https://flows.nodered.org/node/node-red-node-ui-vega UI Vega visualization grammar] - '''node-red-node-ui-vega''' - A Node-RED Dashboard widget node for declarative data visualization using Vega visualization grammar. It also support the Vega-lite specification.
+* [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] - '''node-red-node-ui-webcam''' - A Node-RED ui node to capture images from a webcam.
+* [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] - '''node-red-contrib-component-dashboard''' - It allows you to create dashboard widgets as web-components that are accompanied by there own Node-RED node.
 
 <!--
 
