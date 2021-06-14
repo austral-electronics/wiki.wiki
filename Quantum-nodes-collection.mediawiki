@@ -72,7 +72,7 @@ Cloud
 
 Control
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] - '''node-red-contrib-pid''' - A Node-RED node that provides a simple PID controller.
-* [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] - '''node-red-contrib-pid-autotune''' - A node-red node to performe PID autotune on a brew rig.
+* [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] - '''node-red-contrib-pid-autotune''' - A node-red node to performe PID autotune example.
 
 Data
 * [https://flows.nodered.org/node/node-red-contrib-csvtojson CSV to JSON] - '''node-red-contrib-csvtojson''' - Node-RED node to parse csv to json.
