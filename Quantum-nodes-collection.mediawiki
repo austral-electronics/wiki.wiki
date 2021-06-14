@@ -97,7 +97,7 @@ Database (Embedded)
 * [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript Warpscript Warp 10] - '''@senx/node-red-contrib-warpscript''' - Node-RED node for executing WarpScript™.
 * [https://www.npmjs.com/package/node-red-contrib-tdengine TDengine] - '''td2.0-connector''' - This is the Node.js library that lets you connect to TDengine 2.0 version.
 
-Energy & Charging protocols
+Energy & EV Charging protocols
 * [https://github.com/victronenergy/node-red-contrib-victron Victron] - '''@victronenergy/node-red-contrib-victron''' - Custom Victron Energy nodes for Node-RED.
 * [https://flows.nodered.org/node/node-red-contrib-ocpp Open Charge Point Protocol] - '''node-red-contrib-ocpp''' - A set of nodes to communicate via OCPP to a compatible charge box or central system.
 * [https://github.com/smappee/node-red-contrib-smappee Smappee Protocol] - ''' @smappee/node-red-contrib-smappee''' - A collection of Smappee nodes for Node-RED.
