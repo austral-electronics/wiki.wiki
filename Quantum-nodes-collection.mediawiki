@@ -73,7 +73,7 @@ Cloud
 
 Control
 * [https://github.com/austral-electronics/nodes_public Autopilot] - '''node-red-contrib-austral-collection''' - An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone). - Upon request, for Quantum Ultima Only.
-* [https://github.com/austral-electronics/nodes_public Esprit in/out] - '''node-red-contrib-austral-collection''' - Interface to the marine grade, universal motion controller [http://austral-eng.com/en/motion-controller-esprit Esprit]
+* [https://github.com/austral-electronics/nodes_public Esprit in/out] - '''node-red-contrib-austral-collection''' - Interface to the marine grade, universal [http://austral-eng.com/en/motion-controller-esprit motion controller Esprit]
 * [https://github.com/austral-electronics/nodes_public FCS] - '''node-red-contrib-austral-collection''' - A 3D flight Control System for foilers. - Upon request, for Quantum Ultima Only.
 * [https://github.com/austral-electronics/nodes_public Nav3D] - '''node-red-contrib-austral-collection''' - A 3D navigation control for underwater drone (AUV). - Upon request, for Quantum Ultima Only.
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] - '''node-red-contrib-pid''' - A Node-RED node that provides a simple PID controller.
