@@ -55,13 +55,19 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 * [https://flows.nodered.org/node/node-red-contrib-elasticsearch-jupalcf All in one Elastisearch] - '''node-red-contrib-elasticsearch-jupalcf''' - Elasticsearch Wrapper for NodeRed.
 * [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] - '''node-red-contrib-google-cloud''' - Node-RED nodes for Google Cloud Platform.
 
-===Control===
+===Control & Robotics===
 * [https://github.com/austral-electronics/nodes_public Autopilot] - '''node-red-contrib-austral-collection''' - An autopilot designed for the sailing competition (Vendee Globe grade) and USV (surface drone). - Upon request, for Quantum Ultima Only.
 * [https://github.com/austral-electronics/nodes_public Esprit in/out] - '''node-red-contrib-austral-collection''' - Interface to the marine grade, universal [http://austral-eng.com/en/motion-controller-esprit motion controller Esprit]
 * [https://github.com/austral-electronics/nodes_public FCS] - '''node-red-contrib-austral-collection''' - A 3D flight Control System for foilers. - Upon request, for Quantum Ultima Only.
 * [https://github.com/austral-electronics/nodes_public Nav3D] - '''node-red-contrib-austral-collection''' - A 3D navigation control for underwater drone (AUV). - Upon request, for Quantum Ultima Only.
 * [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] - '''node-red-contrib-pid''' - A Node-RED node that provides a simple PID controller.
 * [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] - '''node-red-contrib-pid-autotune''' - A node-red node example to perform an autotune PID.
+* [https://flows.nodered.org/node/node-red-contrib-ros ROS Bridge] - '''node-red-contrib-ros''' - Node-RED nodes for connecting to ROS bridge.
+* [https://flows.nodered.org/node/node-red-contrib-ros-wnm ROS WNM] - '''node-red-contrib-ros-wnm''' - Node-RED nodes for connecting to ROS bridge.
+* [https://flows.nodered.org/node/snappy-ros Snappy ROS] - '''snappy-ros''' - A collection of Node-red nodes for connecting with ROS.
+* [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex for ROS2] - '''node-red-contrib-vortex''' - Node-RED for using data from PrismTechs' Vortex Global Data Space.
+* [https://github.com/tygoto/node-red-contrib-ros2 ROS2 Client binding rclnodejs] - '''node-red-contrib-ros2''' - ROS2 bridge
+* [https://github.com/RobotWebTools/rclnodejs node-js ROS2 Client Lib] - ROS2 Client Library for JavaScript
 
 ===Data files===
 * [https://flows.nodered.org/node/node-red-contrib-csvtojson CSV to JSON] - '''node-red-contrib-csvtojson''' - Node-RED node to parse csv to json.
@@ -216,13 +222,6 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] - '''node-red-contrib-remote''' - Remote services for Node-RED including remote access, push notifications and questions through push notifications.
 * [https://www.remote-red.com/en/home-en/ Remode red Android/iOS app] - Via a tunnel between your local Node-RED installation in your private network and your smartphone you can easily control your UI Dashboard.
 
-===Robotics===
-* [https://flows.nodered.org/node/node-red-contrib-ros ROS Bridge] - '''node-red-contrib-ros''' - Node-RED nodes for connecting to ROS bridge.
-* [https://flows.nodered.org/node/node-red-contrib-ros-wnm ROS WNM] - '''node-red-contrib-ros-wnm''' - Node-RED nodes for connecting to ROS bridge.
-* [https://flows.nodered.org/node/snappy-ros Snappy ROS] - '''snappy-ros''' - A collection of Node-red nodes for connecting with ROS.
-* [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex for ROS2] - '''node-red-contrib-vortex''' - Node-RED for using data from PrismTechs' Vortex Global Data Space.
-* [https://github.com/tygoto/node-red-contrib-ros2 ROS2 Client binding rclnodejs] - '''node-red-contrib-ros2''' - ROS2 bridge
-* [https://github.com/RobotWebTools/rclnodejs node-js ROS2 Client Lib] - ROS2 Client Library for JavaScript
 
 ===Sailing Competition===
 * [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
