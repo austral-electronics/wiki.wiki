@@ -72,19 +72,19 @@ Cloud
 * [https://flows.nodered.org/node/node-red-contrib-google-cloud Google Cloud] - '''node-red-contrib-google-cloud''' - Node-RED nodes for Google Cloud Platform.
 
 Control
-* [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] npm install node-red-contrib-pid
-* [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] npm install node-red-contrib-pid-autotune
+* [https://github.com/node-red/node-red-nodes/tree/master/function/PID PID] - '''node-red-contrib-pid''' - A Node-RED node that provides a simple PID controller.
+* [https://flows.nodered.org/node/node-red-contrib-pid-autotune PID autotune] - '''node-red-contrib-pid-autotune''' - A node-red node to performe PID autotune on a brew rig.
 
 Data
-* [https://flows.nodered.org/node/node-red-contrib-csvtojson CSV to JSON] npm install node-red-contrib-csvtojson
-* [https://flows.nodered.org/node/node-red-contrib-cheerio Cheerio Xml/html to JS] npm install node-red-contrib-cheerio
-* [https://flows.nodered.org/node/node-red-node-dropbox Dropbox] npm install node-red-node-dropbox
-* [https://flows.nodered.org/node/node-red-contrib-excel Excel]
-* [https://flows.nodered.org/node/node-red-contrib-file-upload File Upload] npm install node-red-contrib-file-upload
-* [https://flows.nodered.org/node/node-red-contrib-json JSON] npm install node-red-contrib-json
-* [https://flows.nodered.org/node/node-red-contrib-json-db JSON DB] npm install node-red-contrib-json-db
-* [https://flows.nodered.org/node/node-red-contrib-spreadsheet-in Speadsheet In] npm install node-red-contrib-spreadsheet-in
-* [https://flows.nodered.org/node/node-red-node-tail Tail a file] npm install node-red-node-tail
+* [https://flows.nodered.org/node/node-red-contrib-csvtojson CSV to JSON] - '''node-red-contrib-csvtojson''' - Node-RED node to parse csv to json.
+* [https://flows.nodered.org/node/node-red-contrib-cheerio Cheerio Xml/html to JS] - '''node-red-contrib-cheerio''' - Node Red node to parse xml/html and map to javascript object.
+* [https://flows.nodered.org/node/node-red-node-dropbox Dropbox] - '''node-red-node-dropbox''' - Node-RED nodes to watch and download files from Dropbox.
+* [https://flows.nodered.org/node/node-red-contrib-excel Excel] - '''node-red-contrib-excel''' - Converts JSON to excel and writes to file specified.
+* [https://flows.nodered.org/node/node-red-contrib-file-upload File Upload] - '''node-red-contrib-file-upload''' - A Node-RED node for file upload.
+* [https://flows.nodered.org/node/node-red-contrib-json JSON] - '''node-red-contrib-json''' - A Node-RED node for processing JSON.
+* [https://flows.nodered.org/node/node-red-contrib-json-db JSON DB] - '''node-red-contrib-json-db''' - Node-RED Node to store/retrieve easily information stored into .json file.
+* [https://flows.nodered.org/node/node-red-contrib-spreadsheet-in Speadsheet In] - '''node-red-contrib-spreadsheet-in''' - This package provides Node-RED nodes to read data from spreadsheet (Excel, ODS, etc.) file.
+* [https://flows.nodered.org/node/node-red-node-tail Tail a file] - '''node-red-node-tail''' - A node to tail files for Node-RED.
 
 Database (Embedded)
 * [https://flows.nodered.org/node/node-red-contrib-influxdb Influxdb] npm install node-red-contrib-influxdb
