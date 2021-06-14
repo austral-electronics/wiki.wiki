@@ -163,26 +163,26 @@ Messages & Flows management
 * [https://flows.nodered.org/node/node-red-contrib-timeout Timeout] - '''node-red-contrib-timeout''' - A simple timeout node which can also be used as a toggle for testing.
 
 Package management & versioning
-* [https://flows.nodered.org/node/node-red-contrib-admin Admin nodes tab] - '''node-red-contrib-admin - '''
-* [https://flows.nodered.org/node/node-red-contrib-npm Expose npm] - '''node-red-contrib-npm - '''
-* [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] - '''node-red-contrib-git-nodes - '''Manage the flow in git repository.
+* [https://flows.nodered.org/node/node-red-contrib-admin Admin nodes tab] - '''node-red-contrib-admin''' - An admin tab for Node-RED
+* [https://flows.nodered.org/node/node-red-contrib-npm Expose npm] - '''node-red-contrib-npm''' - Node-RED node to dynamically expose NPM modules as nodes.
+* [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] - '''node-red-contrib-git-nodes''' - Manage the flow in git repository.
 
 Programmable logic controller Interfaces
-* [https://flows.nodered.org/node/plcindustry Siemens S7] npm install plcindustry
-* [https://flows.nodered.org/node/industrialcomm SIEMENS SIMATIC S7-300/1200/1500] npm install industrialcomm
-* [https://flows.nodered.org/node/node-red-contrib-s7comm Siemens S7] npm install node-red-contrib-s7comm
-* [https://flows.nodered.org/node/node-red-contrib-remote-io WAGO 750] npm install node-red-contrib-remote-io
-* [https://flows.nodered.org/node/node-red-contrib-kbus Kbus on the WAGO PFC200 Gen2 controller] npm install node-red-contrib-kbus
-* [https://flows.nodered.org/node/node-red-contrib-ads Beckhoff TwinCAT over ADS] npm install node-red-contrib-ads
-* [https://flows.nodered.org/node/node-red-omronplc Omron such as CP1E,CP1H that support C Command] npm install node-red-omronplc
-* [https://flows.nodered.org/node/node-red-contrib-opcda-client OPC DA Reading and Writing] npm install node-red-contrib-opcda-client
-* [https://flows.nodered.org/node/node-red-contrib-opc-da Talk to automation devices using the OPC-DA protocol] npm install node-red-contrib-opc-da
-* [https://flows.nodered.org/node/node-red-contrib-foxtrotnode Tecomat Foxtrot] npm install node-red-contrib-foxtrotnode
-* [https://flows.nodered.org/node/node-red-contrib-pccc Allen-Bradley PLCs using PCCC protocol] npm install node-red-contrib-pccc
-* [https://flows.nodered.org/node/node-red-contrib-cip-ethernet-ip Allen Bradley / Rockwell PLCs] npm install node-red-contrib-cip-ethernet-ip
-* [https://flows.nodered.org/node/depaula-contrib-ethip UR20-FBC-EIP Weidmueller] npm install depaula-contrib-ethip
-* [https://flows.nodered.org/node/node-red-contrib-mcprotocol MITSUBISHI using MC Protocol] npm install node-red-contrib-mcprotocol
-* [https://flows.nodered.org/node/node-red-contrib-ctr700-io SYS TEC sysWORXX CTR-700 series] npm install node-red-contrib-ctr700-io
+* [https://flows.nodered.org/node/plcindustry Siemens S7] - '''plcindustry''' - A Node-RED node to interact with Siemens S7 PLCs.
+* [https://flows.nodered.org/node/industrialcomm SIEMENS SIMATIC S7-300/1200/1500] - '''industrialcomm''' - A Node-RED node to communicate with Siemens S7 PLCs.
+* [https://flows.nodered.org/node/node-red-contrib-s7comm Siemens S7] - '''node-red-contrib-s7comm''' - A Node-RED node to communicate with Siemens S7 PLCs.
+* [https://flows.nodered.org/node/node-red-contrib-remote-io WAGO 750] - '''node-red-contrib-remote-io''' - Node-RED nodes to easily map WAGO 750 Modules.
+* [https://flows.nodered.org/node/node-red-contrib-kbus Kbus on the WAGO PFC200 Gen2 controller] - '''node-red-contrib-kbus''' - A node for reading and controlling local IO on a WAGO PFC controller running NodeRED.
+* [https://flows.nodered.org/node/node-red-contrib-ads Beckhoff TwinCAT over ADS] - '''node-red-contrib-ads''' - Provides nodes to talk to Beckhoff TwinCAT PLC variables over ADS.
+* [https://flows.nodered.org/node/node-red-omronplc Omron such as CP1E,CP1H that support C Command] - '''node-red-omronplc''' - This node is to use Omron plc such as CP1E,CP1H that support C Command.
+* [https://flows.nodered.org/node/node-red-contrib-opcda-client OPC DA Reading and Writing] - '''node-red-contrib-opcda-client''' - Node-RED OPC DA Reading and Writing Node.
+* [https://flows.nodered.org/node/node-red-contrib-opc-da Talk to automation devices using the OPC-DA protocol] - '''node-red-contrib-opc-da''' - A Node-RED node to talk to automation devices using the OPC-DA protocol.
+* [https://flows.nodered.org/node/node-red-contrib-foxtrotnode Tecomat Foxtrot] - '''node-red-contrib-foxtrotnode''' - A set of nodes to control Tecomat Foxtrot PLC variables.
+* [https://flows.nodered.org/node/node-red-contrib-pccc Allen-Bradley PLCs using PCCC protocol] - '''node-red-contrib-pccc''' - A Node-RED node to interact with some Allen-Bradley PLCs using PCCC protocol.
+* [https://flows.nodered.org/node/node-red-contrib-cip-ethernet-ip Allen Bradley / Rockwell PLCs] - '''node-red-contrib-cip-ethernet-ip''' - A Node-RED node to interact with Allen Bradley / Rockwell PLCs using the EtherNet/IP Protocol.
+* [https://flows.nodered.org/node/depaula-contrib-ethip UR20-FBC-EIP Weidmueller] - '''depaula-contrib-ethip''' - A Node-RED depaula's prototype node to interact with some Weidmueller UR20-FBC-EIP Coupler by Ethernet/IP Protocol.
+* [https://flows.nodered.org/node/node-red-contrib-mcprotocol MITSUBISHI using MC Protocol] - '''node-red-contrib-mcprotocol''' - Mode-red nodes to Read from & Write to MITSUBISHI PLC over Ethernet using MC Protocol.
+* [https://flows.nodered.org/node/node-red-contrib-ctr700-io SYS TEC sysWORXX CTR-700 series] - '''node-red-contrib-ctr700-io''' - Node-RED nodes for SYS TEC sysWORXX CTR-700 series.
 
 Protocols
 * [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] npm install node-red-contrib-ais
