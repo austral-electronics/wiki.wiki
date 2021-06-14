@@ -37,7 +37,7 @@ Artificial intelligence
 * [https://flows.nodered.org/node/node-red-contrib-tf-model Tensor Flow JS] - '''node-red-contrib-tf-model''' - A custom Node-RED node to retrieve/execute a Tensorflow model
 * [https://flows.nodered.org/node/node-red-contrib-tfjs-coco-ssd Tensor Flow JS Object Detection] - '''node-red-contrib-tfjs-coco-ssd''' - A Node-RED node that uses tensorflowjs for object detection.
 
-Audio & Voice Interfaces
+Audio & voice assistants
 * [https://flows.nodered.org/node/node-red-contrib-virtual-smart-home Amazon Alexa] - '''node-red-contrib-virtual-smart-home''' - A Node-RED node that represents a 'virtual device' which can be controlled via Alexa.
 * [https://flows.nodered.org/node/node-red-contrib-google-smarthome Google Assistant] - '''node-red-contrib-google-smarthome''' - Lets you control Node-Red via Google Assistant or the Google Home App.
 * [https://flows.nodered.org/node/node-red-contrib-audio Play Audio file] - '''node-red-contrib-audio''' - This node plays an audio file, either locally or streamed over http
