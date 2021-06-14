@@ -61,7 +61,7 @@ Automate your boat (Work on Quantum lite & Ultima only)
 * [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
 
 Cloud
-* [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] - '''node-red-contrib-stackhero-influxdb-v2''' - A Node-RED node to connect to an InfluxDB v2 database.
+* [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] - '''node-red-contrib-stackhero-influxdb-v2''' - A Node-RED node to connect to an InfluxDB v2 database on the cloud.
 * [https://flows.nodered.org/node/node-red-contrib-aws AWS collection] - '''node-red-contrib-aws''' - A collection of Node-RED nodes for AWS. Includes nodes for DynamoDB, EC2, IoT, Kinesis, Lambda, SNS, SQS and S3.
 * [https://flows.nodered.org/node/node-red-contrib-aws-iot-hub AWS IOT Hub] - '''node-red-contrib-aws-iot-hub''' - An aws-iot-hub node for Node-RED
 * [https://flows.nodered.org/node/node-red-node-aws AWS Amazon S3] - '''node-red-node-aws''' - A Node-RED node to watch, save and retreive files from an Amazon S3 bucket
