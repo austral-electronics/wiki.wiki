@@ -9,7 +9,7 @@
 * [[Manage Variables / Context Storage]]
 
 '''Nodes'''
-* '''[[Quantum nodes collection]]'''
+* [[Quantum nodes collection]]
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
 * [https://www.youtube.com/watch?v=pivBEvFegVs Adding additional Nodes to Node-RED]
 * [[Directories]]
