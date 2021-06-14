@@ -109,9 +109,9 @@ Functions & Languages
 * [https://flows.nodered.org/node/node-red-contrib-unsafe-function Unsafe Faster JS function] - '''node-red-contrib-unsafe-function''' - The fast and furious version of function nodes. 
 * [https://flows.nodered.org/node/node-red-contrib-file-function-ext File Function Ext] - '''node-red-contrib-file-function-ext''' - Read function javascript from file. This way you can use your favorite editor/IDE to develop Node-RED functions.
 * [https://flows.nodered.org/node/node-red-contrib-function-npm A function node with npm load capabilities] - '''node-red-contrib-function-npm''' - A function node for Node-RED with npm load capabilities.
-* [https://flows.nodered.org/node/node-red-contrib-python-function Python function]
-* [https://flows.nodered.org/node/node-red-contrib-java-function Java function]
-* [https://github.com/phyunsj/node-red-native-addon WebAssembly function (C++, Qt, Rust...)
+* [https://flows.nodered.org/node/node-red-contrib-python-function Python function] - '''node-red-contrib-python-function''' - Define a function with Python instead of Javascript
+* [https://flows.nodered.org/node/node-red-contrib-java-function Java function] - '''node-red-contrib-java-function''' - Node-RED node to run Java code like function node
+* [https://github.com/phyunsj/node-red-native-addon WebAssembly function in C++, Qt, Rust...] - '''node-red-native-addon''' - Node-RED Native (WebAssembly) Addon.
 
 Git
 * [https://flows.nodered.org/node/node-red-contrib-git-nodes Git flows management] npm install node-red-contrib-git-nodes
