@@ -96,13 +96,6 @@ Database (Embedded)
 * [https://flows.nodered.org/node/@senx/node-red-contrib-warpscript Warpscript Warp 10] - '''@senx/node-red-contrib-warpscript''' - Node-RED node for executing WarpScript™.
 * [https://www.npmjs.com/package/node-red-contrib-tdengine TDengine] - '''td2.0-connector''' - This is the Node.js library that lets you connect to TDengine 2.0 version.
 
-Drones & Sailing competition (Work on Quantum Ultima depending of options)
-
-* '''leeway''' : Measure or estimate the leeway angle.
-
-* '''remote-pilot''' : An autopilot remote in a browser (phone, tablet, HTML5 App MFD...)
-* '''wind''': Calculate a true wind for the sailing competition (Vendee Globe & America Cup grade).
-
 Energy
 * [https://github.com/victronenergy/node-red-contrib-victron Victron] npm install @victronenergy/node-red-contrib-victron
 * [https://flows.nodered.org/node/node-red-contrib-ocpp EV charging : Open Charge Point Protocol] npm install node-red-contrib-ocpp
@@ -238,6 +231,11 @@ Robotics
 * [https://flows.nodered.org/node/node-red-contrib-vortex DDS Vortex for ROS2] npm install node-red-contrib-vortex
 * [https://github.com/tygoto/node-red-contrib-ros2 ROS2 Client binding rclnodejs]
 * [https://github.com/RobotWebTools/rclnodejs node-js ROS2 Client Lib]
+
+Sailing competition
+* [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.
+* [https://github.com/austral-electronics/nodes_public Remote-pilot] - '''node-red-contrib-austral-collection''' - An autopilot remote in a browser (phone, tablet, HTML5 App MFD...)
+* [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America Cup grade).
 
 System
 * [https://flows.nodered.org/node/node-red-contrib-advance-logger Advance Logger] npm install node-red-contrib-advance-logger
