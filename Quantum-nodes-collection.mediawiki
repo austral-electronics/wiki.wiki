@@ -205,7 +205,6 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 * [https://flows.nodered.org/node/node-red-contrib-gpsd GPSD] - '''node-red-contrib-gpsd''' - A Node-RED node, for retrieving data from a GPS Module via the GPSd Service Daemon.
 * [https://github.com/austral-electronics/nodes_public N0183 in/out] - '''node-red-contrib-austral-collection''' - NMEA0183 protocol (Including proprietary sentences : iXblue...).
 * [https://github.com/austral-electronics/nodes_public N2000 in/out] - '''node-red-contrib-austral-collection''' - NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
-* [https://flows.nodered.org/node/node-red-contrib-nmea NMEA0183] - '''node-red-contrib-nmea''' - Node-RED node for parsing NMEA 0183 sentences.
 * [https://github.com/MomentFactory/node-red-contrib-mf-mavlink Mavlink] - '''node-red-contrib-mf-mavlink''' - A node-red node that wraps the node.js MAVlink library to control drones.
 * [https://github.com/ifrunistuttgart/node-mavlink Mavlink2] - '''node-mavlink''' - node-mavlink is a library for parsing and packing MAVLink2 messages.
 * [https://flows.nodered.org/node/node-red-contrib-mqtt-broker MQTT Mosquitto broker] - '''node-red-contrib-mqtt-broker''' - MQTT Broker server on Node-RED.
