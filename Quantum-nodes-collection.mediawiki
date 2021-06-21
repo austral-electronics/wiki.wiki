@@ -288,6 +288,7 @@ On package update error, open a linux console :
 * [https://github.com/dudewheresmycode/node-iridium-sbd#readme Iridium SBD] - Node.js library for sending and receiving Iridium SBD (Short Burst Data).
 * [https://flows.nodered.org/node/node-red-contrib-lorawan LoRaWAN] - '''node-red-contrib-lorawan''' - Node-RED module for the LoRaWAN RN2483 and RN2903 radio modules
 * [https://flows.nodered.org/node/@semtech-wsp-apps/node-red-contrib-loracloud-utils LoRa Cloud] - '''@semtech-wsp-apps/node-red-contrib-loracloud-utils''' - Utilities to use loracloud.com in Node-RED 
+* [https://flows.nodered.org/node/node-red-contrib-zwave-js Z-Wave] - '''node-red-contrib-zwave-js''' - An extremely easy to use, zero dependency and feature rich Z-Wave node for Node Red, based on Z-Wave JS.
 
 
 <!--
