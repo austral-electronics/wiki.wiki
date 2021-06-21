@@ -22,8 +22,7 @@ Update the AUSTRAL ELECTRONICS nodes collection :
 
  Download the last .tgz package from github
  Manage palette -> Install -> Upload module tgz file -> node-red-contrib-austral-collection-X.X.X.tgz
- 
-On Error : open a linux console
+ On Error : open a linux console
  cd .node-red
  rm package-lock.json
 
