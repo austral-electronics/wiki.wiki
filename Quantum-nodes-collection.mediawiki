@@ -143,6 +143,7 @@ On package update error, open a linux console :
 * [https://github.com/markert/fili.js/ Filters IIR,FIR,FFT] - A digital filter library.
 * [https://flows.nodered.org/node/node-red-contrib-interpolate Interpolate 1D] - '''node-red-contrib-interpolate''' - Node-RED node for 1-D linear interpolation of data points.
 * [https://github.com/syuhei176/node-red-contrib-kalman Kalman Filter] & [https://www.wouterbulten.nl/blog/tech/lightweight-javascript-library-for-noise-filtering/ Tutorial] - '''node-red-contrib-kalman''' - A Kalman filter node for Node-RED.
+* [https://github.com/piercus/kalman-filter Kalman Filter] - Advanced Kalman filter library.
 * [https://flows.nodered.org/node/node-red-contrib-statistics Statistics] - '''node-red-contrib-statistics''' - A node-red node to perform simple statistical operations on a flow.
 * [https://github.com/node-red/node-red-nodes/tree/master/function/random Random] - '''node-red-node-random''' - A Node-RED node that when triggered generates a random number between two values.
 * [https://github.com/node-red/node-red-nodes/tree/master/function/rbe report-by-exception (RBE) and deadband] - '''node-red-node-rbe''' - A Node-RED node that provides report-by-exception (RBE) and deadband capability.
