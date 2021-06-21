@@ -95,6 +95,7 @@ On package update error, open a linux console :
 
 ===Earth modelisation===
 * [https://flows.nodered.org/node/node-red-node-darksky Darksky] - '''node-red-node-darksky''' - A Node-RED node that gets the weather forecast from the DarkSky API.
+* [https://flows.nodered.org/node/node-red-contrib-sunevents Sun Events] - '''node-red-contrib-sunevents''' - A node for node-red that generates events based on the position of the Sun at the appropriate time of day
 * [https://flows.nodered.org/node/node-red-node-openweathermap Weathermap] - '''node-red-node-openweathermap''' - A Node-RED node that gets the weather report from openweathermap.
 * [https://flows.nodered.org/node/node-red-contrib-windy-upload Windy Upload] - '''node-red-contrib-windy-upload''' - Node red node to upload weather data to windy.com.
 * [https://github.com/austral-electronics/nodes_public Wmm] - '''node-red-contrib-austral-collection''' - World Magnetic Model
