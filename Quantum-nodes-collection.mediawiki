@@ -287,8 +287,10 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] - '''node-red-contrib-generic-ble''' - Node-RED nodes for generic BLE devices.
 * [https://github.com/dudewheresmycode/node-iridium-sbd#readme Iridium SBD] - Node.js library for sending and receiving Iridium SBD (Short Burst Data).
 * [https://flows.nodered.org/node/node-red-contrib-lorawan LoRaWAN] - '''node-red-contrib-lorawan''' - Node-RED module for the LoRaWAN RN2483 and RN2903 radio modules
-* [https://flows.nodered.org/node/node-red-contrib-openzwave Open Z-Wave]- '''node-red-contrib-openzwave''' - ZWave for node-red through OpenZWave, the open source ZWave library
+* [https://flows.nodered.org/node/node-red-contrib-openzwave OpenZWave]- '''node-red-contrib-openzwave''' - ZWave for node-red through OpenZWave, the open source ZWave library
 * [https://flows.nodered.org/node/@semtech-wsp-apps/node-red-contrib-loracloud-utils LoRa Cloud] - '''@semtech-wsp-apps/node-red-contrib-loracloud-utils''' - Utilities to use loracloud.com in Node-RED 
+* [https://flows.nodered.org/node/node-red-contrib-zigbee] - '''node-red-contrib-zigbee''' - Node-RED Nodes for Zigbee Devices
+* [https://flows.nodered.org/node/node-red-contrib-zigbee2mqtt] - '''node-red-contrib-zigbee2mqtt''' - Zigbee2mqtt connectivity nodes for node-red
 * [https://flows.nodered.org/node/node-red-contrib-zwave-js Z-Wave] - '''node-red-contrib-zwave-js''' - An extremely easy to use, zero dependency and feature rich Z-Wave node for Node Red, based on Z-Wave JS.
 
 
