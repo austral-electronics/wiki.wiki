@@ -124,7 +124,6 @@ On package update error, open a linux console :
 * [https://github.com/phyunsj/node-red-native-addon WebAssembly function in C++, Qt, Rust...] - '''node-red-native-addon''' - Node-RED Native (WebAssembly) Addon.
 
 ===Hardware interfaces===
-* [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] - '''node-red-contrib-generic-ble''' - Node-RED nodes for generic BLE devices.
 * [https://flows.nodered.org/node/node-red-node-serialport Serial Port] - '''node-red-node-serialport''' - Node-RED nodes to talk to serial ports.
 * [https://flows.nodered.org/node/node-red-contrib-socketcan Socketcan] - '''node-red-contrib-socketcan''' - node-red nodes for CANbus socketcan.
 * [https://flows.nodered.org/node/node-red-contrib-i2c I2C] - '''node-red-contrib-i2c''' - A Node-RED node to talk an I2C port.
@@ -283,5 +282,9 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] - '''node-red-node-ui-webcam''' - A Node-RED ui node to capture images from a webcam.
 * [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] - '''node-red-contrib-component-dashboard''' - It allows you to create dashboard widgets as web-components that are accompanied by there own Node-RED node.
 * [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] - '''node-red-contrib-web-worldmap''' - A Node-RED node to provide a web page of a world map for plotting things on.
+
+===Wireless IOT===
+* [https://flows.nodered.org/node/node-red-contrib-generic-ble Generic BLE] - '''node-red-contrib-generic-ble''' - Node-RED nodes for generic BLE devices.
+
 <!--
 
