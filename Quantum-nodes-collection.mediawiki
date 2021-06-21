@@ -226,8 +226,9 @@ On package update error, open a linux console :
 * [https://www.remote-red.com/en/home-en/ Remode red Android/iOS app] - Via a tunnel between your local Node-RED installation in your private network and your smartphone you can easily control your UI Dashboard.
 
 
-===Sailing Competition===
+===Sailing Competition & marine ===
 * [https://github.com/austral-electronics/nodes_public Leeway] - '''node-red-contrib-austral-collection''' - Measure or estimate the leeway angle.  - Upon request, for Quantum Ultima Only.
+* [https://github.com/jieter/marinetraffic Marine Traffic] - Node module to fetch a ships track from http://marinetraffic.com and convert it to json/geojson to be analysed or plotted on a (Leaflet) map
 * [https://github.com/austral-electronics/nodes_public Wind] - '''node-red-contrib-austral-collection''' - Calculate a denoised and accurate true wind for the sailing competition (Vendee Globe & America's Cup grade). - Upon request, for Quantum Ultima Only.
 
 ===System===
