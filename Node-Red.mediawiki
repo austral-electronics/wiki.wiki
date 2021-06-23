@@ -6,13 +6,13 @@
 * [http://noderedguide.com/ noderedguide]
 * [[Learn JavaScript]]
 * [[Learn NodeJS]]
-* [[Manage Variables / Context Storage]]
 
 '''Use a Nodes'''
 * [[Quantum nodes collection]]
 
 '''Create your Functions'''
 * [[Send a NMEA0183 sentence]]
+* [[Manage Variables / Context Storage]]
 
 '''Create your Nodes'''
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
