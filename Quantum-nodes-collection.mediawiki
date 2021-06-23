@@ -200,7 +200,7 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] - '''node-red-contrib-ais''' - A node to decode AIS (AIMVD) messages into a readable and understandable JSON format.
 * [https://flows.nodered.org/node/node-red-contrib-binary Binary] - '''node-red-contrib-binary''' - A Node-RED node to parse and serialize binary data.
 * [https://flows.nodered.org/node/node-red-contrib-buffer-parser Buffer parser] - '''node-red-contrib-buffer-parser''' - Node-red nodes to convert values to and from buffer/array. Supports Big/Little Endian, BCD, byte swapping and much more.
-* [https://github.com/DaxBot/node-canopen] - This library allows the manipulation of CANopen devices as defined in CiA 301.
+* [https://github.com/DaxBot/node-canopen CANopen] - This JS library allows the manipulation of CANopen devices as defined in CiA 301.
 * [https://flows.nodered.org/node/node-red-node-email Email] - '''node-red-node-email''' - Node-RED nodes to send and receive simple emails.
 * [https://flows.nodered.org/node/node-red-contrib-sendgrid Email using Sendgrid] - '''node-red-contrib-sendgrid''' - Sending e-mail node using SendGrid service.
 * [https://flows.nodered.org/node/node-red-contrib-ftp FTP] - '''node-red-contrib-ftp''' - A Node-RED node to FTP Client.
