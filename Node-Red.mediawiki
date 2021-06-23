@@ -30,7 +30,7 @@
 * [https://nodered.org/docs/creating-nodes/packaging Packaging your NPM]
 * [https://docs.npmjs.com/cli/v7/using-npm/developers Publish your NPM]
 
-'''HTML Dashboard'''
+'''Create a HTML5 Dashboard'''
 * '''Node-red-dashboard''' (The easy way for all displays) :
 ** [http://stevesnoderedguide.com/node-red-dashboard stevesnoderedguide Tutorial]
 ** [https://developer.cisco.com/meraki/meraki-dashboard-api-node-red-node/#!build-a-dashboard/gauges Build a dashboard]
