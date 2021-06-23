@@ -9,9 +9,9 @@
 * [[Quantum nodes collection]]
 
 '''Create your Functions'''
+* [[Send a NMEA0183 sentence]]
 * [[Learn JavaScript]]
 * [[Learn NodeJS]]
-* [[Send a NMEA0183 sentence]]
 * [[Manage Variables / Context Storage]]
 
 '''Create your Nodes'''
