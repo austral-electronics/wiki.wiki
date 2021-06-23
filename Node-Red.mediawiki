@@ -6,7 +6,7 @@
 * [http://noderedguide.com/ noderedguide]
 
 '''Search and install pre-existing Nodes'''
-* [['''Quantum nodes collection''']]
+* '''[[Quantum nodes collection]]'''
 
 '''Create your Functions'''
 * [[Send a NMEA0183 sentence]]
