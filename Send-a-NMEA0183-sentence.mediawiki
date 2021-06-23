@@ -4,5 +4,5 @@
  var sentence="IIXDR,P,"+msg.payload.barometer+",B,Barometer";
  var chk=0;
  for (var i=0;i<sentence.lenght;i++) chk=chk^sentence.charCodeAt(i);
- msg.payload = "$"+sentence+"*"+Number(chk).toString(16);
+ msg.payload = '$'+sentence+'*'+Number(chk).toString(16);
  return msg;
