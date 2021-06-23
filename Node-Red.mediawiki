@@ -8,11 +8,13 @@
 * [[Learn NodeJS]]
 * [[Manage Variables / Context Storage]]
 
-'''Function Examples'''
+'''Use a Nodes'''
+* [[Quantum nodes collection]]
+
+'''Create your Functions'''
 * [[Send a NMEA0183 sentence]]
 
-'''Nodes'''
-* [[Quantum nodes collection]]
+'''Create your Nodes'''
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
 * [https://www.youtube.com/watch?v=pivBEvFegVs Adding additional Nodes to Node-RED]
 * [[Directories]]
