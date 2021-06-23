@@ -197,7 +197,6 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-ctr700-io SYS TEC sysWORXX CTR-700 series] - '''node-red-contrib-ctr700-io''' - Node-RED nodes for SYS TEC sysWORXX CTR-700 series.
 
 ===Protocols===
-* [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] - '''node-red-contrib-ais''' - A node to decode AIS (AIMVD) messages into a readable and understandable JSON format.
 * [https://flows.nodered.org/node/node-red-contrib-binary Binary] - '''node-red-contrib-binary''' - A Node-RED node to parse and serialize binary data.
 * [https://flows.nodered.org/node/node-red-contrib-buffer-parser Buffer parser] - '''node-red-contrib-buffer-parser''' - Node-red nodes to convert values to and from buffer/array. Supports Big/Little Endian, BCD, byte swapping and much more.
 * [https://github.com/DaxBot/node-canopen CANopen] - This JS library allows the manipulation of CANopen devices as defined in CiA 301.
@@ -207,10 +206,6 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-advanced-ftp Advanced FTP] - '''node-red-contrib-advanced-ftp''' - A Node-RED node to and Advanced FTP Client.
 * [https://flows.nodered.org/node/node-red-contrib-ftp-sftp FTP SFTP] - '''node-red-contrib-ftp-sftp''' - A node-red node that support FTP and SFTP file transfer using $() environment variables to control the ftp connection details.
 * [https://flows.nodered.org/node/node-red-contrib-better-sftp SFTP] - '''node-red-contrib-better-sftp''' - A better node for SFTP communication.
-* [https://github.com/austral-electronics/nodes_public Gnss-ins] - '''node-red-contrib-austral-collection''' - Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
-* [https://flows.nodered.org/node/node-red-contrib-gpsd GPSD] - '''node-red-contrib-gpsd''' - A Node-RED node, for retrieving data from a GPS Module via the GPSd Service Daemon.
-* [https://github.com/austral-electronics/nodes_public N0183 in/out] - '''node-red-contrib-austral-collection''' - NMEA0183 protocol (Including proprietary sentences : iXblue...).
-* [https://github.com/austral-electronics/nodes_public N2000 in/out] - '''node-red-contrib-austral-collection''' - NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
 * [https://github.com/MomentFactory/node-red-contrib-mf-mavlink Mavlink] - '''node-red-contrib-mf-mavlink''' - A node-red node that wraps the node.js MAVlink library to control drones.
 * [https://github.com/ifrunistuttgart/node-mavlink Mavlink2] - '''node-mavlink''' - node-mavlink is a library for parsing and packing MAVLink2 messages.
 * [https://flows.nodered.org/node/node-red-contrib-mqtt-broker MQTT Mosquitto broker] - '''node-red-contrib-mqtt-broker''' - MQTT Broker server on Node-RED.
@@ -218,10 +213,17 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-modbus ModBus TCP] - '''node-red-contrib-modbus''' - The all in one Modbus TCP and Serial contribution package for Node-RED.
 * [https://flows.nodered.org/node/node-red-node-ping Ping] - '''node-red-node-ping''' - A Node-RED node to ping a remote server, for use as a keep-alive check.
 * [https://flows.nodered.org/node/node-red-contrib-protobuf Protobuf] - '''node-red-contrib-protobuf''' - Protocol buffer encode/decode nodes.
-* [https://flows.nodered.org/node/@signalk/node-red-embedded SignalK] - '''@signalk/node-red-embedded''' - Node red nodes for use with the signalk-node-red plugin.
 * [https://flows.nodered.org/node/node-red-node-twilio Send SMS using Twilio] - '''node-red-node-twilio''' - A Node-RED node to send SMS messages via the Twilio service.
 * [https://flows.nodered.org/node/node-red-contrib-socketio SocketIO] - '''node-red-contrib-socketio''' - Implementation for Node-RED of a SocketIO Server (Unity...).
 * [https://flows.nodered.org/node/node-red-contrib-zeromq ZMQ] - '''node-red-contrib-zeromq''' - Node-RED nodes that provides ZeroMQ in, out and 2-way capability.
+
+===Protocols (Marine)===
+* [https://flows.nodered.org/node/node-red-contrib-ais AIS decoding] - '''node-red-contrib-ais''' - A node to decode AIS (AIMVD) messages into a readable and understandable JSON format.
+* [https://github.com/austral-electronics/nodes_public Gnss-ins] - '''node-red-contrib-austral-collection''' - Interface for GNSS, INS, IMU using a binary protocol (UBLOX, SBG...)
+* [https://flows.nodered.org/node/node-red-contrib-gpsd GPSD] - '''node-red-contrib-gpsd''' - A Node-RED node, for retrieving data from a GPS Module via the GPSd Service Daemon.
+* [https://github.com/austral-electronics/nodes_public N0183 in/out] - '''node-red-contrib-austral-collection''' - NMEA0183 protocol (Including proprietary sentences : iXblue...).
+* [https://github.com/austral-electronics/nodes_public N2000 in/out] - '''node-red-contrib-austral-collection''' - NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
+* [https://flows.nodered.org/node/@signalk/node-red-embedded SignalK] - '''@signalk/node-red-embedded''' - Node red nodes for use with the signalk-node-red plugin.
 
 ===Remote acces===
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] - '''node-red-contrib-remote''' - Remote services for Node-RED including remote access, push notifications and questions through push notifications.
