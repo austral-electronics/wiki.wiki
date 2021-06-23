@@ -7,7 +7,7 @@
 * [[Learn JavaScript]]
 * [[Learn NodeJS]]
 
-'''Use a Nodes'''
+'''Pre-existing Nodes'''
 * [[Quantum nodes collection]]
 
 '''Create your Functions'''
