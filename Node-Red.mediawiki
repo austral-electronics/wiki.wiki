@@ -8,6 +8,9 @@
 * [[Learn NodeJS]]
 * [[Manage Variables / Context Storage]]
 
+'''Function Examples'''
+* [[Send a NMEA0183 sentence]]
+
 '''Nodes'''
 * [[Quantum nodes collection]]
 * [https://nodered.org/docs/creating-nodes/ Creating Nodes (Official Documentation)]
