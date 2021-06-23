@@ -5,7 +5,7 @@
 * [http://www.steves-internet-guide.com/node-red-overview/ Steves Node-RED guide (videos)]
 * [http://noderedguide.com/ noderedguide]
 
-'''Pre-existing Nodes'''
+'''Search and use a pre-existing Nodes'''
 * [[Quantum nodes collection]]
 
 '''Create your Functions'''
