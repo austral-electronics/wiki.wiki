@@ -58,6 +58,8 @@
 ** [https://github.com/dceejay/node-red-arjs ar.js for node-red]
 * '''Grafana''' (Another easy way for all displays, your metrics must be stored in a database):
 ** [https://grafana.com/grafana/plugins/ Grafana plugins]
+* '''Visualisation based on ioBroker.vis) :
+** [https://flows.nodered.org/node/node-red-vis Vis]
 * '''SCADAvis.io''' (Create an industrial SCADA-like dashboard) :
 ** [https://scadavis.io/nodered.html Tutorial 1]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ Tutorial 2]
