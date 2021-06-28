@@ -286,6 +286,7 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-ui-value-trail UI Value Trail] - '''node-red-contrib-ui-value-trail''' - Node-RED dashboard widget to show small trail of value history near some numeric value.
 * [https://flows.nodered.org/node/node-red-node-ui-vega UI Vega visualization grammar] - '''node-red-node-ui-vega''' - A Node-RED Dashboard widget node for declarative data visualization using Vega visualization grammar. It also support the Vega-lite specification.
 * [https://flows.nodered.org/node/node-red-node-ui-webcam UI Webcam] - '''node-red-node-ui-webcam''' - A Node-RED ui node to capture images from a webcam.
+* [https://flows.nodered.org/node/node-red-vis Vis] - '''node-red-node-vis''' - Visualisation for node-red. Based on ioBroker.vis
 * [https://flows.nodered.org/node/node-red-contrib-component-dashboard YAD Dashboard] - '''node-red-contrib-component-dashboard''' - It allows you to create dashboard widgets as web-components that are accompanied by there own Node-RED node.
 * [https://flows.nodered.org/node/node-red-contrib-web-worldmap Web worldmap] - '''node-red-contrib-web-worldmap''' - A Node-RED node to provide a web page of a world map for plotting things on.
 
