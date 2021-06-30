@@ -295,8 +295,8 @@ On package update error, open a linux console :
 * [https://github.com/dudewheresmycode/node-iridium-sbd#readme Iridium SBD] - Node.js library for sending and receiving Iridium SBD (Short Burst Data) for the 9602 modem.
 * [https://flows.nodered.org/node/node-red-contrib-lorawan LoRaWAN] - '''node-red-contrib-lorawan''' - Node-RED module for the LoRaWAN RN2483 and RN2903 radio modules
 * [https://flows.nodered.org/node/node-red-contrib-atim LoraWAN ATIM] - '''node-red-contrib-atim''' - ATIM Nodes for Node-RED to decode messages from LoRaWAN Gateway like AGATE, Multitech or server.
-* [https://flows.nodered.org/node/@semtech-wsp-apps/node-red-contrib-loracloud-utils LoRa Cloud] - '''@semtech-wsp-apps/node-red-contrib-loracloud-utils''' - Utilities to use loracloud.com in Node-RED 
-* [https://flows.nodered.org/node/node-red-contrib-ttn LoRa] - [https://www.thethingsnetwork.org/ The Things Network] - '''node-red-contrib-ttn''' - The Things Network Nodes for Node-RED to receive device events and messages as well as send messages to LoRaWAN devices.
+* [https://flows.nodered.org/node/@semtech-wsp-apps/node-red-contrib-loracloud-utils LoRa] / [https://loracloud.com/ LoRa Cloud]- '''@semtech-wsp-apps/node-red-contrib-loracloud-utils''' - Utilities to use loracloud.com in Node-RED 
+* [https://flows.nodered.org/node/node-red-contrib-ttn LoRa] / [https://www.thethingsnetwork.org/ The Things Network] - '''node-red-contrib-ttn''' - The Things Network Nodes for Node-RED to receive device events and messages as well as send messages to LoRaWAN devices.
 * [https://flows.nodered.org/node/node-red-contrib-openzwave OpenZWave]- '''node-red-contrib-openzwave''' - ZWave for node-red through OpenZWave, the open source ZWave library
 * [https://flows.nodered.org/node/node-red-contrib-wifiscan WIFI Scan]- '''node-red-contrib-wifiscan''' - Scan your network and get the surrounding WIFI points with their SSIDs, security type, strength signal...
 * [https://flows.nodered.org/node/node-red-contrib-xbee Xbee] - '''node-red-contrib-xbee''' - Node-RED module for the Xbee
