@@ -262,6 +262,9 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-dashboard-sum-bars Dashboard Sum bars] - '''node-red-contrib-dashboard-sum-bars''' - Calculate and display the sum of msg.payload in a bar chart.
 * [https://github.com/bartbutenaers/node-red-contrib-drawsvg#DrawSvg-drawing-editor Host a local DrawSvg service] - '''node-red-contrib-drawsvg''' - A Node-RED node to host a local DrawSvg service (SVG integration usign DrawSvg editor).
 * [https://flows.nodered.org/node/node-red-contrib-freeboard Freeboard Dashboard] - '''node-red-contrib-freeboard''' - Freeboard Dashboard Node for Node-RED.
+
+* [https://discourse.nodered.org/t/first-september-give-away-lets-create-one-gauge/50507 Gauges] - HTML5 and CSS realistic gauges. [https://www.youtube.com/watch?v=qr1BzXzLWe4 Video Tutorial]
+
 * [https://flows.nodered.org/node/node-red-contrib-graphs Graphs] - '''node-red-contrib-graphs''' - A Node-RED graphing package. Contains a datasource node which handles historical data and live data streams, and a hackable visualization application designed to connect to the datasource nodes.
 * [https://flows.nodered.org/node/node-red-contrib-pushover Pushover] - '''node-red-contrib-pushover''' - A Pushover API wrapper for Node-RED (real-time notifications on your phone and Desktop).
 * [https://github.com/austral-electronics/nodes_public Remote-pilot] - '''node-red-contrib-austral-collection''' - An autopilot remote in a browser (phone, tablet, HTML5 App MFD...). - Upon request, for Quantum Ultima Only.
