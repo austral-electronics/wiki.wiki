@@ -225,6 +225,10 @@ On package update error, open a linux console :
 * [https://github.com/austral-electronics/nodes_public N2000 in/out] - '''node-red-contrib-austral-collection''' - NMEA2000 & J1939 protocols (Including proprietary sentences : Navico, Garmin, Maretron, Blink...).
 * [https://flows.nodered.org/node/@signalk/node-red-embedded SignalK] - '''@signalk/node-red-embedded''' - Node red nodes for use with the signalk-node-red plugin.
 
+===Quantum Computing===
+* [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] - '''node-red-contrib-quantum''' - Quantum computing functionality for Node-RED (development version).
+* [https://www.youtube.com/watch?v=RMuEqbJdTQg] - '''Introduction to Node-RED Quantum''' - Introduction to Node-RED Quantum Video.
+
 ===Remote acces===
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote-Red] - '''node-red-contrib-remote''' - Remote services for Node-RED including remote access, push notifications and questions through push notifications.
 * [https://www.remote-red.com/en/home-en/ Remode red Android/iOS app] - Via a tunnel between your local Node-RED installation in your private network and your smartphone you can easily control your UI Dashboard.
