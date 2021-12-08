@@ -226,8 +226,7 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/@signalk/node-red-embedded SignalK] - '''@signalk/node-red-embedded''' - Node red nodes for use with the signalk-node-red plugin.
 
 ===Quantum Computing===
-* [https://flows.nodered.org/node/node-red-contrib-remote Quantum] - '''node-red-contrib-quantum''' - Quantum computing functionality for Node-RED (development version).
-* [https://www.youtube.com/watch?v=RMuEqbJdTQg Introduction to Node-RED Quantum Video] - Introduction to Node-RED Quantum Video.
+* [https://flows.nodered.org/node/node-red-contrib-remote Quantum] - '''node-red-contrib-quantum''' - Quantum computing functionality for Node-RED (development version). [https://www.youtube.com/watch?v=RMuEqbJdTQg Video]
 
 ===Remote acces===
 * [https://flows.nodered.org/node/node-red-contrib-remote Remote] - '''node-red-contrib-remote''' - Remote services for Node-RED including remote access, push notifications and questions through push notifications.
