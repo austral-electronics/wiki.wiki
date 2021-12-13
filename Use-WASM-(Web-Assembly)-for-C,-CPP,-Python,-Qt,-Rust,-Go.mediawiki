@@ -9,7 +9,7 @@
 * [https://www.joyent.com/blog/improved-wasm-support-coming-to-node Improved WebAssembly Support is Coming to Node.js 2019]
 
 '''Python :'''
-* [https://github.com/pyodide/pyodide Pyodide]
+* [https://github.com/pyodide/pyodide Pyodide : Python with the scientific stack, compiled to WebAssembly.]
 * [https://github.com/pyodide/pyodide/issues/14 Pyodide from node js issues]
 
 '''Qt :'''
