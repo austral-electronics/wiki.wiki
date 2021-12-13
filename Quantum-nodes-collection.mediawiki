@@ -124,6 +124,8 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-java-function Java function] - '''node-red-contrib-java-function''' - Node-RED node to run Java code like function node
 * [https://github.com/phyunsj/node-red-native-addon WebAssembly function in C++, Qt, Rust...] - '''node-red-native-addon''' - Node-RED Native (WebAssembly) Addon.
 * [https://github.com/austral-electronics/wiki/wiki/Use-WASM-%28Web-Assembly%29-for-C%2C-CPP%2C-Python%2C-Qt%2C-Rust%2C-Go WebAssembly function in C++, Python, Qt, Rust...]
+* [https://github.com/austral-electronics/wiki/wiki/Node-Red Libraries and languages bindings]
+
 
 
 ===Hardware interfaces===
