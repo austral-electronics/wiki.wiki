@@ -8,6 +8,10 @@
 * [https://radu-matei.com/blog/nodejs-wasi/ Getting started with NodeJS and the WebAssembly System Interface]
 * [https://www.joyent.com/blog/improved-wasm-support-coming-to-node Improved WebAssembly Support is Coming to Node.js 2019]
 
+'''Python :'''
+* [https://github.com/pyodide/pyodide Pyodide]
+* [https://github.com/pyodide/pyodide/issues/14 Pyodide from node js issues]
+
 '''Qt :'''
 * [https://doc.qt.io/qt-5/wasm.html Qt for WebAssembly]
 
