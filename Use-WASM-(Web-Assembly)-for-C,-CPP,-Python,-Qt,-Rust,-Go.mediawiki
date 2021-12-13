@@ -10,6 +10,7 @@
 
 '''Python :'''
 * [https://github.com/pyodide/pyodide Pyodide : Python with the scientific stack, compiled to WebAssembly.]
+* [https://github.com/gabrielfreire/pyodide-node Pyodide-node : provides transparent conversion of objects between Javascript and Python.]
 * [https://github.com/pyodide/pyodide/issues/14 Pyodide from node js issues]
 
 '''Qt :'''
