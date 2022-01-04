@@ -215,7 +215,8 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-better-sftp SFTP] - '''node-red-contrib-better-sftp''' - A better node for SFTP communication.
 * [https://github.com/MomentFactory/node-red-contrib-mf-mavlink Mavlink] - '''node-red-contrib-mf-mavlink''' - A node-red node that wraps the node.js MAVlink library to control drones.
 * [https://github.com/ifrunistuttgart/node-mavlink Mavlink2] - '''node-mavlink''' - node-mavlink is a library for parsing and packing MAVLink2 messages.
-* [https://flows.nodered.org/node/node-red-contrib-mqtt-broker MQTT Mosquitto broker] - '''node-red-contrib-mqtt-broker''' - MQTT Broker server on Node-RED.
+* [https://flows.nodered.org/node/node-red-node-msgpack Msgpack] - '''node-red-node-msgpack''' - A Node-RED node to pack and unpack objects to msgpack format.
+* [https://flows.nodered.org/node/node-red-contrib-mqtt-broker MQTT Mosquitto broker] - '''node-red-contrib-mqtt-broker''' - MQTT Broker server on Node-RED.'
 * [https://flows.nodered.org/node/node-red-contrib-serial-modbus ModBus Serial] - '''node-red-contrib-serial-modbus''' - Node to read values from a Modbus slave via RS485.
 * [https://flows.nodered.org/node/node-red-contrib-modbus ModBus TCP] - '''node-red-contrib-modbus''' - The all in one Modbus TCP and Serial contribution package for Node-RED.
 * [https://flows.nodered.org/node/node-red-node-ping Ping] - '''node-red-node-ping''' - A Node-RED node to ping a remote server, for use as a keep-alive check.
