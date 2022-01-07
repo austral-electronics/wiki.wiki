@@ -40,9 +40,11 @@
 *** [https://vega.github.io/editor/#/custom/vega Vega online demo]
 *** [http://noderedguide.com/lecture-7-node-red-dashboards-part-3/ Morris.js charts]
 ** Advanced gauges :
-***[ https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
+***[https://discourse.nodered.org/t/first-september-give-away-lets-create-one-gauge/50507 HTML5 and CSS realistic gauges]
+***[https://www.youtube.com/watch?v=qr1BzXzLWe4 HTML5 and CSS realistic gauges (Video)]
+***[https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
 * SCADA Dashboard :
-** [https://discourse.nodered.org/t/plc-hmi-using-svg-dashboard-node/26377 SIEMENS S7 PLC IMI with using svg dashboard node]
+** [https://discourse.nodered.org/t/plc-hmi-using-svg-dashboard-node/26377 PLC HMI with using svg dashboard node]
 ** [https://discourse.nodered.org/t/scada-in-node-red-using-node-svg/55996 SCADA in node-red using node SVG]
 ** [https://www.youtube.com/watch?v=8d3fbDEnuFo&feature=youtu.be SCADA in node-red using node SVG (Video)]
 ** [https://scadavis.io/nodered.html SCADAvis.io Tutorial 1]
