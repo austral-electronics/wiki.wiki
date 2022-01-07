@@ -42,9 +42,12 @@
 ** Advanced gauges :
 ***[ https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
 * SCADA Dashboard :
+** [https://discourse.nodered.org/t/plc-hmi-using-svg-dashboard-node/26377 SIEMENS S7 PLC IMI with using svg dashboard node]
+** [https://discourse.nodered.org/t/scada-in-node-red-using-node-svg/55996 SCADA in node-red using node SVG]
+** [https://www.youtube.com/watch?v=8d3fbDEnuFo&feature=youtu.be SCADA in node-red using node SVG (Video)]
 ** [https://scadavis.io/nodered.html SCADAvis.io Tutorial 1]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ SCADAvis.io Tutorial 2]
-* 2D/SCADA animation :
+* 2D/SCADA animation : 
 ** [https://flows.nodered.org/node/node-red-contrib-ui-svg/in/590bc13ff3a5f005c7d2189bbb563976 interactive SVG (vector graphics) in the dashboard]
 ** [https://www.youtube.com/watch?v=xR9__HZ3crc Example of Controllable SVG elements in Node RED Dashboard - video]
 * 3D animation: 
