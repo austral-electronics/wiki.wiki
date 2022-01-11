@@ -43,7 +43,7 @@
 ***[https://discourse.nodered.org/t/first-september-give-away-lets-create-one-gauge/50507 HTML5 and CSS realistic gauges]
 ***[https://www.youtube.com/watch?v=qr1BzXzLWe4 HTML5 and CSS realistic gauges (Video)]
 ***[https://flows.nodered.org/flow/2b46b0aba15273e94221b943b2a74954 Steel Series gauges]
-* SCADA Dashboard :
+* SCADA-Like Dashboard :
 ** [https://discourse.nodered.org/t/plc-hmi-using-svg-dashboard-node/26377 PLC HMI with using svg dashboard node]
 ** [https://discourse.nodered.org/t/scada-in-node-red-using-node-svg/55996 SCADA in node-red using node SVG]
 ** [https://www.youtube.com/watch?v=8d3fbDEnuFo&feature=youtu.be SCADA in node-red using node SVG (Video)]
