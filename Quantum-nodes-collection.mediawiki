@@ -44,6 +44,8 @@ On package update error, open a linux console :
 ===Audio & voice assistants===
 * [https://flows.nodered.org/node/node-red-contrib-virtual-smart-home Amazon Alexa] - '''node-red-contrib-virtual-smart-home''' - A Node-RED node that represents a 'virtual device' which can be controlled via Alexa.
 * [https://flows.nodered.org/node/node-red-contrib-google-smarthome Google Assistant] - '''node-red-contrib-google-smarthome''' - Lets you control Node-Red via Google Assistant or the Google Home App.
+* [https://github.com/JarbasSkills/skill-node-red  Node Red - Mycroft interface]
+* [https://flows.nodered.org/node/node-red-contrib-precise-wakeword A node-red integration of the mycroft precise wake word engine for Linux.]  - '''node-red-contrib-precise-wakeword'''
 * [https://flows.nodered.org/node/node-red-contrib-audio Play Audio file] - '''node-red-contrib-audio''' - This node plays an audio file, either locally or streamed over http
 * [https://flows.nodered.org/node/node-red-contrib-play-audio Play Audio] - '''node-red-contrib-play-audio''' - A node-red node for playing audio in the browser.
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] - '''node-red-node-ui-microphone''' - A Node-RED ui node to record audio or to recognize spoken text on a dashboard.
