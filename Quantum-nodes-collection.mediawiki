@@ -194,7 +194,7 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-kbus Kbus on the WAGO PFC200 Gen2 controller] - '''node-red-contrib-kbus''' - A node for reading and controlling local IO on a WAGO PFC controller running NodeRED.
 * [https://flows.nodered.org/node/node-red-contrib-ads Beckhoff TwinCAT over ADS] - '''node-red-contrib-ads''' - Provides nodes to talk to Beckhoff TwinCAT PLC variables over ADS.
 * [https://flows.nodered.org/node/node-red-omronplc Omron such as CP1E,CP1H that support C Command] - '''node-red-omronplc''' - This node is to use Omron plc such as CP1E,CP1H that support C Command.
-* [https://www.youtube.com/watch?v=xTPNtadF-xU Read Omron PLC using Node-Red (Video] / [https://drive.google.com/file/d/1mbXqF_Hx9wpyAwAejQ_jkQRfdQEeRIm3/view Link]
+* [https://www.youtube.com/watch?v=xTPNtadF-xU Read Omron PLC (Video)] / [https://drive.google.com/file/d/1mbXqF_Hx9wpyAwAejQ_jkQRfdQEeRIm3/view (Link)]
 * [https://flows.nodered.org/node/node-red-contrib-opcda-client OPC DA Reading and Writing] - '''node-red-contrib-opcda-client''' - Node-RED OPC DA Reading and Writing Node.
 * [https://flows.nodered.org/node/node-red-contrib-opc-da Talk to automation devices using the OPC-DA protocol] - '''node-red-contrib-opc-da''' - A Node-RED node to talk to automation devices using the OPC-DA protocol.
 * [https://flows.nodered.org/node/node-red-contrib-foxtrotnode Tecomat Foxtrot] - '''node-red-contrib-foxtrotnode''' - A set of nodes to control Tecomat Foxtrot PLC variables.
