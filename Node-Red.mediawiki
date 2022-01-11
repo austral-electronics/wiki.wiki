@@ -49,8 +49,9 @@
 ** [https://www.youtube.com/watch?v=8d3fbDEnuFo&feature=youtu.be SCADA in node-red using node SVG (Video)]
 ** [https://scadavis.io/nodered.html SCADAvis.io Tutorial 1]
 ** [https://ricolsen1supervc.wordpress.com/2019/09/29/creating-scada-like-user-interfaces-for-node-red/ SCADAvis.io Tutorial 2]
-* 2D/SCADA animation : 
+* 2D/SCADA-Like animation : 
 ** [https://www.youtube.com/watch?v=sQx7dC1xtsk OEE Monitoring System Dashboard with Animation (Video & source link)]
+** [https://www.youtube.com/watch?v=8d3fbDEnuFo&t=23s Machine Monitoring System SCADA-Like (Video)]
 ** [https://flows.nodered.org/node/node-red-contrib-ui-svg/in/590bc13ff3a5f005c7d2189bbb563976 interactive SVG (vector graphics) in the dashboard]
 ** [https://www.youtube.com/watch?v=xR9__HZ3crc Example of Controllable SVG elements in Node RED Dashboard - video]
 * 3D animation: 
