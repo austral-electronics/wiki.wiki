@@ -49,6 +49,7 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-audio Play Audio file] - '''node-red-contrib-audio''' - This node plays an audio file, either locally or streamed over http
 * [https://flows.nodered.org/node/node-red-contrib-play-audio Play Audio] - '''node-red-contrib-play-audio''' - A node-red node for playing audio in the browser.
 * [https://flows.nodered.org/node/node-red-node-ui-microphone Microphone] - '''node-red-node-ui-microphone''' - A Node-RED ui node to record audio or to recognize spoken text on a dashboard.
+* [https://flows.nodered.org/node/node-red-contrib-tts-ultimate] - '''node-red-contrib-tts-ultimate''' - Transforms the text in speech and hear it using Sonos player or generate an audio file to be used with third parties nodes. Works with voices from Amazon, Google (without credentials as well), Microsoft TTS Azure, or your own voice.
 
 ===Cloud===
 * [https://flows.nodered.org/node/node-red-contrib-stackhero-influxdb-v2 Stackhero influxdb v2] - '''node-red-contrib-stackhero-influxdb-v2''' - A Node-RED node to connect to an InfluxDB v2 database on the cloud.
