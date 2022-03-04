@@ -107,6 +107,7 @@ On package update error, open a linux console :
 * [https://github.com/victronenergy/node-red-contrib-victron Victron] - '''@victronenergy/node-red-contrib-victron''' - Custom Victron Energy nodes for Node-RED.
 * [https://flows.nodered.org/node/node-red-contrib-ocpp Open Charge Point Protocol] - '''node-red-contrib-ocpp''' - A set of nodes to communicate via OCPP to a compatible charge box or central system.
 * [https://github.com/smappee/node-red-contrib-smappee Smappee Protocol] - ''' @smappee/node-red-contrib-smappee''' - A collection of Smappee nodes for Node-RED.
+* [https://flows.nodered.org/node/node-red-contrib-siemens-sentron Siemens SENTRON] - '''node-red-contrib-siemens-sentron''' - A node-RED nodes to read electrical measures from Siemens SENTRON series over Modbus TCP/IP.
 * [https://flows.nodered.org/node/node-red-contrib-smartmeter Smartmeter Energy] - '''node-red-contrib-smartmeter''' - Node, that reads and parses values from smartmeter devices.
 <!--
 * [https://github.com/austral-electronics/nodes_public Watt_and_sea] - '''node-red-contrib-austral-collection''' - Watt & Sea Hydrogenerator interface.
