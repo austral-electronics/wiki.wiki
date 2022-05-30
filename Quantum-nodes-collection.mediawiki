@@ -140,7 +140,8 @@ On package update error, open a linux console :
 * [https://flows.nodered.org/node/node-red-contrib-socketcan Socketcan] - '''node-red-contrib-socketcan''' - node-red nodes for CANbus socketcan.
 * [https://flows.nodered.org/node/node-red-contrib-i2c I2C] - '''node-red-contrib-i2c''' - A Node-RED node to talk an I2C port.
 
-===Home Automation Protocols===
+===Building/Home/Boat Automation Protocols===
+* [https://flows.nodered.org/node/node-red-contrib-bacnet BACnet] - '''npm install node-red-contrib-bacnet''' - Building Automation and Control Networks Protocol toolbox for Node-RED.
 * [https://flows.nodered.org/node/node-red-contrib-enocean Enocean Self-Powered Wireless] - '''node-red-contrib-enocean''' - An enocean node for node-red.
 * [https://flows.nodered.org/node/node-red-contrib-flic-buttons Flic bluetooth buttons] - '''node-red-contrib-flic-buttons''' - A Node-RED node to inject events from flic buttons.
 * [https://flows.nodered.org/node/node-red-contrib-tasmota Tasmota] - '''node-red-contrib-tasmota''' - Node-RED integration for Tasmota flashed devices.
